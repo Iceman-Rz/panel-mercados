@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de Mercados</title>
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<style>
+:root{--fondo:#0b0d12;--panel:#141821;--borde:#232a38;--texto:#e6e9ef;--suave:#8a93a6;
+--verde:#2ecc8f;--rojo:#ef5b6b;--ambar:#f5a524;--azul:#5b9dff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--fondo);color:var(--texto);font:15px/1.45 system-ui,Segoe UI,Roboto,sans-serif;padding:12px;max-width:900px;margin:auto}
+.fila{display:flex;gap:8px;align-items:center}
+.pills{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px}
+.pill,.tf{background:var(--panel);border:1px solid var(--borde);color:var(--suave);padding:7px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;font-size:14px}
+.pill.on,.tf.on{color:#111;background:var(--ambar);border-color:var(--ambar);font-weight:600}
+select,input{background:var(--panel);border:1px solid var(--borde);color:var(--texto);padding:9px 10px;border-radius:8px;font-size:15px}
+.caja{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:14px;margin-top:10px}
+.precio{font-size:26px;font-weight:700}
+.cambio.sube{color:var(--verde)}.cambio.baja{color:var(--rojo)}
+.senal{font-size:34px;font-weight:800;margin:4px 0}
+.senal.ESPERAR{color:var(--suave)}.senal.COMPRAR{color:var(--verde)}.senal.VENDER{color:var(--rojo)}
+.barra{height:6px;background:var(--borde);border-radius:4px;overflow:hidden;width:110px;margin-top:4px}
+.barra i{display:block;height:100%;background:var(--ambar)}
+.tends{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tend{border:1px solid var(--borde);border-radius:10px;padding:10px;background:#10141c}
+.tend small{color:var(--suave)}
+.alcista{color:var(--verde)}.bajista{color:var(--rojo)}.lateral{color:var(--suave)}
+#grafico{height:340px;margin-top:6px}
+.suave{color:var(--suave);font-size:13px}
+button.principal{background:var(--ambar);border:0;color:#111;font-weight:700;padding:9px 14px;border-radius:8px;cursor:pointer}
+.alerta{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--borde)}
+.alerta button{background:none;border:0;color:var(--rojo);cursor:pointer}
+table{width:100%;border-collapse:collapse}
+td{padding:10px 4px;border-bottom:1px solid var(--borde);vertical-align:top}
+td.num{text-align:right;white-space:nowrap}
+.niveles{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
+.niveles b{display:block}
+@media(max-width:480px){.senal{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="pills" id="pills"></div>
+<div id="vistaActivo">
+  <div class="fila" style="justify-content:space-between;flex-wrap:wrap;gap:10px">
+    <select id="activo"></select>
+    <div class="fila" id="tfs">
+      <button class="tf on" data-tf="M5">M5</button><button class="tf" data-tf="M15">M15</button><button class="tf" data-tf="H1">H1</button>
+    </div>
+  </div>
+  <div class="caja">
+    <div class="fila" style="justify-content:space-between;align-items:flex-start">
+      <div><div class="precio" id="precio">--</div><div class="cambio" id="cambio"></div></div>
+      <div style="text-align:right"><div class="suave">Fuerza de la señal</div><div class="barra" style="margin-left:auto"><i id="fuerza" style="width:0"></i></div></div>
+    </div>
+    <div class="senal ESPERAR" id="senal">Cargando…</div>
+    <div id="motivo" class="suave" style="font-size:15px;color:var(--texto)"></div>
+    <div class="niveles" id="niveles"></div>
+  </div>
+  <div class="caja"><div class="suave" style="margin-bottom:8px">Tendencia por temporalidad</div><div class="tends" id="tends"></div></div>
+  <div class="caja"><div class="suave">Gráfico con niveles · línea naranja = media de 20 velas</div><div id="grafico"></div></div>
+  <div class="caja">
+    <div class="suave" style="margin-bottom:8px">Avisarme cuando el precio cruce…</div>
+    <div class="fila"><input id="aPrecio" type="number" step="any" placeholder="Precio" style="flex:1"><button class="principal" id="aAgregar">Agregar</button></div>
+    <div id="alertas" style="margin-top:8px"></div>
+    <div class="suave" style="margin-top:6px">Suena aquí mientras tengas esta página abierta.</div>
+  </div>
+</div>
+<div id="vistaMacro" style="display:none"><div class="caja"><table id="tablaMacro"></table></div></div>
+<p class="suave" style="margin:14px 2px">Las señales son una ayuda para analizar, no una promesa de ganancia. Practica primero sin dinero real.</p>
+
+<script>
+const $ = id => document.getElementById(id);
+let mercados = {}, mercadoActual = "Cripto", simbolo = "BTC-USD", tf = "M5";
+let chart, serieVelas, serieEma, lineas = [], precioPrevio = null;
+const fmt = n => n == null ? "--" : n >= 100 ? n.toLocaleString("es-CO",{maximumFractionDigits:2}) : n.toLocaleString("es-CO",{maximumFractionDigits:5});
+let alertas = JSON.parse(localStorage.getItem("alertas") || "[]");
+
+function pitar(){ try{const c=new AudioContext(),o=c.createOscillator();o.connect(c.destination);o.frequency.value=880;o.start();setTimeout(()=>{o.stop();c.close()},600);}catch(e){} }
+
+function dibujarAlertas(){
+  $("alertas").innerHTML = alertas.filter(a=>a.simbolo===simbolo).map((a,i)=>
+    `<div class="alerta"><span>${fmt(a.precio)}</span><button onclick="quitarAlerta(${alertas.indexOf(a)})">Quitar</button></div>`).join("") || '<div class="suave">Sin alertas para este activo.</div>';
+}
+window.quitarAlerta = i => { alertas.splice(i,1); localStorage.setItem("alertas",JSON.stringify(alertas)); dibujarAlertas(); };
+$("aAgregar").onclick = () => {
+  const p = parseFloat($("aPrecio").value); if (isNaN(p)) return;
+  alertas.push({simbolo, precio:p}); localStorage.setItem("alertas",JSON.stringify(alertas)); $("aPrecio").value=""; dibujarAlertas();
+};
+function revisarAlertas(precio){
+  if (precioPrevio == null) return;
+  alertas = alertas.filter(a => {
+    if (a.simbolo !== simbolo) return true;
+    const cruzo = (precioPrevio < a.precio && precio >= a.precio) || (precioPrevio > a.precio && precio <= a.precio);
+    if (cruzo){ pitar(); alert(`${simbolo} cruzó ${fmt(a.precio)}`); return false; }
+    return true;
+  });
+  localStorage.setItem("alertas",JSON.stringify(alertas)); dibujarAlertas();
+}
+
+function iniciarGrafico(){
+  chart = LightweightCharts.createChart($("grafico"), {
+    layout:{background:{color:"transparent"},textColor:"#8a93a6"},
+    grid:{vertLines:{color:"#1a2030"},horzLines:{color:"#1a2030"}},
+    timeScale:{timeVisible:true,borderColor:"#232a38"},rightPriceScale:{borderColor:"#232a38"},autoSize:true });
+  serieVelas = chart.addCandlestickSeries({upColor:"#2ecc8f",downColor:"#ef5b6b",borderVisible:false,wickUpColor:"#2ecc8f",wickDownColor:"#ef5b6b"});
+  serieEma = chart.addLineSeries({color:"#f5a524",lineWidth:1,priceLineVisible:false});
+}
+function nivel(precio,titulo,color){ lineas.push(serieVelas.createPriceLine({price:precio,color,lineWidth:1,lineStyle:2,axisLabelVisible:true,title:titulo})); }
+
+async function cargar(){
+  let d;
+  try { d = await (await fetch(`/api/analisis?simbolo=${encodeURIComponent(simbolo)}&tf=${tf}`)).json(); }
+  catch(e){ $("senal").textContent="Sin conexión"; $("motivo").textContent="No se pudo hablar con la app. ¿Sigue abierta la ventana negra?"; return; }
+  if (d.error){ $("senal").className="senal ESPERAR"; $("senal").textContent="Sin datos"; $("motivo").textContent=d.error; return; }
+  revisarAlertas(d.precio); precioPrevio = d.precio;
+  $("precio").textContent = fmt(d.precio);
+  const c = $("cambio"); if (d.cambio!=null){ c.textContent=(d.cambio>=0?"▲ ":"▼ ")+Math.abs(d.cambio).toFixed(2)+"% hoy"; c.className="cambio "+(d.cambio>=0?"sube":"baja"); } else c.textContent="";
+  const s = d.decision;
+  $("senal").textContent = s.senal; $("senal").className = "senal "+s.senal;
+  $("motivo").textContent = s.motivo; $("fuerza").style.width = (s.puntos/4*100)+"%";
+  $("niveles").innerHTML = s.stop ? `<div><span class="suave">Stop sugerido</span><b>${fmt(s.stop)}</b></div><div><span class="suave">Objetivo</span><b>${fmt(s.objetivo)}</b></div>` : "";
+  $("tends").innerHTML = ["H1","M15","M5"].map(t=>`<div class="tend"><small>${t}</small><div class="${d.tendencias[t]}"><b>${d.tendencias[t]}</b></div></div>`).join("");
+  serieVelas.setData(d.velas); serieEma.setData(d.ema);
+  lineas.forEach(l=>serieVelas.removePriceLine(l)); lineas=[];
+  nivel(s.techo,"Ruptura ↑","#2ecc8f"); nivel(s.piso,"Ruptura ↓","#ef5b6b");
+  nivel(d.maximo,"Máx. reciente","#8a93a6"); nivel(d.minimo,"Mín. reciente","#8a93a6");
+  if (s.stop){ nivel(s.stop,"Stop","#ef5b6b"); nivel(s.objetivo,"Objetivo","#2ecc8f"); }
+}
+
+async function cargarMacro(){
+  const f = await (await fetch("/api/macro")).json();
+  $("tablaMacro").innerHTML = f.map(x=>`<tr><td><b>${x.nombre}</b><div class="suave">${x.nota}</div></td>
+    <td class="num">${fmt(x.valor)}<div class="cambio ${x.cambio>=0?"sube":"baja"}">${x.cambio>=0?"▲":"▼"} ${Math.abs(x.cambio).toFixed(2)}%</div></td></tr>`).join("");
+}
+
+function elegirMercado(m){
+  mercadoActual = m;
+  document.querySelectorAll(".pill").forEach(p=>p.classList.toggle("on",p.dataset.m===m));
+  const macro = m==="Economía";
+  $("vistaActivo").style.display = macro?"none":""; $("vistaMacro").style.display = macro?"":"none";
+  if (macro){ cargarMacro(); return; }
+  $("activo").innerHTML = mercados[m].map(a=>`<option value="${a.simbolo}">${a.nombre}</option>`).join("");
+  simbolo = mercados[m][0].simbolo; precioPrevio = null; dibujarAlertas(); cargar();
+}
+
+(async()=>{
+  mercados = await (await fetch("/api/mercados")).json();
+  const nombres = [...Object.keys(mercados),"Economía"];
+  $("pills").innerHTML = nombres.map(m=>`<button class="pill" data-m="${m}">${m}</button>`).join("");
+  document.querySelectorAll(".pill").forEach(p=>p.onclick=()=>elegirMercado(p.dataset.m));
+  $("activo").onchange = e => { simbolo=e.target.value; precioPrevio=null; dibujarAlertas(); cargar(); };
+  document.querySelectorAll(".tf").forEach(b=>b.onclick=()=>{ tf=b.dataset.tf; document.querySelectorAll(".tf").forEach(x=>x.classList.toggle("on",x===b)); cargar(); });
+  iniciarGrafico(); elegirMercado("Cripto");
+  setInterval(()=>{ if (mercadoActual==="Economía") cargarMacro(); else cargar(); }, 30000);
+})();
+</script>
+</body>
+</html>
