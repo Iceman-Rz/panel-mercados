@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panel de Mercados</title>
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<style>
+:root{--fondo:#090b10;--panel:#12161f;--panel2:#0e121a;--borde:#222a3a;--texto:#e8ebf2;--suave:#8691a8;
+--verde:#2ecc8f;--rojo:#ef5b6b;--ambar:#f5a524;--azul:#5b9dff}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--fondo);color:var(--texto);font:15px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;
+ padding:10px 12px calc(84px + env(safe-area-inset-bottom));max-width:900px;margin:auto}
+h1{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:6px 2px 10px}
+.top small{color:var(--suave);font-size:12px}
+.fila{display:flex;gap:8px;align-items:center}
+.pills,.chips,.tira{display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}
+.pills::-webkit-scrollbar,.chips::-webkit-scrollbar,.tira::-webkit-scrollbar{display:none}
+.pill,.chip{background:var(--panel);border:1px solid var(--borde);color:var(--suave);padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;font-size:14px;flex:0 0 auto}
+.pill.on,.chip.tf.on{color:#111;background:var(--ambar);border-color:var(--ambar);font-weight:600}
+.chip.on:not(.tf){color:var(--texto);border-color:var(--azul);background:#18253d}
+select,input{background:var(--panel);border:1px solid var(--borde);color:var(--texto);padding:9px 10px;border-radius:10px;font-size:15px}
+.caja{background:var(--panel);border:1px solid var(--borde);border-radius:14px;padding:14px;margin-top:10px}
+.caja h2{font-size:14px;font-weight:600;color:var(--suave);margin-bottom:8px}
+.precio{font-size:28px;font-weight:700;letter-spacing:-.02em}
+.sube{color:var(--verde)}.baja{color:var(--rojo)}
+.senal{font-size:34px;font-weight:800;margin:4px 0;letter-spacing:-.02em}
+.senal.ESPERAR{color:var(--suave)}.senal.COMPRAR{color:var(--verde)}.senal.VENDER{color:var(--rojo)}
+.barra{height:6px;background:var(--borde);border-radius:4px;overflow:hidden;width:110px;margin-top:4px}
+.barra i{display:block;height:100%;background:var(--ambar)}
+.tends{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tend{border:1px solid var(--borde);border-radius:10px;padding:10px;background:var(--panel2)}
+.tend small{color:var(--suave)}
+.alcista{color:var(--verde)}.bajista{color:var(--rojo)}.lateral{color:var(--suave)}
+#grafWrap{position:relative;margin-top:6px}
+#leyenda{position:absolute;left:8px;top:4px;z-index:5;font-size:11px;color:var(--suave);pointer-events:none;display:flex;gap:8px;flex-wrap:wrap;max-width:92%}
+#grafico{height:340px}
+.sub{margin-top:4px;border-top:1px solid var(--borde)}
+.sub .tit{font-size:12px;color:var(--suave);padding:3px 2px}
+.sub .g{height:110px}
+#aviso{min-height:18px;color:var(--ambar);font-size:13px}
+#cajaGrafico.full{position:fixed;inset:0;z-index:50;margin:0;border-radius:0;overflow:auto;background:var(--fondo)}
+#cajaGrafico.full #grafico{height:56vh}
+.suave{color:var(--suave);font-size:13px}
+button.principal{background:var(--ambar);border:0;color:#111;font-weight:700;padding:9px 14px;border-radius:10px;cursor:pointer}
+.alerta{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--borde)}
+.alerta button{background:none;border:0;color:var(--rojo);cursor:pointer;font-size:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:10px 4px;border-bottom:1px solid var(--borde);vertical-align:top}
+td.num{text-align:right;white-space:nowrap}
+.niveles{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
+.niveles b{display:block}
+/* inicio */
+.rs{flex:0 0 124px;background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:9px 11px;cursor:pointer}
+.rs small{color:var(--suave);font-size:12px;display:block;white-space:nowrap}
+.rs b{font-size:16px;display:block}
+.rs span{font-size:13px}
+#mapa{position:relative;width:100%;border-radius:10px;overflow:hidden;background:#0a0c11;margin-top:8px}
+#mapa .sec{position:absolute;font-size:11px;font-weight:600;color:#d5dbe8;background:rgba(0,0,0,.45);padding:1px 5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;z-index:2}
+#mapa .t{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;overflow:hidden;cursor:pointer;line-height:1.1;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+#mapa .t span{opacity:.92}
+.escala{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--suave)}
+.escala i{flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,rgb(205,52,52),rgb(42,48,60),rgb(31,157,85))}
+.movers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mv{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--borde);cursor:pointer;font-size:14px}
+/* navegación */
+#nav{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(14,18,26,.97);border-top:1px solid var(--borde);padding-bottom:env(safe-area-inset-bottom)}
+#nav div{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr)}
+#nav button{background:none;border:0;color:var(--suave);padding:9px 0 8px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;cursor:pointer}
+#nav button.on{color:var(--ambar)}
+#nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.kpi{border:1px solid var(--borde);border-radius:10px;padding:10px;background:var(--panel2)}
+.kpi small{color:var(--suave);display:block;font-size:12px}.kpi b{font-size:17px}
+.pos{border:1px solid var(--borde);border-radius:10px;padding:10px;margin-top:8px;background:var(--panel2)}
+.pos .l{display:flex;justify-content:space-between;gap:8px}
+.pos button,.mini{background:var(--panel);border:1px solid var(--borde);color:var(--texto);border-radius:8px;padding:5px 10px;cursor:pointer;font-size:13px}
+.fila2{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.fila2 input{width:100%}
+.btnc{border:0;border-radius:10px;padding:11px;font-weight:700;font-size:15px;cursor:pointer;color:#06130d;width:100%}
+.btnc.v{background:var(--verde)}.btnc.r{background:var(--rojo);color:#1a0508}
+#btnFav{background:var(--panel);border:1px solid var(--borde);color:var(--ambar);border-radius:10px;padding:8px 12px;font-size:18px;cursor:pointer}
+.msg{font-size:13px;color:var(--ambar);min-height:18px;margin-top:6px}
+@media(max-width:480px){.senal{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="top"><h1>Mercados</h1><small>Datos de Yahoo Finance · pueden diferir de tu bróker</small></div>
+
+<!-- INICIO -->
+<div id="v_inicio">
+  <div class="tira" id="resumen"></div>
+  <div class="caja" id="cajaFavs" style="display:none"><h2>⭐ Mis favoritos</h2><div id="favs"></div></div>
+  <div class="caja">
+    <div class="fila" style="justify-content:space-between">
+      <h2 style="margin:0">Mapa del mercado · 1 día</h2>
+      <div class="chips" id="chipMapa"><button class="chip on" data-g="sp500">S&amp;P 500</button><button class="chip" data-g="cripto">Cripto</button></div>
+    </div>
+    <div id="mapa"></div>
+    <div class="escala"><span>−3%</span><i></i><span>+3%</span></div>
+    <div class="suave" id="mapaEstado" style="margin-top:6px"></div>
+  </div>
+  <div class="caja"><div class="movers">
+    <div><h2>Mayores subidas</h2><div id="suben"></div></div>
+    <div><h2>Mayores bajadas</h2><div id="bajan"></div></div>
+  </div></div>
+</div>
+
+<!-- GRÁFICO -->
+<div id="v_grafico" style="display:none">
+  <div class="pills" id="pills"></div>
+  <div class="fila"><select id="activo" style="flex:1"></select><button id="btnFav" title="Favorito">☆</button></div>
+  <div class="caja">
+    <div class="fila" style="justify-content:space-between;align-items:flex-start">
+      <div><div class="precio" id="precio">--</div><div id="cambio"></div></div>
+      <div style="text-align:right"><div class="suave">Fuerza de la señal</div><div class="barra" style="margin-left:auto"><i id="fuerza" style="width:0"></i></div></div>
+    </div>
+    <div class="senal ESPERAR" id="senal">Cargando…</div>
+    <div id="motivo"></div>
+    <div class="niveles" id="niveles"></div>
+  </div>
+  <div class="caja"><h2>Tendencia por temporalidad</h2><div class="tends" id="tends"></div></div>
+  <div class="caja" id="cajaGrafico">
+    <div class="chips" id="chipTf"></div>
+    <div class="chips" id="chipTipo"></div>
+    <div class="chips" id="chipInd"></div>
+    <div class="chips" id="chipDib"></div>
+    <div id="aviso"></div>
+    <div id="grafWrap"><div id="leyenda"></div><div id="grafico"></div></div>
+    <div class="sub" id="sub_rsi" style="display:none"><div class="tit">RSI (14)</div><div class="g" id="g_rsi"></div></div>
+    <div class="sub" id="sub_macd" style="display:none"><div class="tit">MACD (12, 26, 9)</div><div class="g" id="g_macd"></div></div>
+    <div class="sub" id="sub_est" style="display:none"><div class="tit">Estocástico (14, 3)</div><div class="g" id="g_est"></div></div>
+    <div class="sub" id="sub_atr" style="display:none"><div class="tit">ATR (14)</div><div class="g" id="g_atr"></div></div>
+    <div class="sub" id="sub_adx" style="display:none"><div class="tit">ADX (14) · +DI verde · −DI rojo</div><div class="g" id="g_adx"></div></div>
+  </div>
+  <div class="caja">
+    <h2>Avisarme cuando el precio cruce…</h2>
+    <div class="fila"><input id="aPrecio" type="number" step="any" placeholder="Precio" style="flex:1"><button class="principal" id="aAgregar">Agregar</button></div>
+    <div id="alertas" style="margin-top:8px"></div>
+  </div>
+  <div class="caja">
+    <h2>Operar en demo (dinero ficticio)</h2>
+    <div class="suave" id="simSaldo"></div>
+    <div class="fila2"><input id="simMonto" type="number" step="any" placeholder="Monto" value="100"><input id="simStop" type="number" step="any" placeholder="Stop (opc.)"><input id="simObj" type="number" step="any" placeholder="Objetivo (opc.)"></div>
+    <div class="fila" style="margin-top:8px"><button class="btnc v" id="simBuy">▲ Comprar</button><button class="btnc r" id="simSell">▼ Vender</button></div>
+    <div class="fila" style="margin-top:8px"><button class="mini" id="simSug">Usar stop y objetivo de la señal</button></div>
+    <div class="msg" id="simMsg"></div>
+  </div>
+</div>
+
+<!-- DEMO -->
+<div id="v_demo" style="display:none">
+  <div class="caja"><h2>Cuenta demo</h2><div class="kpis" id="simKpis"></div></div>
+  <div class="caja"><h2>Posiciones abiertas</h2><div id="simAbiertas"></div></div>
+  <div class="caja"><h2>Operaciones cerradas</h2><div id="simCerradas"></div>
+    <div style="margin-top:10px"><button class="mini" id="simReset">Reiniciar cuenta demo</button></div></div>
+  <div class="caja"><h2>Historial de señales</h2><div class="kpis" id="sigKpis"></div><div id="sigLista" style="margin-top:8px"></div>
+    <div class="suave" style="margin-top:8px">Se registran mientras tengas la página abierta viendo ese activo. Una señal acierta si toca su objetivo antes que su stop.</div>
+    <div style="margin-top:8px"><button class="mini" id="sigReset">Borrar historial de señales</button></div></div>
+</div>
+
+<!-- ECONOMÍA -->
+<div id="v_eco" style="display:none"><div class="caja"><h2>Indicadores de la economía</h2><table id="tablaMacro"></table></div></div>
+
+<!-- ALERTAS -->
+<div id="v_alertas" style="display:none"><div class="caja"><h2>Todas tus alertas</h2><div id="listaAlertas"></div>
+  <div class="suave" style="margin-top:10px">Suenan mientras esta página esté abierta. Para crear una, entra a Gráfico y elige el activo.</div></div>
+  <div class="caja"><h2>Avisos por Telegram</h2>
+    <div class="suave" style="margin-bottom:8px">1) En Telegram busca @BotFather, escribe /newbot y copia el token. 2) Escríbele cualquier mensaje a tu bot nuevo. 3) Pega el token aquí y toca "Detectar mi chat".</div>
+    <input id="tgToken" placeholder="Token del bot" style="width:100%;margin-bottom:8px">
+    <div class="fila"><input id="tgChat" placeholder="ID de chat" style="flex:1"><button class="mini" id="tgDetectar">Detectar mi chat</button></div>
+    <label class="suave" style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="tgSenales"> Avisar también las señales COMPRAR / VENDER nuevas</label>
+    <div class="fila" style="margin-top:10px"><button class="principal" id="tgGuardar">Guardar</button><button class="mini" id="tgProbar">Enviar prueba</button></div>
+    <div class="msg" id="tgMsg"></div>
+    <div class="suave">El token se guarda solo en este navegador. No lo compartas con nadie.</div>
+  </div></div>
+
+<p class="suave" style="margin:14px 2px">Las señales son una ayuda para analizar, no una promesa de ganancia. Practica primero sin dinero real.</p>
+
+<nav id="nav"><div>
+  <button data-v="inicio" class="on"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg>Inicio</button>
+  <button data-v="grafico"><svg viewBox="0 0 24 24"><path d="M7 3v18M17 3v18"/><rect x="4.5" y="8" width="5" height="8" rx="1"/><rect x="14.5" y="6" width="5" height="9" rx="1"/></svg>Gráfico</button>
+  <button data-v="eco"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Economía</button>
+  <button data-v="demo"><svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9"/><path d="M4 21h16"/></svg>Demo</button>
+  <button data-v="alertas"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0112 0v5l2 2H4zM10 21a2 2 0 004 0"/></svg>Alertas</button>
+</div></nav>
+
+<script>
+const $ = id => document.getElementById(id);
+const LS = (k,def) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? def : v; } catch(e){ return def; } };
+const GS = (k,v) => localStorage.setItem(k, JSON.stringify(v));
+const TFS = ["5s","10s","15s","30s","M1","M2","M5","M15","M30","H1","H4","D1","S1","MES"];
+const TF_ETIQ = {S1:"1 sem", MES:"1 mes"};
+const esSeg = t => /^\d+s$/.test(t);
+const TIPOS = [["velas","Velas"],["ha","Heikin Ashi"],["linea","Línea"],["area","Área"]];
+const INDS = [["ema","EMA 20"],["sma","SMA 50"],["bb","Bollinger"],["ichi","Ichimoku"],["vol","Volumen"],["rsi","RSI"],["macd","MACD"],["est","Estocástico"],["atr","ATR"],["adx","ADX"]];
+const SUBS = ["rsi","macd","est","atr","adx"];
+
+let mercados = {}, simbolo = "BTC-USD", vista = "inicio";
+const prefs = LS("prefs", {});
+let tf = TFS.includes(prefs.tf) ? prefs.tf : "M5";
+let tipo = TIPOS.some(t => t[0] === prefs.tipo) ? prefs.tipo : "velas";
+let ind = Object.assign({ema:true,sma:false,bb:false,ichi:false,vol:false,rsi:false,macd:false,est:false,atr:false,adx:false}, prefs.ind || {});
+const guardarPrefs = () => GS("prefs", {tf, tipo, ind});
+
+let chart, serie, sEma, sSma, sBbU, sBbM, sBbL, sVol, sIT, sIK, sIA, sIB;
+let velas = [], mapaT = {}, analisis = null, ultimaClave = "";
+let lineasNiv = [], lineasH = [], lineasT = [], subs = {}, bloqueo = false, herr = null, pendiente = null;
+const fmt = n => n == null ? "--" : Math.abs(n) >= 100 ? n.toLocaleString("es-CO",{maximumFractionDigits:2}) : n.toLocaleString("es-CO",{maximumFractionDigits:5});
+const usd = n => (n==null||isNaN(n)) ? "--" : n.toLocaleString("es-CO",{minimumFractionDigits:2,maximumFractionDigits:2});
+const pct = n => n == null ? "--" : (n>=0?"+":"") + n.toFixed(2) + "%";
+const compacto = n => n>=1e6 ? (n/1e6).toFixed(2)+"M" : n>=1e3 ? (n/1e3).toFixed(1)+"K" : String(Math.round(n));
+const cls = n => n >= 0 ? "sube" : "baja";
+
+let alertas = LS("alertas", []), favs = LS("fav", []), sim = LS("sim", {saldo:10000, abiertas:[], cerradas:[]});
+let senales = LS("senales", []), tg = LS("tg", {token:"", chat:"", senales:false}), ultimosPx = {};
+
+/* ---------- Telegram ---------- */
+async function enviarTG(texto){
+  if (!tg.token || !tg.chat) return false;
+  try { const r = await fetch(`https://api.telegram.org/bot${tg.token}/sendMessage?chat_id=${encodeURIComponent(tg.chat)}&text=${encodeURIComponent(texto)}`);
+    return (await r.json()).ok === true; } catch(e){ return false; }
+}
+function msgTG(t){ $("tgMsg").textContent = t; }
+$("tgToken").value = tg.token; $("tgChat").value = tg.chat; $("tgSenales").checked = !!tg.senales;
+$("tgGuardar").onclick = () => { tg = {token:$("tgToken").value.trim(), chat:$("tgChat").value.trim(), senales:$("tgSenales").checked}; GS("tg", tg); msgTG("Guardado."); };
+$("tgProbar").onclick = async () => { $("tgGuardar").click(); msgTG("Enviando…"); msgTG(await enviarTG("✅ Prueba de tu Panel de Mercados") ? "Mensaje enviado. Revisa Telegram." : "No se pudo enviar. Revisa el token y el ID de chat."); };
+$("tgDetectar").onclick = async () => {
+  const t = $("tgToken").value.trim(); if (!t){ msgTG("Pega primero el token."); return; }
+  try { const r = await (await fetch(`https://api.telegram.org/bot${t}/getUpdates`)).json();
+    const u = (r.result||[]).reverse().find(x => x.message || x.channel_post); const ch = u && (u.message || u.channel_post).chat;
+    if (ch){ $("tgChat").value = ch.id; msgTG("Chat detectado: " + (ch.first_name || ch.title || ch.id) + ". Toca Guardar."); }
+    else msgTG("No hay mensajes todavía. Escríbele algo a tu bot en Telegram y toca de nuevo.");
+  } catch(e){ msgTG("No pude conectar. Revisa el token."); }
+};
+
+/* ---------- navegación ---------- */
+function ir(v, sym){
+  vista = v;
+  ["inicio","grafico","demo","eco","alertas"].forEach(k => $("v_"+k).style.display = k===v ? "" : "none");
+  document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v===v));
+  window.scrollTo(0,0);
+  if (v!=="grafico") detenerVivo();
+  if (v==="inicio") cargarInicio();
+  if (v==="grafico"){ asegurarGrafico(); if (sym) abrir(sym); else if (!$("activo").options.length) elegirMercado(Object.keys(mercados)[2] || Object.keys(mercados)[0]); else cargar(); }
+  if (v==="demo") renderDemo();
+  if (v==="eco") cargarMacro();
+  if (v==="alertas") listarAlertas();
+}
+function abrir(sym){
+  if (!$("activo").options.length){ const m = Object.keys(mercados)[0]; $("activo").innerHTML = mercados[m].map(a=>`<option value="${a.simbolo}">${a.nombre}</option>`).join(""); }
+  if (![...$("activo").options].some(o => o.value===sym)){ const o = document.createElement("option"); o.value = sym; o.textContent = sym; $("activo").appendChild(o); }
+  $("activo").value = sym; document.querySelectorAll(".pill").forEach(p => p.classList.remove("on")); cambiarActivo(sym);
+}
+
+/* ---------- favoritos ---------- */
+function pintarEstrella(){ $("btnFav").textContent = favs.includes(simbolo) ? "★" : "☆"; }
+$("btnFav").onclick = () => { favs = favs.includes(simbolo) ? favs.filter(f=>f!==simbolo) : [...favs, simbolo]; GS("fav", favs); pintarEstrella(); };
+async function pintarFavs(){
+  $("cajaFavs").style.display = favs.length ? "" : "none"; if (!favs.length) return;
+  try { const q = await (await fetch("/api/cotizaciones?simbolos="+encodeURIComponent(favs.join(",")))).json();
+    $("favs").innerHTML = favs.map(f=>`<div class="mv" data-t="${f}"><b>${f.replace("-USD","")}</b><span>${fmt(q[f]&&q[f].precio)} <span class="${cls(q[f]&&q[f].cambio||0)}">${pct(q[f]&&q[f].cambio)}</span></span></div>`).join("");
+    $("favs").querySelectorAll(".mv").forEach(e => e.onclick = () => ir("grafico", e.dataset.t)); } catch(e){}
+}
+
+/* ---------- alertas ---------- */
+function pitar(){ try{const c=new AudioContext(),o=c.createOscillator();o.connect(c.destination);o.frequency.value=880;o.start();setTimeout(()=>{o.stop();c.close()},600);}catch(e){} }
+function dibujarAlertas(){
+  $("alertas").innerHTML = alertas.filter(a=>a.simbolo===simbolo).map(a=>
+    `<div class="alerta"><span>${fmt(a.precio)}</span><button onclick="quitarAlerta(${alertas.indexOf(a)})">Quitar</button></div>`).join("") || '<div class="suave">Sin alertas para este activo.</div>';
+}
+function listarAlertas(){
+  $("listaAlertas").innerHTML = alertas.length ? alertas.map((a,i)=>`<div class="alerta"><span><b>${a.simbolo}</b> · ${fmt(a.precio)}</span><button onclick="quitarAlerta(${i})">Quitar</button></div>`).join("") : '<div class="suave">No tienes alertas todavía.</div>';
+}
+window.quitarAlerta = i => { alertas.splice(i,1); GS("alertas", alertas); dibujarAlertas(); listarAlertas(); };
+$("aAgregar").onclick = () => {
+  const p = parseFloat($("aPrecio").value); if (isNaN(p)) return;
+  if (analisis) ultimosPx[simbolo] = analisis.precio;
+  alertas.push({simbolo, precio:p}); GS("alertas", alertas); $("aPrecio").value = ""; dibujarAlertas();
+};
+
+/* ---------- simulador demo ---------- */
+const precioDe = s => ultimosPx[s];
+const pnlPos = (p, px) => px == null ? 0 : p.dir * p.monto * (px / p.entrada - 1);
+function guardarSim(){ GS("sim", sim); }
+function abrirPos(dir){
+  const px = precioDe(simbolo), monto = parseFloat($("simMonto").value), stop = parseFloat($("simStop").value), obj = parseFloat($("simObj").value);
+  const m = t => $("simMsg").textContent = t;
+  if (px == null) return m("Espera a que cargue el precio.");
+  if (!(monto > 0)) return m("Escribe un monto mayor a 0.");
+  if (monto > sim.saldo) return m("No tienes saldo suficiente en la cuenta demo.");
+  if (!isNaN(stop) && (dir>0 ? stop >= px : stop <= px)) return m("El stop debe quedar del lado de la pérdida.");
+  if (!isNaN(obj) && (dir>0 ? obj <= px : obj >= px)) return m("El objetivo debe quedar del lado de la ganancia.");
+  sim.saldo -= monto;
+  sim.abiertas.push({id:Date.now(), simbolo, dir, monto, entrada:px, stop:isNaN(stop)?null:stop, objetivo:isNaN(obj)?null:obj, t:Date.now()});
+  guardarSim(); m(`${dir>0?"Compra":"Venta"} demo abierta en ${fmt(px)}.`); pintarSaldoSim();
+}
+function cerrarPos(id, px, motivo){
+  const i = sim.abiertas.findIndex(p=>p.id===id); if (i<0) return;
+  const p = sim.abiertas.splice(i,1)[0]; if (px == null) px = precioDe(p.simbolo) ?? p.entrada;
+  const pnl = pnlPos(p, px); sim.saldo += p.monto + pnl;
+  sim.cerradas.unshift(Object.assign({}, p, {salida:px, pnl, motivo, tc:Date.now()})); sim.cerradas = sim.cerradas.slice(0,100);
+  guardarSim();
+  enviarTG(`${pnl>=0?"✅":"❌"} Demo cerrada (${motivo}): ${p.dir>0?"Compra":"Venta"} ${p.simbolo}\nEntrada ${fmt(p.entrada)} → Salida ${fmt(px)}\nResultado ${pnl>=0?"+":""}${usd(pnl)}`);
+}
+window.cerrarManual = id => { cerrarPos(id, null, "manual"); renderDemo(); };
+function pintarSaldoSim(){ $("simSaldo").textContent = `Saldo libre: ${usd(sim.saldo)} · Posiciones abiertas: ${sim.abiertas.length}`; }
+function renderDemo(){
+  pintarSaldoSim();
+  const flot = sim.abiertas.reduce((a,p)=>a+pnlPos(p,precioDe(p.simbolo)),0), enuso = sim.abiertas.reduce((a,p)=>a+p.monto,0);
+  const cerr = sim.cerradas, tot = cerr.reduce((a,p)=>a+p.pnl,0), gan = cerr.filter(p=>p.pnl>0).length;
+  $("simKpis").innerHTML = [["Saldo libre",usd(sim.saldo),""],["Valor total",usd(sim.saldo+enuso+flot),""],["Resultado abiertas",(flot>=0?"+":"")+usd(flot),cls(flot)],
+    ["Resultado cerradas",(tot>=0?"+":"")+usd(tot),cls(tot)],["Operaciones",String(cerr.length),""],["Aciertos",cerr.length?Math.round(gan/cerr.length*100)+"%":"--",""]]
+    .map(([a,b,c])=>`<div class="kpi"><small>${a}</small><b class="${c}">${b}</b></div>`).join("");
+  $("simAbiertas").innerHTML = sim.abiertas.length ? sim.abiertas.map(p=>{ const px = precioDe(p.simbolo), pn = pnlPos(p,px);
+    return `<div class="pos"><div class="l"><b>${p.dir>0?"▲ Compra":"▼ Venta"} ${p.simbolo.replace("-USD","")}</b><span class="${cls(pn)}">${pn>=0?"+":""}${usd(pn)}</span></div>
+    <div class="suave">Monto ${usd(p.monto)} · Entrada ${fmt(p.entrada)} · Ahora ${fmt(px)}${p.stop?` · Stop ${fmt(p.stop)}`:""}${p.objetivo?` · Obj. ${fmt(p.objetivo)}`:""}</div>
+    <div style="margin-top:6px"><button onclick="cerrarManual(${p.id})">Cerrar ahora</button></div></div>`; }).join("") : '<div class="suave">No tienes posiciones abiertas. Abre una desde la vista Gráfico.</div>';
+  $("simCerradas").innerHTML = cerr.length ? cerr.slice(0,15).map(p=>`<div class="alerta"><span>${p.dir>0?"▲":"▼"} <b>${p.simbolo.replace("-USD","")}</b> <span class="suave">${fmt(p.entrada)} → ${fmt(p.salida)} · ${p.motivo}</span></span><b class="${cls(p.pnl)}">${p.pnl>=0?"+":""}${usd(p.pnl)}</b></div>`).join("") : '<div class="suave">Todavía no hay operaciones cerradas.</div>';
+  renderSenales();
+}
+$("simBuy").onclick = () => abrirPos(1); $("simSell").onclick = () => abrirPos(-1);
+$("simSug").onclick = () => { const s = analisis && analisis.decision; if (s && s.stop){ $("simStop").value = +s.stop.toPrecision(7); $("simObj").value = +s.objetivo.toPrecision(7); $("simMsg").textContent = "Stop y objetivo de la señal cargados."; } else $("simMsg").textContent = "Ahora no hay una señal con stop y objetivo."; };
+$("simReset").onclick = () => { if (confirm("¿Reiniciar la cuenta demo a 10.000?")){ sim = {saldo:10000, abiertas:[], cerradas:[]}; guardarSim(); renderDemo(); } };
+
+/* ---------- historial de señales ---------- */
+function registrarSenal(d, tfApi){
+  const s = d.decision; if (s.senal==="ESPERAR" || !s.stop) return;
+  const ult = [...senales].reverse().find(x => x.simbolo===simbolo && x.tf===tfApi);
+  if (ult && ult.senal===s.senal && (ult.estado==="abierta" || Date.now()-ult.t < 30*60*1000)) return;
+  const n = {id:Date.now(), simbolo, tf:tfApi, senal:s.senal, precio:d.precio, stop:s.stop, objetivo:s.objetivo, t:Date.now(), estado:"abierta"};
+  senales.push(n); senales = senales.slice(-300); GS("senales", senales);
+  if (tg.senales) enviarTG(`📈 Señal ${s.senal} en ${simbolo} (${tfApi})\nPrecio ${fmt(d.precio)}\nStop ${fmt(s.stop)} · Objetivo ${fmt(s.objetivo)}`);
+}
+function renderSenales(){
+  const ac = senales.filter(x=>x.estado==="acierto").length, fa = senales.filter(x=>x.estado==="fallo").length, ab = senales.filter(x=>x.estado==="abierta").length;
+  $("sigKpis").innerHTML = [["Aciertos",String(ac),"sube"],["Fallos",String(fa),"baja"],["Abiertas",String(ab),""],["% de acierto",ac+fa?Math.round(ac/(ac+fa)*100)+"%":"--",""]]
+    .map(([a,b,c])=>`<div class="kpi"><small>${a}</small><b class="${c}">${b}</b></div>`).join("");
+  $("sigLista").innerHTML = senales.length ? [...senales].reverse().slice(0,20).map(x=>`<div class="alerta"><span><b class="${x.senal==="COMPRAR"?"sube":"baja"}">${x.senal}</b> ${x.simbolo.replace("-USD","")} <span class="suave">${x.tf} · ${fmt(x.precio)}</span></span><span class="${x.estado==="acierto"?"sube":x.estado==="fallo"?"baja":"suave"}">${x.estado}</span></div>`).join("") : '<div class="suave">Aún no hay señales registradas.</div>';
+}
+$("sigReset").onclick = () => { if (confirm("¿Borrar el historial de señales?")){ senales = []; GS("senales", senales); renderSenales(); } };
+
+/* ---------- vigilancia de precios (alertas, demo, señales) ---------- */
+async function vigilar(){
+  const syms = new Set([...alertas.map(a=>a.simbolo), ...sim.abiertas.map(p=>p.simbolo), ...senales.filter(s=>s.estado==="abierta").map(s=>s.simbolo)]);
+  if (!syms.size) return;
+  let px; try { px = await (await fetch("/api/precios?simbolos="+encodeURIComponent([...syms].slice(0,20).join(",")))).json(); } catch(e){ return; }
+  const antes = Object.assign({}, ultimosPx);
+  Object.keys(px).forEach(k => { if (px[k]!=null && !(esSeg(tf) && k===simbolo && vista==="grafico")) ultimosPx[k] = px[k]; });
+  alertas = alertas.filter(a => {
+    const p = ultimosPx[a.simbolo], q = antes[a.simbolo]; if (p==null || q==null) return true;
+    const cruzo = (q < a.precio && p >= a.precio) || (q > a.precio && p <= a.precio);
+    if (cruzo){ pitar(); enviarTG(`🔔 ${a.simbolo} cruzó ${fmt(a.precio)} (precio ${fmt(p)})`); alert(`${a.simbolo} cruzó ${fmt(a.precio)}`); return false; }
+    return true;
+  });
+  GS("alertas", alertas);
+  [...sim.abiertas].forEach(p => { const x = ultimosPx[p.simbolo]; if (x==null) return;
+    if (p.stop && (p.dir>0 ? x<=p.stop : x>=p.stop)) cerrarPos(p.id, x, "stop");
+    else if (p.objetivo && (p.dir>0 ? x>=p.objetivo : x<=p.objetivo)) cerrarPos(p.id, x, "objetivo"); });
+  senales.forEach(sg => { if (sg.estado!=="abierta") return; const x = ultimosPx[sg.simbolo]; if (x==null) return; const l = sg.senal==="COMPRAR";
+    if (l ? x>=sg.objetivo : x<=sg.objetivo) sg.estado = "acierto";
+    else if (l ? x<=sg.stop : x>=sg.stop) sg.estado = "fallo";
+    else if (Date.now()-sg.t > 24*3600*1000) sg.estado = "vencida"; });
+  GS("senales", senales);
+  dibujarAlertas(); if (vista==="alertas") listarAlertas(); if (vista==="demo") renderDemo(); pintarSaldoSim();
+}
+
+/* ---------- indicadores ---------- */
+function sma(c,n){ const r=Array(c.length).fill(null); let s=0; for (let i=0;i<c.length;i++){ s+=c[i]; if (i>=n) s-=c[i-n]; if (i>=n-1) r[i]=s/n; } return r; }
+function emaFull(c,n){ const k=2/(n+1), r=[]; let p=null; for (const v of c){ p = p===null ? v : v*k+p*(1-k); r.push(p); } return r; }
+function ema(c,n){ return emaFull(c,n).map((v,i)=>i>=n-1?v:null); }
+function bollinger(c,n=20,m=2){ const mid=sma(c,n), up=[], lo=[];
+  for (let i=0;i<c.length;i++){ if (mid[i]===null){ up.push(null); lo.push(null); continue; }
+    let q=0; for (let j=i-n+1;j<=i;j++) q+=(c[j]-mid[i])**2; const d=Math.sqrt(q/n); up.push(mid[i]+m*d); lo.push(mid[i]-m*d); }
+  return {mid,up,lo}; }
+function rsi(c,n=14){ const r=Array(c.length).fill(null); if (c.length<=n) return r;
+  let g=0,p=0; for (let i=1;i<=n;i++){ const d=c[i]-c[i-1]; if (d>=0) g+=d; else p-=d; } g/=n; p/=n; r[n]=p===0?100:100-100/(1+g/p);
+  for (let i=n+1;i<c.length;i++){ const d=c[i]-c[i-1]; g=(g*(n-1)+Math.max(d,0))/n; p=(p*(n-1)+Math.max(-d,0))/n; r[i]=p===0?100:100-100/(1+g/p); }
+  return r; }
+function macd(c){ const e12=emaFull(c,12), e26=emaFull(c,26), m=e12.map((v,i)=>v-e26[i]), s=emaFull(m,9);
+  return {m:m.map((v,i)=>i>=25?v:null), s:s.map((v,i)=>i>=33?v:null), h:m.map((v,i)=>i>=33?v-s[i]:null)}; }
+function estocastico(v,n=14,d=3){ const k=v.map((x,i)=>{ if (i<n-1) return null; let hh=-Infinity,ll=Infinity;
+    for (let j=i-n+1;j<=i;j++){ hh=Math.max(hh,v[j].high); ll=Math.min(ll,v[j].low); } return hh===ll?50:(x.close-ll)/(hh-ll)*100; });
+  const dd=Array(v.length).fill(null); for (let i=0;i<v.length;i++){ if (i<n-1+d-1) continue; let s=0; for (let j=i-d+1;j<=i;j++) s+=k[j]; dd[i]=s/d; }
+  return {k,d:dd}; }
+function atrS(v,n=14){ const r=Array(v.length).fill(null); if (v.length<=n) return r;
+  const tr=v.map((x,i)=>i===0?x.high-x.low:Math.max(x.high-x.low,Math.abs(x.high-v[i-1].close),Math.abs(x.low-v[i-1].close)));
+  let a=tr.slice(1,n+1).reduce((s,x)=>s+x,0)/n; r[n]=a; for (let i=n+1;i<v.length;i++){ a=(a*(n-1)+tr[i])/n; r[i]=a; } return r; }
+function adxS(v,n=14){ const L=v.length, P=Array(L).fill(null), M=Array(L).fill(null), A=Array(L).fill(null); if (L<2*n+1) return {A,P,M};
+  const tr=[0], pd=[0], md=[0];
+  for (let i=1;i<L;i++){ const up=v[i].high-v[i-1].high, dn=v[i-1].low-v[i].low; pd.push(up>dn&&up>0?up:0); md.push(dn>up&&dn>0?dn:0);
+    tr.push(Math.max(v[i].high-v[i].low,Math.abs(v[i].high-v[i-1].close),Math.abs(v[i].low-v[i-1].close))); }
+  let st=0, sp=0, sm=0; for (let i=1;i<=n;i++){ st+=tr[i]; sp+=pd[i]; sm+=md[i]; }
+  const dx=Array(L).fill(null);
+  const calc = i => { P[i]=st===0?0:100*sp/st; M[i]=st===0?0:100*sm/st; const t=P[i]+M[i]; dx[i]=t===0?0:100*Math.abs(P[i]-M[i])/t; };
+  calc(n); for (let i=n+1;i<L;i++){ st=st-st/n+tr[i]; sp=sp-sp/n+pd[i]; sm=sm-sm/n+md[i]; calc(i); }
+  let a=0; for (let i=n;i<2*n;i++) a+=dx[i]; a/=n; A[2*n-1]=a; for (let i=2*n;i<L;i++){ a=(a*(n-1)+dx[i])/n; A[i]=a; }
+  return {A,P,M}; }
+function ichimoku(v){ const n=v.length; const med=(i,p)=>{ if (i<p-1) return null; let hh=-Infinity,ll=Infinity; for (let j=i-p+1;j<=i;j++){ hh=Math.max(hh,v[j].high); ll=Math.min(ll,v[j].low); } return (hh+ll)/2; };
+  const ten=[], kij=[], sa=[], sb=[];
+  for (let i=0;i<n;i++){ ten.push(med(i,9)); kij.push(med(i,26)); sa.push(ten[i]!=null&&kij[i]!=null?(ten[i]+kij[i])/2:null); sb.push(med(i,52)); }
+  return {ten,kij,sa,sb}; }
+function heikin(v){ const r=[]; let po=null,pc=null;
+  for (const x of v){ const c=(x.open+x.high+x.low+x.close)/4, o=po===null?(x.open+x.close)/2:(po+pc)/2;
+    r.push({time:x.time,open:o,high:Math.max(x.high,o,c),low:Math.min(x.low,o,c),close:c}); po=o; pc=c; } return r; }
+const lin = vals => velas.map((v,i)=>vals[i]==null?null:{time:v.time,value:vals[i]}).filter(Boolean);
+function linDesp(vals, k){ const n = velas.length; if (n<2) return []; const dt = velas[n-1].time - velas[n-2].time, out = [];
+  vals.forEach((x,i) => { if (x==null) return; const j = i+k; out.push({time: j<n ? velas[j].time : velas[n-1].time + (j-n+1)*dt, value:x}); }); return out; }
+
+/* ---------- gráfico principal ---------- */
+function opciones(extra){ return Object.assign({
+  layout:{background:{color:"transparent"},textColor:"#8691a8"},
+  grid:{vertLines:{color:"#182030"},horzLines:{color:"#182030"}},
+  timeScale:{timeVisible:true,borderColor:"#222a3a",rightOffset:4},
+  rightPriceScale:{borderColor:"#222a3a",minimumWidth:70},
+  crosshair:{mode:0}, autoSize:true }, extra||{}); }
+function crearSerie(){
+  lineasNiv = []; lineasH = [];
+  if (serie) chart.removeSeries(serie);
+  if (tipo==="linea") serie = chart.addLineSeries({color:"#5b9dff",lineWidth:2});
+  else if (tipo==="area") serie = chart.addAreaSeries({lineColor:"#5b9dff",topColor:"rgba(91,157,255,.35)",bottomColor:"rgba(91,157,255,0)",lineWidth:2});
+  else serie = chart.addCandlestickSeries({upColor:"#2ecc8f",downColor:"#ef5b6b",borderVisible:false,wickUpColor:"#2ecc8f",wickDownColor:"#ef5b6b"});
+}
+function asegurarGrafico(){
+  if (chart) return;
+  chart = LightweightCharts.createChart($("grafico"), opciones());
+  const o = c => ({color:c,lineWidth:1,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false});
+  sVol = chart.addHistogramSeries({priceFormat:{type:"volume"},priceScaleId:"vol",priceLineVisible:false,lastValueVisible:false});
+  chart.priceScale("vol").applyOptions({scaleMargins:{top:0.82,bottom:0}});
+  sEma = chart.addLineSeries(o("#f5a524")); sSma = chart.addLineSeries(o("#b48cff"));
+  sBbU = chart.addLineSeries(o("#5b9dff")); sBbM = chart.addLineSeries(Object.assign(o("#5b9dff"),{lineStyle:2})); sBbL = chart.addLineSeries(o("#5b9dff"));
+  sIT = chart.addLineSeries(o("#2ecc8f")); sIK = chart.addLineSeries(o("#ef5b6b")); sIA = chart.addLineSeries(Object.assign(o("#2ecc8f"),{lineStyle:2})); sIB = chart.addLineSeries(Object.assign(o("#ef5b6b"),{lineStyle:2}));
+  crearSerie(); visibilidad();
+  chart.timeScale().subscribeVisibleLogicalRangeChange(sincronizar(chart));
+  chart.subscribeClick(clickGrafico);
+  chart.subscribeCrosshairMove(p => leyenda(p.time ? mapaT[p.time] : velas[velas.length-1]));
+  aplicarSubs();
+}
+function visibilidad(){ sEma.applyOptions({visible:ind.ema}); sSma.applyOptions({visible:ind.sma}); [sBbU,sBbM,sBbL].forEach(s=>s.applyOptions({visible:ind.bb})); [sIT,sIK,sIA,sIB].forEach(s=>s.applyOptions({visible:ind.ichi})); }
+const datosSerie = () => (tipo==="linea"||tipo==="area") ? velas.map(v=>({time:v.time,value:v.close})) : tipo==="ha" ? heikin(velas) : velas;
+function leyenda(v){
+  if (!v){ $("leyenda").textContent = ""; return; }
+  $("leyenda").innerHTML = `<span>Ap ${fmt(v.open)}</span><span>Máx ${fmt(v.high)}</span><span>Mín ${fmt(v.low)}</span><span class="${v.close>=v.open?"sube":"baja"}">Cie ${fmt(v.close)}</span>` + (v.volume ? `<span>Vol ${compacto(v.volume)}</span>` : "");
+}
+function pintar(){
+  if (!velas.length) return;
+  serie.setData(datosSerie());
+  const c = velas.map(v=>v.close);
+  sEma.setData(lin(ema(c,20))); sSma.setData(lin(sma(c,50)));
+  const b = bollinger(c); sBbU.setData(lin(b.up)); sBbM.setData(lin(b.mid)); sBbL.setData(lin(b.lo));
+  if (ind.ichi){ const I = ichimoku(velas); sIT.setData(lin(I.ten)); sIK.setData(lin(I.kij)); sIA.setData(linDesp(I.sa,26)); sIB.setData(linDesp(I.sb,26)); }
+  else [sIT,sIK,sIA,sIB].forEach(s=>s.setData([]));
+  const hayVol = velas.some(v=>v.volume>0);
+  sVol.setData(ind.vol && hayVol ? velas.map(v=>({time:v.time,value:v.volume||0,color:v.close>=v.open?"#2ecc8f55":"#ef5b6b55"})) : []);
+  actualizarSubs(c);
+}
+function nivel(precio,titulo,color){ lineasNiv.push(serie.createPriceLine({price:precio,color,lineWidth:1,lineStyle:2,axisLabelVisible:true,title:titulo})); }
+function dibujarNiveles(){
+  lineasNiv.forEach(l=>serie.removePriceLine(l)); lineasNiv = [];
+  if (!analisis) return; const s = analisis.decision;
+  nivel(s.techo,"Ruptura ↑","#2ecc8f"); nivel(s.piso,"Ruptura ↓","#ef5b6b");
+  nivel(analisis.maximo,"Máx. reciente","#8691a8"); nivel(analisis.minimo,"Mín. reciente","#8691a8");
+  if (s.stop){ nivel(s.stop,"Stop","#ef5b6b"); nivel(s.objetivo,"Objetivo","#2ecc8f"); }
+}
+
+/* ---------- paneles inferiores ---------- */
+function sincronizar(origen){ return r => { if (bloqueo || !r) return; bloqueo = true;
+  [chart, ...Object.values(subs).map(s=>s.chart)].forEach(c => { if (c!==origen) c.timeScale().setVisibleLogicalRange(r); }); bloqueo = false; }; }
+function crearSub(k){
+  const ch = LightweightCharts.createChart($("g_"+k), opciones({timeScale:{visible:false,rightOffset:4,borderColor:"#222a3a"}}));
+  const L = (c,w) => ch.addLineSeries({color:c,lineWidth:w||2,priceLineVisible:false,lastValueVisible:true});
+  const guia = (s,p) => s.createPriceLine({price:p,color:"#8691a8",lineStyle:2,lineWidth:1,axisLabelVisible:false});
+  let s = {};
+  if (k==="rsi"){ s.r = L("#b48cff"); guia(s.r,70); guia(s.r,30); }
+  if (k==="macd"){ s.h = ch.addHistogramSeries({priceLineVisible:false,lastValueVisible:false}); s.m = L("#5b9dff",1); s.s = L("#f5a524",1); }
+  if (k==="est"){ s.k = L("#5b9dff",1); s.d = L("#f5a524",1); guia(s.k,80); guia(s.k,20); }
+  if (k==="atr"){ s.a = L("#f5a524"); }
+  if (k==="adx"){ s.a = L("#f5a524"); s.p = L("#2ecc8f",1); s.m = L("#ef5b6b",1); guia(s.a,25); }
+  ch.timeScale().subscribeVisibleLogicalRangeChange(sincronizar(ch));
+  subs[k] = {chart:ch, s};
+}
+function actualizarSubs(c){
+  c = c || velas.map(v=>v.close);
+  if (subs.rsi) subs.rsi.s.r.setData(lin(rsi(c)));
+  if (subs.macd){ const m = macd(c);
+    subs.macd.s.h.setData(velas.map((v,i)=>m.h[i]==null?null:{time:v.time,value:m.h[i],color:m.h[i]>=0?"#2ecc8f88":"#ef5b6b88"}).filter(Boolean));
+    subs.macd.s.m.setData(lin(m.m)); subs.macd.s.s.setData(lin(m.s)); }
+  if (subs.est){ const e = estocastico(velas); subs.est.s.k.setData(lin(e.k)); subs.est.s.d.setData(lin(e.d)); }
+  if (subs.atr) subs.atr.s.a.setData(lin(atrS(velas)));
+  if (subs.adx){ const x = adxS(velas); subs.adx.s.a.setData(lin(x.A)); subs.adx.s.p.setData(lin(x.P)); subs.adx.s.m.setData(lin(x.M)); }
+  const r = chart.timeScale().getVisibleLogicalRange();
+  if (r) Object.values(subs).forEach(x => x.chart.timeScale().setVisibleLogicalRange(r));
+}
+function aplicarSubs(){
+  SUBS.forEach(k => {
+    $("sub_"+k).style.display = ind[k] ? "" : "none";
+    if (ind[k] && !subs[k]) crearSub(k);
+    if (!ind[k] && subs[k]){ subs[k].chart.remove(); delete subs[k]; }
+  });
+}
+
+/* ---------- dibujo ---------- */
+function getDib(){ const d = LS("dib:"+simbolo, {l:[]});
+  if (!d.l){ d.l = [...(d.h||[]).map(p=>({k:"h",p})), ...(d.t||[]).map(t=>({k:"t",a:t.a,b:t.b}))]; delete d.h; delete d.t; } return d; }
+const setDib = d => GS("dib:"+simbolo, d);
+const FIB = [0,0.236,0.382,0.5,0.618,0.786,1];
+function dibujarDib(){
+  if (!serie) return;
+  lineasH.forEach(l=>serie.removePriceLine(l)); lineasH = [];
+  lineasT.forEach(s=>chart.removeSeries(s)); lineasT = [];
+  const marcas = [];
+  getDib().l.forEach(x => {
+    if (x.k==="h") lineasH.push(serie.createPriceLine({price:x.p,color:"#5b9dff",lineWidth:1,lineStyle:0,axisLabelVisible:true,title:"Mi línea"}));
+    else if (x.k==="t"){ const s = chart.addLineSeries({color:"#5b9dff",lineWidth:2,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false});
+      s.setData([{time:x.a.time,value:x.a.precio},{time:x.b.time,value:x.b.precio}]); lineasT.push(s); }
+    else if (x.k==="f") FIB.forEach(L => lineasH.push(serie.createPriceLine({price:x.b-(x.b-x.a)*L,color:"#b48cff",lineWidth:1,lineStyle:2,axisLabelVisible:true,title:"Fib "+(L*100).toFixed(1).replace(".0","")+"%"})));
+    else if (x.k==="z") [x.a.precio,x.b.precio].forEach(p => { const s = chart.addLineSeries({color:"#f5a524",lineWidth:2,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false});
+      s.setData([{time:x.a.time,value:p},{time:x.b.time,value:p}]); lineasT.push(s); });
+    else if (x.k==="x") marcas.push({time:x.time,position:"aboveBar",color:"#f5a524",shape:"arrowDown",text:x.texto});
+  });
+  marcas.sort((a,b)=>a.time-b.time); try { serie.setMarkers(marcas); } catch(e){}
+}
+const AVISOS = {h:"Toca el gráfico donde quieres la línea horizontal.", t:"Toca el primer punto de la línea de tendencia.", f:"Toca el primer extremo (máximo o mínimo) para el Fibonacci.", z:"Toca una esquina de la zona.", x:"Toca la vela donde quieres la nota."};
+function elegirHerr(h){ herr = herr===h ? null : h; pendiente = null; chipsDib(); $("aviso").textContent = herr ? AVISOS[herr] : ""; }
+function clickGrafico(p){
+  if (!herr || !p.point) return;
+  const precio = serie.coordinateToPrice(p.point.y); if (precio==null) return;
+  const time = p.time || chart.timeScale().coordinateToTime(p.point.x); const d = getDib();
+  if (herr==="h") d.l.push({k:"h",p:precio});
+  else if (herr==="x"){ if (!time) return; const texto = prompt("Texto de la nota:"); if (texto) d.l.push({k:"x",time,texto}); }
+  else {
+    if (!time) return;
+    if (!pendiente){ pendiente = {time,precio}; $("aviso").textContent = herr==="f" ? "Ahora toca el otro extremo." : "Ahora toca el segundo punto."; return; }
+    if (herr==="f") d.l.push({k:"f",a:pendiente.precio,b:precio});
+    else { if (time===pendiente.time) return; let a = pendiente, b = {time,precio}; if (b.time < a.time) [a,b] = [b,a]; d.l.push({k:herr,a,b}); }
+  }
+  setDib(d); herr = null; pendiente = null; $("aviso").textContent = ""; chipsDib(); dibujarDib();
+}
+function chipsDib(){
+  const full = $("cajaGrafico").classList.contains("full");
+  const items = [["h","— Horizontal"],["t","↗ Tendencia"],["f","Fibonacci"],["z","▭ Zona"],["x","T Texto"],["deshacer","↶ Deshacer"],["borrar","🗑 Borrar todo"],["ahora","⇥ Precio actual"],["full", full?"✕ Salir":"⛶ Pantalla completa"]];
+  $("chipDib").innerHTML = items.map(([k,t])=>`<button class="chip ${herr===k?"on":""}" data-k="${k}">${t}</button>`).join("");
+  $("chipDib").querySelectorAll(".chip").forEach(b => b.onclick = () => {
+    const k = b.dataset.k;
+    if (k==="borrar"){ if (confirm("¿Borrar todos tus dibujos de este activo?")){ setDib({l:[]}); dibujarDib(); } }
+    else if (k==="deshacer"){ const d = getDib(); d.l.pop(); setDib(d); dibujarDib(); }
+    else if (k==="ahora"){ if (chart) chart.timeScale().scrollToRealTime(); }
+    else if (k==="full"){ $("cajaGrafico").classList.toggle("full"); document.body.style.overflow = $("cajaGrafico").classList.contains("full") ? "hidden" : ""; chipsDib(); }
+    else elegirHerr(k);
+  });
+}
+
+/* ---------- chips ---------- */
+function chipsTf(){
+  $("chipTf").innerHTML = TFS.map(t=>`<button class="chip tf ${t===tf?"on":""}" data-v="${t}">${TF_ETIQ[t]||t}</button>`).join("");
+  $("chipTf").querySelectorAll(".chip").forEach(b => b.onclick = () => { tf = b.dataset.v; guardarPrefs(); chipsTf(); if (!esSeg(tf)) detenerVivo(); cargar(); });
+}
+function chipsTipo(){
+  $("chipTipo").innerHTML = TIPOS.map(([k,t])=>`<button class="chip ${k===tipo?"on":""}" data-v="${k}">${t}</button>`).join("");
+  $("chipTipo").querySelectorAll(".chip").forEach(b => b.onclick = () => { tipo = b.dataset.v; guardarPrefs(); chipsTipo();
+    if (!chart) return; const r = chart.timeScale().getVisibleLogicalRange(); crearSerie(); pintar(); dibujarNiveles(); dibujarDib(); if (r) chart.timeScale().setVisibleLogicalRange(r); });
+}
+function chipsInd(){
+  $("chipInd").innerHTML = INDS.map(([k,t])=>`<button class="chip ${ind[k]?"on":""}" data-v="${k}">${t}</button>`).join("");
+  $("chipInd").querySelectorAll(".chip").forEach(b => b.onclick = () => { const k = b.dataset.v; ind[k] = !ind[k]; guardarPrefs(); chipsInd();
+    if (!chart) return; visibilidad(); aplicarSubs(); pintar(); });
+}
+
+/* ---------- modo segundos (en vivo) ---------- */
+const CRIPTOS_BINANCE = ["BTC","ETH","XRP","BNB","SOL","DOGE","ADA","TRX","LINK","AVAX","DOT","LTC","BCH","SHIB"];
+const binanceSym = s => (s.endsWith("-USD") && CRIPTOS_BINANCE.includes(s.slice(0,-4))) ? s.slice(0,-4)+"USDT" : null;
+let base = [], ws = null, sondeo = null, vivoActivo = false, claveVivo = "", pendRender = null, ultNVivo = 0;
+function detenerVivo(){
+  vivoActivo = false; claveVivo = "";
+  if (sondeo){ clearTimeout(sondeo); sondeo = null; }
+  if (pendRender){ clearTimeout(pendRender); pendRender = null; }
+  if (ws){ ws.onclose = null; ws.close(); ws = null; }
+}
+function tick(p, sec, q){
+  const u = base[base.length-1];
+  if (!u || sec > u.time){ const o = u ? u.close : p; base.push({time:sec,open:o,high:Math.max(o,p),low:Math.min(o,p),close:p,volume:q||0}); if (base.length>8000) base.shift(); }
+  else if (sec === u.time){ u.high = Math.max(u.high,p); u.low = Math.min(u.low,p); u.close = p; u.volume += q||0; }
+  ultimosPx[simbolo] = p;
+  if (!pendRender) pendRender = setTimeout(() => { pendRender = null; if (vivoActivo && esSeg(tf)) renderVivo(false); }, 400);
+}
+function abrirWS(b){
+  try {
+    ws = new WebSocket(`wss://stream.binance.com:9443/ws/${b.toLowerCase()}@trade`);
+    ws.onmessage = ev => { const m = JSON.parse(ev.data); tick(+m.p, Math.floor(m.T/1000), +m.q); };
+    ws.onclose = () => { if (vivoActivo) setTimeout(() => { if (vivoActivo) abrirWS(b); }, 2000); };
+  } catch(e){ empezarSondeo(); }
+}
+function empezarSondeo(){
+  const f = async () => { if (!vivoActivo) return;
+    try { const r = await (await fetch("/api/precio?simbolo="+encodeURIComponent(simbolo))).json(); if (r.precio != null) tick(r.precio, Math.floor(Date.now()/1000), 0); } catch(e){}
+    if (vivoActivo) sondeo = setTimeout(f, 3000); };
+  f();
+}
+async function prepararVivo(){
+  detenerVivo(); base = []; vivoActivo = true; claveVivo = simbolo;
+  const b = binanceSym(simbolo);
+  if (b){
+    try { const k = await (await fetch(`https://api.binance.com/api/v3/klines?symbol=${b}&interval=1s&limit=1000`)).json();
+      if (Array.isArray(k)) base = k.map(x => ({time:Math.floor(x[0]/1000),open:+x[1],high:+x[2],low:+x[3],close:+x[4],volume:+x[5]}));
+      if (base.length){ abrirWS(b); return; } } catch(e){}
+  }
+  empezarSondeo();
+}
+function renderVivo(primera){
+  const n = parseInt(tf), agr = []; let cur = null;
+  for (const x of base){ const bk = Math.floor(x.time/n)*n;
+    if (!cur || cur.time !== bk){ cur = {time:bk,open:x.open,high:x.high,low:x.low,close:x.close,volume:x.volume||0}; agr.push(cur); }
+    else { cur.high = Math.max(cur.high,x.high); cur.low = Math.min(cur.low,x.low); cur.close = x.close; cur.volume += x.volume||0; } }
+  velas = agr.slice(-400); mapaT = {}; velas.forEach(v => mapaT[v.time] = v);
+  if (!velas.length){ $("aviso").textContent = "Esperando datos en vivo…"; return; }
+  if ($("aviso").textContent.startsWith("Esperando")) $("aviso").textContent = "";
+  const m = velas.length, r = primera ? null : chart.timeScale().getVisibleLogicalRange();
+  chart.applyOptions({timeScale:{timeVisible:true,secondsVisible:true}});
+  pintar();
+  let rango = {from:Math.max(0,m-90), to:m+4};
+  if (r){ const d = m - ultNVivo; rango = (r.to >= ultNVivo - 1) ? {from:r.from+d, to:r.to+d} : r; }
+  chart.timeScale().setVisibleLogicalRange(rango); ultNVivo = m;
+  const u = velas[m-1]; $("precio").textContent = fmt(u.close); leyenda(u);
+}
+
+/* ---------- gráfico: carga ---------- */
+async function pedirAnalisis(tfApi){
+  let d;
+  try { d = await (await fetch(`/api/analisis?simbolo=${encodeURIComponent(simbolo)}&tf=${tfApi}`)).json(); }
+  catch(e){ $("senal").textContent = "Sin conexión"; $("motivo").textContent = "No se pudo hablar con la app. Si estaba dormida, espera un minuto y recarga."; return null; }
+  if (d.error){ $("senal").className = "senal ESPERAR"; $("senal").textContent = "Sin datos"; $("motivo").textContent = d.error; return null; }
+  analisis = d; ultimosPx[simbolo] = d.precio;
+  $("precio").textContent = fmt(d.precio);
+  const c = $("cambio"); if (d.cambio!=null){ c.textContent = (d.cambio>=0?"▲ ":"▼ ")+Math.abs(d.cambio).toFixed(2)+"% hoy"; c.className = cls(d.cambio); } else c.textContent = "";
+  const s = d.decision;
+  $("senal").textContent = s.senal; $("senal").className = "senal "+s.senal;
+  $("motivo").textContent = s.motivo; $("fuerza").style.width = (s.puntos/4*100)+"%";
+  $("niveles").innerHTML = s.stop ? `<div><span class="suave">Stop sugerido</span><b>${fmt(s.stop)}</b></div><div><span class="suave">Objetivo</span><b>${fmt(s.objetivo)}</b></div>` : "";
+  $("tends").innerHTML = ["H1","M15","M5"].map(t=>`<div class="tend"><small>${t}</small><div class="${d.tendencias[t]}"><b>${d.tendencias[t]}</b></div></div>`).join("");
+  registrarSenal(d, tfApi);
+  return d;
+}
+async function cargar(){
+  const seg = esSeg(tf);
+  const d = await pedirAnalisis(seg ? "M1" : tf);
+  if (seg){
+    ultimaClave = "";
+    if (!vivoActivo || claveVivo !== simbolo) await prepararVivo();
+    renderVivo(true); dibujarNiveles(); dibujarDib(); return;
+  }
+  if (!d) return;
+  detenerVivo();
+  let ant = null; const clave = simbolo+"|"+tf+"|"+tipo;
+  if (clave===ultimaClave) ant = chart.timeScale().getVisibleLogicalRange();
+  let ult = -1; velas = d.velas.filter(v => v.time > ult && (ult = v.time, true));
+  mapaT = {}; velas.forEach(v => mapaT[v.time] = v);
+  chart.applyOptions({timeScale:{timeVisible:d.intradia,secondsVisible:false}});
+  pintar();
+  const n = velas.length;
+  chart.timeScale().setVisibleLogicalRange(ant || {from:Math.max(0,n-90), to:n+4});
+  ultimaClave = clave; leyenda(velas[n-1]); dibujarNiveles(); dibujarDib();
+}
+function cambiarActivo(s){ simbolo = s; ultimaClave = ""; herr = null; pendiente = null; $("aviso").textContent = ""; detenerVivo(); pintarEstrella(); chipsDib(); dibujarAlertas(); cargar(); }
+function elegirMercado(m){
+  document.querySelectorAll(".pill").forEach(p=>p.classList.toggle("on",p.dataset.m===m));
+  $("activo").innerHTML = mercados[m].map(a=>`<option value="${a.simbolo}">${a.nombre}</option>`).join("");
+  cambiarActivo(mercados[m][0].simbolo);
+}
+
+/* ---------- economía ---------- */
+async function cargarMacro(){
+  try { const f = await (await fetch("/api/macro")).json();
+    $("tablaMacro").innerHTML = f.map(x=>`<tr><td><b>${x.nombre}</b><div class="suave">${x.nota}</div></td>
+      <td class="num">${fmt(x.valor)}<div class="${cls(x.cambio)}">${x.cambio>=0?"▲":"▼"} ${Math.abs(x.cambio).toFixed(2)}%</div></td></tr>`).join(""); } catch(e){}
+}
+
+/* ---------- inicio: resumen y mapa de calor ---------- */
+let grupoMapa = "sp500", datosMapa = [];
+function pintarResumen(r){
+  $("resumen").innerHTML = r.map(x=>`<div class="rs" data-t="${x.t}"><small>${x.nombre}</small><b>${fmt(x.precio)}</b><span class="${cls(x.cambio||0)}">${pct(x.cambio)}</span></div>`).join("");
+  $("resumen").querySelectorAll(".rs").forEach(e => e.onclick = () => ir("grafico", e.dataset.t));
+}
+function colorCambio(p){
+  if (p==null) return "rgb(42,48,60)";
+  const t = Math.min(Math.abs(p)/3,1), base = [42,48,60], tgt = p>=0 ? [31,157,85] : [205,52,52];
+  return "rgb(" + base.map((b,i)=>Math.round(b+(tgt[i]-b)*t)).join(",") + ")";
+}
+function peor(fila,suma,lado){ const mx=Math.max(...fila.map(f=>f.a)), mn=Math.min(...fila.map(f=>f.a)), s2=suma*suma, l2=lado*lado; return Math.max(l2*mx/s2, s2/(l2*mn)); }
+function treemap(items,x,y,w,h){
+  const res = [], total = items.reduce((a,i)=>a+i.v,0); if (!total || w<=0 || h<=0) return res;
+  const k = w*h/total; let arr = items.map(i=>({it:i,a:i.v*k})).sort((a,b)=>b.a-a.a), rx=x, ry=y, rw=w, rh=h;
+  while (arr.length){
+    const lado = Math.min(rw,rh); let fila = [arr[0]], suma = arr[0].a, i = 1;
+    while (i<arr.length){ const nf=[...fila,arr[i]], ns=suma+arr[i].a; if (peor(nf,ns,lado) <= peor(fila,suma,lado)){ fila=nf; suma=ns; i++; } else break; }
+    arr = arr.slice(fila.length);
+    if (rw>=rh){ const cw=suma/rh; let cy=ry; fila.forEach(f=>{ const ch=f.a/cw; res.push({it:f.it,x:rx,y:cy,w:cw,h:ch}); cy+=ch; }); rx+=cw; rw-=cw; }
+    else { const ch=suma/rw; let cx=rx; fila.forEach(f=>{ const cw2=f.a/ch; res.push({it:f.it,x:cx,y:ry,w:cw2,h:ch}); cx+=cw2; }); ry+=ch; rh-=ch; }
+  }
+  return res;
+}
+function dibujarMapa(){
+  const cont = $("mapa"), W = cont.clientWidth; if (!W || !datosMapa.length) return;
+  const H = Math.round(Math.min(Math.max(W*1.3,380),640)); cont.style.height = H+"px"; cont.innerHTML = "";
+  const por = {}; datosMapa.forEach(d => (por[d.sector] = por[d.sector] || []).push(d));
+  const sectores = Object.entries(por).map(([n,l])=>({n,l,v:l.reduce((a,d)=>a+d.peso,0)}));
+  const frag = document.createDocumentFragment();
+  treemap(sectores.map(s=>({v:s.v,s})),0,0,W,H).forEach(r => {
+    const s = r.it.s, head = (r.h>46 && r.w>50) ? 16 : 0;
+    if (head){ const e = document.createElement("div"); e.className = "sec"; e.style.cssText = `left:${r.x}px;top:${r.y}px;width:${r.w-1}px;height:${head}px`; e.textContent = s.n; frag.appendChild(e); }
+    treemap(s.l.map(d=>({v:d.peso,d})), r.x, r.y+head, r.w, r.h-head).forEach(t => {
+      const d = t.it.d, w = t.w-1, h = t.h-1, e = document.createElement("div");
+      e.className = "t"; e.style.cssText = `left:${t.x}px;top:${t.y}px;width:${w}px;height:${h}px;background:${colorCambio(d.cambio)}`;
+      const fs = Math.max(9, Math.min(26, Math.sqrt(w*h)/4));
+      if (w>=30 && h>=18) e.innerHTML = `<b style="font-size:${fs}px">${d.t.replace("-USD","")}</b>` + (w>=46 && h>=34 && d.cambio!=null ? `<span style="font-size:${Math.max(9,fs*.62)}px">${pct(d.cambio)}</span>` : "");
+      e.onclick = () => ir("grafico", d.t); frag.appendChild(e);
+    });
+  });
+  cont.appendChild(frag);
+}
+function pintarMovers(){
+  const v = datosMapa.filter(d=>d.cambio!=null).sort((a,b)=>b.cambio-a.cambio);
+  const fila = d => `<div class="mv" data-t="${d.t}"><b>${d.t.replace("-USD","")}</b><span class="${cls(d.cambio)}">${pct(d.cambio)}</span></div>`;
+  $("suben").innerHTML = v.slice(0,6).map(fila).join(""); $("bajan").innerHTML = v.slice(-6).reverse().map(fila).join("");
+  document.querySelectorAll("#suben .mv, #bajan .mv").forEach(e => e.onclick = () => ir("grafico", e.dataset.t));
+}
+async function cargarMapa(){
+  if (!datosMapa.length) $("mapaEstado").textContent = "Cargando mapa…";
+  try { datosMapa = await (await fetch("/api/mapa?grupo="+grupoMapa)).json(); }
+  catch(e){ $("mapaEstado").textContent = "No se pudo cargar el mapa. Si la app estaba dormida, espera un minuto."; return; }
+  const ok = datosMapa.filter(d=>d.cambio!=null).length;
+  $("mapaEstado").textContent = ok ? "Tamaño aproximado según valor de mercado. Toca un cuadro para abrir su gráfico." : "Sin datos por ahora: Yahoo no respondió. Reintenta en un minuto.";
+  dibujarMapa(); pintarMovers();
+}
+async function cargarInicio(){
+  pintarFavs();
+  try { pintarResumen(await (await fetch("/api/resumen")).json()); } catch(e){}
+  cargarMapa();
+}
+
+/* ---------- arranque ---------- */
+(async()=>{
+  mercados = await (await fetch("/api/mercados")).json();
+  $("pills").innerHTML = Object.keys(mercados).map(m=>`<button class="pill" data-m="${m}">${m}</button>`).join("");
+  document.querySelectorAll(".pill").forEach(p => p.onclick = () => elegirMercado(p.dataset.m));
+  $("activo").onchange = e => cambiarActivo(e.target.value);
+  document.querySelectorAll("#nav button").forEach(b => b.onclick = () => ir(b.dataset.v));
+  document.querySelectorAll("#chipMapa .chip").forEach(b => b.onclick = () => { grupoMapa = b.dataset.g; datosMapa = [];
+    document.querySelectorAll("#chipMapa .chip").forEach(x=>x.classList.toggle("on",x===b)); $("mapa").innerHTML = ""; cargarMapa(); });
+  window.addEventListener("resize", () => { if (vista==="inicio") dibujarMapa(); });
+  chipsTf(); chipsTipo(); chipsInd(); chipsDib(); dibujarAlertas(); pintarSaldoSim();
+  ir("inicio");
+  setInterval(() => { vigilar();
+    if (vista==="inicio") cargarInicio();
+    else if (vista==="grafico" && chart){ if (esSeg(tf)) pedirAnalisis("M1"); else cargar(); }
+    else if (vista==="eco") cargarMacro(); }, 30000);
+})();
+</script>
+</body>
+</html>
