@@ -1,0 +1,75 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Atlas</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<style>
+body{margin:0;background:radial-gradient(circle at 50% 25%,#14325c,#050a17 70%) fixed;color:#e8f1ff;font:16px system-ui,sans-serif;padding-bottom:40px}
+header{padding:14px 16px 0;text-align:center}h1{margin:0;letter-spacing:10px;font-weight:300}main{padding:8px 12px;max-width:700px;margin:auto}
+svg{width:100%;touch-action:none}.mar{fill:#0d2a4d;stroke:#5fb4ff;stroke-width:1.5}path.pais{fill:#2b4166;stroke:#0d2a4d;stroke-width:.5}path.hay{fill:#4f7fb8}path.on{fill:#ffc857}.arco{fill:none;stroke:#ffc857;stroke-width:2;stroke-dasharray:6 5}
+button,a.b{font:inherit;background:#12233f;color:inherit;border:1px solid #2f4d7c;border-radius:20px;padding:8px 13px;margin:3px}button.s{background:#ffc857;color:#14120a}
+#ficha{position:fixed;left:0;right:0;bottom:0;max-height:62vh;overflow:auto;background:#0b1830;border-top:2px solid #ffc857;border-radius:20px 20px 0 0;padding:12px 16px 30px;display:none}
+.f{display:flex;justify-content:space-between;gap:10px;padding:11px 2px;border-bottom:1px solid #22385e;cursor:pointer}small{display:block;color:#93a9cc}.v{color:#4be38a}.r{color:#ff7b72}
+</style></head><body>
+<header><h1>ATLAS</h1><small>Gira el planeta y toca un país</small></header><main>
+<svg id="mapa" viewBox="0 0 600 600"></svg><div id="temas"></div><div id="cont"></div><div id="det"></div>
+</main><div id="ficha"></div>
+<script>
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// código: [id del mapa, lon, lat, zona horaria, abre, cierra, pausa]
+const G={CO:[170,-74,4.6,"America/Bogota","9:30","16:00"],MX:[484,-99,19.4,"America/Mexico_City","8:30","15:00"],BR:[76,-46.6,-23.5,"America/Sao_Paulo","10:00","18:00"],CL:[152,-70.6,-33.4,"America/Santiago","9:30","16:00"],US:[840,-74,40.7,"America/New_York","9:30","16:00"],CA:[124,-79.4,43.7,"America/Toronto","9:30","16:00"],GB:[826,-.1,51.5,"Europe/London","8:00","16:30"],DE:[276,8.7,50.1,"Europe/Berlin","9:00","17:30"],FR:[250,2.3,48.9,"Europe/Paris","9:00","17:30"],ES:[724,-3.7,40.4,"Europe/Madrid","9:00","17:30"],CH:[756,8.5,47.4,"Europe/Zurich","9:00","17:30"],JP:[392,139.7,35.7,"Asia/Tokyo","9:00","15:30",["11:30","12:30"]],CN:[156,121.5,31.2,"Asia/Shanghai","9:30","15:00",["11:30","13:00"]],HK:[344,114.2,22.3,"Asia/Hong_Kong","9:30","16:00",["12:00","13:00"]],KR:[410,127,37.6,"Asia/Seoul","9:00","15:30"],TW:[158,121.5,25,"Asia/Taipei","9:00","13:30"],IN:[356,72.9,19,"Asia/Kolkata","9:15","15:30"],SG:[702,103.8,1.3,"Asia/Singapore","9:00","17:00",["12:00","13:00"]],SA:[682,46.7,24.7,"Asia/Riyadh","10:00","15:00"],AU:[36,151.2,-33.9,"Australia/Sydney","10:00","16:00"]};
+const ID={AR:32,ZA:710,NG:566,EG:818,TR:792,ID:360,TH:764,VN:704,PH:608,AE:784,IT:380,NL:528,SE:752,NO:578,PL:616,RU:643,PE:604,UY:858,PA:591,EC:218,NZ:554,MA:504,KE:404};
+const min=t=>{const[h,m]=t.split(":");return h*60+ +m};
+function estado(c){const g=G[c],p=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:g[3],weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ const n=p.hour*60+ +p.minute,libre=c==="SA"?["Fri","Sat"]:["Sat","Sun"];
+ const ab=!libre.includes(p.weekday)&&n>=min(g[4])&&n<min(g[5])&&!(g[6]&&n>=min(g[6][0])&&n<min(g[6][1]));
+ return{ab,hora:p.hour+":"+p.minute,txt:`${g[4]} a ${g[5]}${g[6]?` (pausa ${g[6].join("–")})`:""} hora local`}}
+let P=[],capa,sel="Todos";
+const num=c=>G[c]?G[c][0]:ID[c];
+function lista(){
+ $("cont").innerHTML=["Todos",...new Set(P.map(p=>p.continente))].map(c=>`<button class="${c===sel?"s":""}" data-c="${c}">${c}</button>`).join("");
+ $("cont").querySelectorAll("button").forEach(b=>b.onclick=()=>{sel=b.dataset.c;lista()});
+ const l=P.filter(p=>sel==="Todos"||p.continente===sel),ids=new Set(l.map(p=>num(p.cod)));
+ const g0=l.find(p=>G[p.cod]);if(sel!=="Todos"&&g0)girar(g0.cod);
+ const bolsas=l.filter(p=>G[p.cod]).map(p=>({...p,e:estado(p.cod)})).sort((a,b)=>b.e.ab-a.e.ab);
+ $("det").innerHTML=`<h2>Bolsas del mundo</h2>${bolsas.map(p=>`<div class="f" data-p="${p.cod}"><span><b>${esc(p.bolsa)}</b><small>${esc(p.nombre)} · ${p.e.txt}</small></span><span class="${p.e.ab?"v":"r"}">${p.e.ab?"● Abierta":"● Cerrada"}<small>${p.e.hora}</small></span></div>`).join("")||"<p>Sin bolsas en esta región todavía.</p>"}
+ <small>Horario habitual aproximado; no incluye festivos.</small><h2>Países</h2>${l.map(p=>`<button data-p="${p.cod}">${esc(p.nombre)}</button>`).join("")}`;
+ $("det").querySelectorAll("[data-p]").forEach(e=>e.onclick=()=>pais(e.dataset.p));
+}
+function abrir(html){const f=$("ficha");f.innerHTML=`<button id="vol">✕ Cerrar</button>${html}`;f.style.display="block";f.scrollTop=0;$("vol").onclick=()=>f.style.display="none"}
+async function pais(c,nombre){
+ const p=P.find(p=>p.cod===c);
+ if(!p){abrir(`<h2>${esc(nombre)}</h2><p>Atlas todavía no tiene ficha de este país.</p>`);return}
+ girar(c);const e=G[c]&&estado(c),f=v=>new Intl.NumberFormat("es-CO",{notation:"compact",maximumFractionDigits:1}).format(v);
+ const cab=`<h2>${esc(p.nombre)}</h2><p>${esc(p.continente)} · ${esc(p.moneda)}${e?`<br>Bolsa de ${esc(p.bolsa)}: <b class="${e.ab?"v":"r"}">${e.ab?"abierta":"cerrada"}</b><small>${e.txt} · allá son las ${e.hora}</small>`:""}</p>`;
+ abrir(cab+"<p>Cargando economía y empresas…</p>");const turno=c;actual=c;
+ let d;try{d=await(await fetch("/api/atlas/pais?cod="+c,{signal:AbortSignal.timeout(25000)})).json()}catch(x){if(actual===turno)abrir(cab+"<p>La consulta tardó demasiado. Toca el país otra vez.</p>");return}
+ if(actual!==turno||$("ficha").style.display==="none")return;
+ abrir(cab+`<h3>Empresas y mercado</h3>${d.activos.map(a=>`<a class="f" style="color:inherit;text-decoration:none" href="/mercados?ver=${encodeURIComponent(a.t)}"><span><b>${esc(a.nombre)}</b><small>${esc(a.descripcion)}</small></span>›</a>`).join("")||"<p>Sin bolsa en Atlas todavía.</p>"}
+ <h3>Economía</h3>${Object.values(d.banco_mundial||{}).map(x=>`<div class="f"><span>${esc(x.etiqueta)}<small>Banco Mundial, ${x.anio}</small></span><b>${f(x.valor)}${x.unidad==="%"?"%":""}</b></div>`).join("")||"<p>El Banco Mundial no respondió.</p>"}
+ ${Object.values(d.fmi||{}).length?"<h3>Proyecciones del FMI</h3>":""}${Object.values(d.fmi||{}).map(x=>`<div class="f"><span>${esc(x.etiqueta)}</span><b>${x.proy.map(([a,y])=>a+": "+f(y)+"%").join(" · ")}</b></div>`).join("")}`);
+}
+// el mundo conectado: quién pesa en cada tema
+const T={"Petróleo":["SA US RU CA BR AE NO CO","Grandes productores. Cuando el crudo se mueve, lo sienten sus petroleras y monedas."],"Chips":["TW KR US NL JP CN","Taiwán y Corea fabrican, EE. UU. diseña, Países Bajos y Japón aportan las máquinas."],"Cobre":["CL PE CN US","Chile y Perú lo extraen; China es el mayor comprador."],"Autos":["CN JP DE US KR MX","Fábricas y cadenas de piezas entre Asia, Europa y Norteamérica."],"Café":["BR VN CO","Brasil, Vietnam y Colombia están entre los mayores productores."]};
+let actual,proj,dib=()=>{},tema=null;
+function girar(c){if(!proj||!G[c])return;proj.rotate([-G[c][1],-G[c][2]]);dib()}
+function temas(){$("temas").innerHTML=Object.keys(T).map(t=>`<button class="${t===tema?"s":""}">${t}</button>`).join("");
+ $("temas").querySelectorAll("button").forEach(b=>b.onclick=()=>{tema=b.textContent;temas();const l=T[tema][0].split(" ");girar(l.find(c=>G[c]));
+  abrir(`<h2>${tema}</h2><p>${T[tema][1]}</p>${l.map(c=>`<button data-p="${c}">${esc(P.find(p=>p.cod===c)?.nombre||c)}</button>`).join("")}`);
+  $("ficha").querySelectorAll("[data-p]").forEach(e=>e.onclick=()=>pais(e.dataset.p));dib()})}
+async function mapa(){
+ const w=await(await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json")).json();
+ const s=d3.select("#mapa");proj=d3.geoOrthographic().fitExtent([[5,5],[595,595]],{type:"Sphere"}).rotate([74,-10]);
+ const ruta=d3.geoPath(proj),de=id=>P.find(p=>num(p.cod)===+id),xy=c=>[G[c][1],G[c][2]];
+ const mar=s.append("path").datum({type:"Sphere"}).attr("class","mar");
+ capa=s.append("g");const paises=capa.selectAll("path").data(topojson.feature(w,w.objects.countries).features).join("path").on("click",(ev,d)=>pais(de(d.id)?.cod,d.properties.name));
+ const arcos=s.append("g"),pts=s.append("g").selectAll("circle").data(Object.keys(G)).join("circle").on("click",(ev,c)=>pais(c));
+ dib=()=>{mar.attr("d",ruta);const l=tema?T[tema][0].split(" "):[];
+  paises.attr("d",ruta).attr("class",d=>{const p=de(d.id);return "pais"+(p?(l.includes(p.cod)||(!tema&&p.cod===actual)?" on":" hay"):"")});
+  const con=l.filter(c=>G[c]);arcos.selectAll("path").data(con.slice(1)).join("path").attr("class","arco").attr("d",c=>ruta({type:"LineString",coordinates:[xy(con[0]),xy(c)]}));
+  const centro=proj.invert([300,300]);
+  pts.attr("cx",c=>proj(xy(c))[0]).attr("cy",c=>proj(xy(c))[1]).attr("r",7).attr("fill",c=>estado(c).ab?"#4be38a":"#ff7b72").attr("display",c=>d3.geoDistance(xy(c),centro)<1.5?null:"none")};
+ s.call(d3.drag().clickDistance(8).on("drag",ev=>{const r=proj.rotate();proj.rotate([r[0]+ev.dx*.35,Math.max(-60,Math.min(60,r[1]-ev.dy*.35))]);dib()}));dib();
+}
+(async()=>{try{P=await(await fetch("/api/atlas/paises")).json();lista();temas()}catch(e){$("det").textContent="No se pudo cargar Atlas."}
+ try{await mapa()}catch(e){$("mapa").outerHTML="<p>El mapa no cargó; usa la lista.</p>"}})();
+</script></body></html>
