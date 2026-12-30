@@ -1,0 +1,3041 @@
+r1000,AAPL,Apple,Tecnología,3450648438
+r1000,MSFT,Microsoft,Tecnología,2302569444
+r1000,NVDA,Nvidia,Tecnología,2097103448
+r1000,AMZN,Amazon.Com Inc,Consumo cíclico,1724718423
+r1000,AVGO,Broadcom Inc,Tecnología,1151032682
+r1000,GOOGL,Alphabet Class A,Comunicación,1104744440
+r1000,META,Meta Platforms Class A,Comunicación,1063732891
+r1000,GOOG,Alphabet Class C,Comunicación,901860871
+r1000,LLY,Eli Lilly,Salud,773175894
+r1000,BRK-B,Berkshire Hathaway Inc Class B,Finanzas,736103684
+r1000,TSLA,Tesla Inc,Consumo cíclico,718491648
+r1000,MU,Micron Technology,Tecnología,601785762
+r1000,JPM,Jpmorgan Chase & Co,Finanzas,570726906
+r1000,V,Visa Class A,Finanzas,519959601
+r1000,AMD,Advanced Micro Devices,Tecnología,482343588
+r1000,XOM,Exxonmobil Holdings Corp,Energía,442077242
+r1000,JNJ,Johnson & Johnson,Salud,439058781
+r1000,WMT,Walmart,Consumo básico,383830703
+r1000,MA,Mastercard Class A,Finanzas,370959837
+r1000,ABBV,Abbvie,Salud,362994922
+r1000,COST,Costco Wholesale Corp,Consumo básico,327747729
+r1000,CSCO,Cisco Systems Inc,Tecnología,327342132
+r1000,SPCX,Space Exploration Technologies Cor,Comunicación,293040997
+r1000,PG,Procter & Gamble,Consumo básico,284331350
+r1000,PLTR,Palantir Technologies Class A,Tecnología,281219593
+r1000,KO,Coca-Cola,Consumo básico,258343651
+r1000,CVX,Chevron,Energía,254031875
+r1000,GE,Ge Aerospace,Industriales,251916232
+r1000,PANW,Palo Alto Networks,Tecnología,250042508
+r1000,HD,Home Depot,Consumo cíclico,243542025
+r1000,MRK,Merck & Co,Salud,242506091
+r1000,UNH,Unitedhealth Group,Salud,215106498
+r1000,BAC,Bank Of America,Finanzas,204653210
+r1000,PM,Philip Morris International,Consumo básico,197336908
+r1000,RTX,Rtx,Industriales,196176865
+r1000,IBM,International Business Machines Co,Tecnología,182354866
+r1000,AMGN,Amgen Inc,Salud,179807028
+r1000,INTC,Intel Corporation,Tecnología,179091110
+r1000,NFLX,Netflix,Comunicación,178399658
+r1000,TXN,Texas Instrument,Tecnología,177889596
+r1000,TMO,Thermo Fisher Scientific,Salud,176036761
+r1000,AMAT,Applied Material,Tecnología,174210773
+r1000,CAT,Caterpillar Inc,Industriales,169588870
+r1000,LIN,Linde Plc,Materiales,164105113
+r1000,CRWD,Crowdstrike Holdings Class A,Tecnología,163715963
+r1000,LRCX,Lam Research,Tecnología,161512951
+r1000,WFC,Wells Fargo,Finanzas,161312801
+r1000,DIS,Walt Disney,Comunicación,161281927
+r1000,GS,Goldman Sachs Group,Finanzas,159100398
+r1000,GILD,Gilead Sciences,Salud,145647734
+r1000,MCD,Mcdonalds Corp,Consumo cíclico,142306305
+r1000,VZ,Verizon Communications Inc,Comunicación,141337949
+r1000,ANET,Arista Networks,Tecnología,139136850
+r1000,KLAC,Kla,Tecnología,131860984
+r1000,WELL,Welltower,Inmobiliario,129684638
+r1000,PEP,Pepsico,Consumo básico,129349911
+r1000,APH,Amphenol Corp Class A,Tecnología,128799157
+r1000,MS,Morgan Stanley,Finanzas,127795215
+r1000,GEV,Ge Vernova,Industriales,127409994
+r1000,ABT,Abbott Laboratories,Salud,127347612
+r1000,ORCL,Oracle,Tecnología,126902989
+r1000,C,Citigroup,Finanzas,125280834
+r1000,SHOP,Shopify Subordinate Voting Class A,Tecnología,124016095
+r1000,UNP,Union Pacific,Industriales,119912294
+r1000,QCOM,Qualcomm,Tecnología,118114847
+r1000,NEE,Nextera Energy,Servicios públicos,117589325
+r1000,ADI,Analog Devices,Tecnología,117337169
+r1000,BLK,Blackrock,Finanzas,117024120
+r1000,PFE,Pfizer,Salud,111659715
+r1000,AXP,American Express,Finanzas,111440930
+r1000,DE,Deere,Industriales,109273491
+r1000,COP,Conocophillips,Energía,108997298
+r1000,TJX,Tjx,Consumo cíclico,105353522
+r1000,T,At&T,Comunicación,104335011
+r1000,SCHW,Charles Schwab,Finanzas,104295500
+r1000,ACN,Accenture Plc Class A,Tecnología,99448878
+r1000,DHR,Danaher,Salud,99057607
+r1000,ISRG,Intuitive Surgical,Salud,97572176
+r1000,SPGI,S&P Global,Finanzas,94044746
+r1000,VRTX,Vertex Pharmaceuticals,Salud,93351525
+r1000,PGR,Progressive,Finanzas,91950669
+r1000,CRM,Salesforce,Tecnología,91952515
+r1000,MRVL,Marvell Technology,Tecnología,91694634
+r1000,LOW,Lowes Companies Inc,Consumo cíclico,90230430
+r1000,MO,Altria Group,Consumo básico,88942475
+r1000,MCK,Mckesson Corp,Salud,88563132
+r1000,ETN,Eaton Plc,Industriales,87766643
+r1000,LMT,Lockheed Martin,Industriales,87542287
+r1000,CB,Chubb,Finanzas,87226122
+r1000,ADP,Automatic Data Processing,Industriales,86655024
+r1000,BMY,Bristol Myers Squibb,Salud,86516026
+r1000,BA,Boeing,Industriales,85633566
+r1000,ANT,Anthropic Class A,Tecnología,84346514
+r1000,PLD,Prologis Reit,Inmobiliario,83630288
+r1000,UBER,Uber Technologies,Industriales,83393247
+r1000,PH,Parker-Hannifin,Industriales,82978267
+r1000,MDT,Medtronic Plc,Salud,82386838
+r1000,BKNG,Booking Holdings,Consumo cíclico,82311104
+r1000,SBUX,Starbucks Corp,Consumo cíclico,82302334
+r1000,WDC,Western Digital Corp,Tecnología,80033686
+r1000,CME,Cme Group Class A,Finanzas,79364788
+r1000,NEM,Newmont,Materiales,79266246
+r1000,APP,Applovin Class A,Comunicación,75855842
+r1000,SO,Southern,Servicios públicos,75482706
+r1000,FTNT,Fortinet,Tecnología,73975789
+r1000,SYK,Stryker,Salud,73155548
+r1000,REGN,Regeneron Pharmaceuticals,Salud,72871794
+r1000,CVS,Cvs Health,Salud,72314981
+r1000,MRSH,Marsh,Finanzas,70905001
+r1000,ICE,Intercontinental Exchange Inc,Finanzas,70805771
+r1000,SPOT,Spotify Technology,Comunicación,70627736
+r1000,COF,Capital One Financial Corp,Finanzas,70538606
+r1000,DUK,Duke Energy Corp,Servicios públicos,70428515
+r1000,NET,Cloudflare Class A,Tecnología,69739024
+r1000,MPC,Marathon Petroleum,Energía,68564239
+r1000,EQIX,Equinix Reit,Inmobiliario,68339307
+r1000,MMM,3M,Industriales,67977887
+r1000,GD,General Dynamics Corp,Industriales,67460683
+r1000,SNDK,Sandisk,Tecnología,67452110
+r1000,CMCSA,Comcast Class A,Comunicación,66010674
+r1000,BNY,Bank Of New York Mellon Corp,Finanzas,65907581
+r1000,HWM,Howmet Aerospace,Industriales,65485025
+r1000,VLO,Valero Energy Corp,Energía,64826708
+r1000,PSX,Phillips 66,Energía,64664889
+r1000,MSI,Motorola Solutions,Tecnología,64266085
+r1000,SNOW,Snowflake,Tecnología,63806700
+r1000,MAR,Marriott International Class A,Consumo cíclico,63464351
+r1000,WM,Waste Management Inc,Industriales,63374123
+r1000,CSX,Csx,Industriales,63365813
+r1000,PWR,Quanta Services Inc,Industriales,62602252
+r1000,AMT,American Tower Reit,Inmobiliario,62384159
+r1000,TT,Trane Technologies Plc,Industriales,62265819
+r1000,DELL,Dell Technologies Inc Class C,Tecnología,61882080
+r1000,EMR,Emerson Electric,Industriales,61343511
+r1000,MRNA,Moderna,Salud,60269508
+r1000,BX,Blackstone,Finanzas,60137336
+r1000,WMB,Williams,Energía,59047697
+r1000,CDNS,Cadence Design Systems,Tecnología,58357157
+r1000,UPS,United Parcel Service Inc Class B,Industriales,58001725
+r1000,USB,Us Bancorp,Finanzas,57997986
+r1000,MDLZ,Mondelez International Class A,Consumo básico,57600393
+r1000,SNPS,Synopsys,Tecnología,57135510
+r1000,JCI,Johnson Controls International Plc,Industriales,57021088
+r1000,ADBE,Adobe Inc,Tecnología,56995330
+r1000,GLW,Corning,Tecnología,56816337
+r1000,ELV,Elevance Health,Salud,56759928
+r1000,SHW,Sherwin Williams,Materiales,56496619
+r1000,HLT,Hilton Worldwide Holdings,Consumo cíclico,56380505
+r1000,RCL,Royal Caribbean Group,Consumo cíclico,55935810
+r1000,PNC,Pnc Financial Services Group,Finanzas,55379551
+r1000,ABNB,Airbnb Class A,Consumo cíclico,55298998
+r1000,ITW,Illinois Tool Inc,Industriales,55249804
+r1000,NOW,Servicenow,Tecnología,54612073
+r1000,TRV,Travelers Companies,Finanzas,54389540
+r1000,CL,Colgate-Palmolive,Consumo básico,54242106
+r1000,NOC,Northrop Grumman Corp,Industriales,53704682
+r1000,CTAS,Cintas,Industriales,53472888
+r1000,ECL,Ecolab,Materiales,53225340
+r1000,TMUS,T Mobile Us Inc,Comunicación,53179037
+r1000,TGT,Target Corp,Consumo básico,52578464
+r1000,EOG,Eog Resources,Energía,51984380
+r1000,SPG,Simon Property Group Reit Inc,Inmobiliario,51507208
+r1000,FCX,Freeport Mcmoran Inc,Materiales,51466439
+r1000,ORLY,Oreilly Automotive Inc,Consumo cíclico,51331102
+r1000,HON,Honeywell International Inc,Industriales,51250100
+r1000,NSC,Norfolk Southern Corp,Industriales,51032179
+r1000,INTU,Intuit,Tecnología,50832838
+r1000,CEG,Constellation Energy Corp,Servicios públicos,50017739
+r1000,GM,General Motors,Consumo cíclico,49803025
+r1000,MCO,Moodys Corp,Finanzas,49759002
+r1000,TDG,Transdigm Group,Industriales,49751572
+r1000,AJG,Arthur J Gallagher,Finanzas,49591157
+r1000,CI,Cigna,Salud,47998972
+r1000,HCA,Hca Healthcare,Salud,47491315
+r1000,COR,Cencora,Salud,46922318
+r1000,AON,Aon Plc Class A,Finanzas,46892989
+r1000,AEP,American Electric Power Inc,Servicios públicos,46656872
+r1000,VRT,Vertiv Holdings Class A,Industriales,46471265
+r1000,MPWR,Monolithic Power Systems,Tecnología,46353284
+r1000,URI,United Rentals,Industriales,46042106
+r1000,SLB,Slb,Energía,45773300
+r1000,APD,Air Products And Chemicals,Materiales,45669929
+r1000,DASH,Doordash Class A,Consumo cíclico,45547738
+r1000,FDX,Fedex Corp,Industriales,45061259
+r1000,KMB,Kimberly Clark,Consumo básico,44883966
+r1000,BSX,Boston Scientific Corp,Salud,44862279
+r1000,LNG,Cheniere Energy,Energía,44489753
+r1000,GWW,Ww Grainger Inc,Industriales,43767214
+r1000,CAH,Cardinal Health,Salud,43639904
+r1000,KKR,Kkr And Co Inc,Finanzas,43545600
+r1000,TRGP,Targa Resources,Energía,43503182
+r1000,ALL,Allstate Corp,Finanzas,43448497
+r1000,DLR,Digital Realty Trust Reit,Inmobiliario,43133479
+r1000,KMI,Kinder Morgan,Energía,42682230
+r1000,EW,Edwards Lifesciences,Salud,42567154
+r1000,CRH,Crh Public Limited Plc,Materiales,42535650
+r1000,FAST,Fastenal,Industriales,42493661
+r1000,ROST,Ross Stores,Consumo cíclico,42171989
+r1000,MNST,Monster Beverage,Consumo básico,42020515
+r1000,CMI,Cummins Inc,Industriales,41339204
+r1000,BDX,Becton Dickinson,Salud,40601840
+r1000,IDXX,Idexx Laboratories,Salud,39572200
+r1000,D,Dominion Energy,Servicios públicos,39538706
+r1000,HPE,Hewlett Packard Enterprise,Tecnología,39446495
+r1000,PCAR,Paccar Inc,Industriales,39112551
+r1000,PSA,Public Storage Reit,Inmobiliario,39087067
+r1000,NUE,Nucor,Materiales,39025117
+r1000,O,Realty Income Reit,Inmobiliario,38990645
+r1000,OKE,Oneok,Energía,38975672
+r1000,DDOG,Datadog Inc Class A,Tecnología,38730757
+r1000,CVNA,Carvana Class A,Consumo cíclico,37746291
+r1000,AFL,Aflac,Finanzas,37460484
+r1000,AME,Ametek,Industriales,37423315
+r1000,DAL,Delta Air Lines,Industriales,37123235
+r1000,LITE,Lumentum Holdings,Tecnología,36441052
+r1000,HOOD,Robinhood Markets Class A,Finanzas,36249797
+r1000,HONA,Honeywell Aerospace Inc,Industriales,36023086
+r1000,AZO,Autozone,Consumo cíclico,35875631
+r1000,TFC,Truist Financial,Finanzas,35805413
+r1000,KEYS,Keysight Technologies,Tecnología,35772085
+r1000,VMRK,Vivmark Residential,Inmobiliario,35753768
+r1000,CMG,Chipotle Mexican Grill,Consumo cíclico,35551966
+r1000,SRE,Sempra,Servicios públicos,35407874
+r1000,HUM,Humana,Salud,35113599
+r1000,A,Agilent Technologies,Salud,35054449
+r1000,LHX,L3Harris Technologies,Industriales,34958685
+r1000,NDAQ,Nasdaq Inc,Finanzas,34865773
+r1000,BE,Bloom Energy Class A,Industriales,34432690
+r1000,RSG,Republic Services,Industriales,34174227
+r1000,XEL,Xcel Energy Inc,Servicios públicos,34080155
+r1000,ADSK,Autodesk,Tecnología,33770585
+r1000,COHR,Coherent,Tecnología,33727604
+r1000,FERG,Ferguson Enterprises,Industriales,33637788
+r1000,WAB,Westinghouse Air Brake Technologie,Industriales,33581232
+r1000,APO,Apollo Global Management,Finanzas,33561611
+r1000,ETR,Entergy Corp,Servicios públicos,33311730
+r1000,MET,Metlife,Finanzas,32927984
+r1000,ROP,Roper Technologies,Tecnología,32830886
+r1000,VTR,Ventas Reit,Inmobiliario,32804657
+r1000,BKR,Baker Hughes Class A,Energía,32431898
+r1000,PYPL,Paypal Holdings,Finanzas,32320317
+r1000,YUM,Yum Brands,Consumo cíclico,32292160
+r1000,F,Ford Motor Co,Consumo cíclico,31937872
+r1000,EXC,Exelon Corp,Servicios públicos,31910360
+r1000,GRMN,Garmin,Consumo cíclico,31905267
+r1000,RBLX,Roblox Class A,Comunicación,31820316
+r1000,VYLR,Vylor,Consumo básico,31676635
+r1000,WAT,Waters Corp,Salud,31589234
+r1000,BIIB,Biogen,Salud,31419733
+r1000,KDP,Keurig Dr Pepper Inc,Consumo básico,31282657
+r1000,DVN,Devon Energy,Energía,31113896
+r1000,MSCI,Msci,Finanzas,31052063
+r1000,NU,Nu Holdings Class A,Finanzas,30826697
+r1000,ED,Consolidated Edison,Servicios públicos,30532309
+r1000,ROK,Rockwell Automation,Industriales,30475747
+r1000,WCN,Waste Connections,Industriales,30282617
+r1000,TTWO,Take Two Interactive Software,Comunicación,29884335
+r1000,EBAY,Ebay,Consumo cíclico,29522269
+r1000,TEVA,Teva Pharmaceutical Industries,Salud,29457585
+r1000,VST,Vistra,Servicios públicos,29445373
+r1000,IQV,Iqvia Holdings Inc,Salud,29384015
+r1000,FITB,Fifth Third Bancorp,Finanzas,29235702
+r1000,AMP,Ameriprise Finance Inc,Finanzas,28668178
+r1000,STT,State Street,Finanzas,28453846
+r1000,NKE,Nike Class B,Consumo cíclico,28412136
+r1000,AU,Anglogold Ashanti Plc,Materiales,27876852
+r1000,VEEV,Veeva Systems Class A,Salud,27735881
+r1000,AIG,American International Group,Finanzas,27510690
+r1000,NTRA,Natera,Salud,27287209
+r1000,CBOE,Cboe Global Markets,Finanzas,27285008
+r1000,SYY,Sysco,Consumo básico,27169160
+r1000,CBRE,Cbre Group Class A,Inmobiliario,27073130
+r1000,CARR,Carrier Global,Industriales,27049055
+r1000,XYZ,Block Class A,Finanzas,26962326
+r1000,WEC,Wec Energy Group,Servicios públicos,26811022
+r1000,FIX,Comfort Systems Usa,Industriales,26486309
+r1000,INSM,Insmed,Salud,26197772
+r1000,VMC,Vulcan Materials,Materiales,26083463
+r1000,UAL,United Airlines Holdings,Industriales,25972804
+r1000,CCL,Carnival Corp Ltd,Consumo cíclico,25969785
+r1000,CCI,Crown Castle,Inmobiliario,25960804
+r1000,TER,Teradyne,Tecnología,25690368
+r1000,FANG,Diamondback Energy,Energía,25643562
+r1000,PRU,Prudential Financial Inc,Finanzas,25615868
+r1000,OXY,Occidental Petroleum Corp,Energía,25588722
+r1000,PEG,Public Service Enterprise Group,Servicios públicos,25488376
+r1000,KR,Kroger,Consumo básico,25468012
+r1000,PAYX,Paychex,Industriales,25282533
+r1000,GEHC,Ge Healthcare Technologies,Salud,25042272
+r1000,DHI,D R Horton,Consumo cíclico,24575759
+r1000,CIEN,Ciena,Tecnología,24015706
+r1000,HIG,Hartford Insurance Group,Finanzas,23886083
+r1000,IBKR,Interactive Brokers Group Inc Clas,Finanzas,23869720
+r1000,RVMD,Revolution Medicines,Salud,23795792
+r1000,ZTS,Zoetis Inc Class A,Salud,23570510
+r1000,RMD,Resmed,Salud,23532588
+r1000,MLM,Martin Marietta Materials,Materiales,23518242
+r1000,MTD,Mettler Toledo,Salud,23504750
+r1000,MCHP,Microchip Technology Inc,Tecnología,23328760
+r1000,P,Everpure Inc Class A,Tecnología,23192482
+r1000,IR,Ingersoll Rand,Industriales,23030165
+r1000,EXR,Extra Space Storage Reit,Inmobiliario,23008778
+r1000,WTW,Willis Towers Watson,Finanzas,22991110
+r1000,NTAP,Netapp Inc,Tecnología,22928797
+r1000,SUNB,Sunbelt Rentals Holdings Inc,Industriales,22833843
+r1000,OKTA,Okta Class A,Tecnología,22782397
+r1000,AWK,American Water Works,Servicios públicos,22329277
+r1000,ACGL,Arch Capital Group,Finanzas,22309562
+r1000,ODFL,Old Dominion Freight Line,Industriales,22179708
+r1000,WDAY,Workday Class A,Tecnología,22168332
+r1000,LYV,Live Nation Entertainment,Comunicación,22014303
+r1000,RKLB,Rocket Lab Corp,Industriales,21911337
+r1000,LH,Labcorp Holdings,Salud,21766320
+r1000,TDY,Teledyne Technologies,Tecnología,21458716
+r1000,DG,Dollar General Corp,Consumo básico,21459335
+r1000,AXON,Axon Enterprise,Industriales,21396574
+r1000,IRM,Iron Mountain Inc,Inmobiliario,21260143
+r1000,ILMN,Illumina,Salud,21195359
+r1000,PCG,Pg&E Corp,Servicios públicos,21169238
+r1000,CNC,Centene Corp,Salud,21166643
+r1000,FER,Ferrovial Nv,Industriales,21156164
+r1000,EQT,Eqt,Energía,21024115
+r1000,ADM,Archer Daniels Midland,Consumo básico,20812859
+r1000,ALAB,Astera Labs,Tecnología,20768511
+r1000,DGX,Quest Diagnostics Inc,Salud,20734476
+r1000,EXPE,Expedia Group,Consumo cíclico,20509226
+r1000,RPRX,Royalty Pharma Plc Class A,Salud,20323663
+r1000,DXCM,Dexcom Inc,Salud,20268621
+r1000,AEE,Ameren,Servicios públicos,20050723
+r1000,MTB,M&T Bank,Finanzas,19881066
+r1000,VLTO,Veralto,Industriales,19672660
+r1000,VRSK,Verisk Analytics,Industriales,19620896
+r1000,DLTR,Dollar Tree Inc,Consumo básico,19592621
+r1000,NTRS,Northern Trust,Finanzas,19554697
+r1000,QSR,Restaurants Brands International,Consumo cíclico,19507259
+r1000,ATI,Ati,Industriales,19487972
+r1000,CTSH,Cognizant Technology Solutions Cla,Tecnología,19458409
+r1000,STLD,Steel Dynamics Inc,Materiales,19436702
+r1000,EME,Emcor Group,Industriales,19417810
+r1000,ZS,Zscaler,Tecnología,19384875
+r1000,DTE,Dte Energy,Servicios públicos,19355117
+r1000,CPAY,Corpay,Finanzas,19335344
+r1000,CPRT,Copart,Industriales,19303289
+r1000,ATO,Atmos Energy,Servicios públicos,19284417
+r1000,CASY,Caseys General Stores,Consumo básico,19236220
+r1000,ULTA,Ulta Beauty Inc,Consumo cíclico,19137319
+r1000,OTIS,Otis Worldwide,Industriales,19112582
+r1000,PPG,Ppg Industries,Materiales,19088922
+r1000,EL,Estee Lauder Inc Class A,Consumo básico,18894723
+r1000,CINF,Cincinnati Financial,Finanzas,18780108
+r1000,RJF,Raymond James,Finanzas,18641040
+r1000,HPQ,Hp Inc,Tecnología,18629859
+r1000,EXPD,Expeditors International Of Washin,Industriales,18555301
+r1000,ON,On Semiconductor Corp,Tecnología,18549290
+r1000,VRSN,Verisign,Tecnología,18518219
+r1000,DRI,Darden Restaurants,Consumo cíclico,18459440
+r1000,FLEX,Flex Ltd,Tecnología,18437096
+r1000,CHD,Church And Dwight,Consumo básico,18427638
+r1000,VICI,Vici Pptys Inc,Inmobiliario,18370651
+r1000,HSY,Hershey Foods,Consumo básico,18289987
+r1000,CNP,Centerpoint Energy,Servicios públicos,18291323
+r1000,DOV,Dover,Industriales,18235006
+r1000,ES,Eversource Energy,Servicios públicos,18149295
+r1000,ARES,Ares Management Class A,Finanzas,18128311
+r1000,FISV,Fiserv,Finanzas,18085316
+r1000,HBAN,Huntington Bancshares Inc,Finanzas,17864276
+r1000,WST,West Pharmaceutical Services,Salud,17714278
+r1000,TWLO,Twilio Class A,Tecnología,17604164
+r1000,STE,Steris,Salud,17567213
+r1000,FE,Firstenergy Corp,Servicios públicos,17437411
+r1000,PPL,Ppl Corp,Servicios públicos,17300989
+r1000,OMC,Omnicom Group Inc,Comunicación,17193853
+r1000,USFD,Us Foods Holding,Consumo básico,17120384
+r1000,FWONK,Liberty Media Series C,Comunicación,17101271
+r1000,MSTR,Strategy Inc Class A,Tecnología,16999892
+r1000,JBL,Jabil,Tecnología,16931206
+r1000,TPR,Tapestry,Consumo cíclico,16815619
+r1000,Q,Qnity Electronics,Tecnología,16731756
+r1000,AER,Aercap Holdings,Industriales,16486673
+r1000,HAL,Halliburton,Energía,16295398
+r1000,EIX,Edison International,Servicios públicos,16272287
+r1000,MDLN,Medline Class A,Salud,16180540
+r1000,ALNY,Alnylam Pharmaceuticals,Salud,16177432
+r1000,ZM,Zoom Communications Class A,Tecnología,16169389
+r1000,HUBB,Hubbell Inc,Industriales,16153815
+r1000,FOXA,Fox Class A,Comunicación,16023891
+r1000,ENTG,Entegris Inc,Tecnología,16013690
+r1000,ROIV,Roivant Sciences Ltd,Salud,16003997
+r1000,CFG,Citizens Financial Group Inc,Finanzas,15959680
+r1000,FFIV,F5,Tecnología,15919302
+r1000,UTHR,United Therapeutics,Salud,15871878
+r1000,PHM,Pultegroup,Consumo cíclico,15851385
+r1000,BR,Broadridge Financial Solutions,Industriales,15800539
+r1000,THC,Tenet Healthcare Corp,Salud,15744615
+r1000,XPO,Xpo,Industriales,15740151
+r1000,RGLD,Royal Gold,Materiales,15712436
+r1000,MKL,Markel Group,Finanzas,15632274
+r1000,FTI,Technipfmc Plc,Energía,15604668
+r1000,LSCC,Lattice Semiconductor,Tecnología,15578255
+r1000,XYL,Xylem Inc,Industriales,15523820
+r1000,VTRS,Viatris,Salud,15513562
+r1000,CMS,Cms Energy,Servicios públicos,15390208
+r1000,CPNG,Coupang Class A,Consumo cíclico,15338791
+r1000,PTC,Ptc,Tecnología,15128590
+r1000,WWD,Woodward,Industriales,15106838
+r1000,STZ,Constellation Brands Class A,Consumo básico,15063652
+r1000,DD,Dupont De Nemours,Industriales,15014279
+r1000,BRO,Brown & Brown Inc,Finanzas,15007211
+r1000,CDW,Cdw,Tecnología,14986662
+r1000,COIN,Coinbase Global Class A,Finanzas,14985680
+r1000,RF,Regions Financial,Finanzas,14792646
+r1000,KHC,Kraft Heinz,Consumo básico,14709617
+r1000,IFF,International Flavors & Fragrances,Materiales,14702487
+r1000,WSM,Williams Sonoma,Consumo cíclico,14674735
+r1000,GH,Guardant Health,Salud,14660474
+r1000,PKG,Packaging Corp Of America,Materiales,14601102
+r1000,EFX,Equifax,Industriales,14534459
+r1000,ZBH,Zimmer Biomet Holdings,Salud,14416593
+r1000,TROW,T Rowe Price Group,Finanzas,14384786
+r1000,SW,Smurfit Westrock Plc,Materiales,14368405
+r1000,SN,Sharkninja,Consumo cíclico,14267066
+r1000,LUV,Southwest Airlines,Industriales,14166424
+r1000,NI,Nisource,Servicios públicos,14014973
+r1000,ITT,Itt Inc,Industriales,13986052
+r1000,HEI-A,Heico Class A,Industriales,13904136
+r1000,RS,Reliance Steel & Aluminum,Materiales,13882525
+r1000,LPLA,Lpl Financial Holdings,Finanzas,13774717
+r1000,SYF,Synchrony Financial,Finanzas,13759018
+r1000,MDB,Mongodb Class A,Tecnología,13727564
+r1000,INCY,Incyte Corp,Salud,13691738
+r1000,NRG,Nrg Energy Inc,Servicios públicos,13655795
+r1000,AMCR,Amcor Plc,Materiales,13607011
+r1000,FTV,Fortive,Industriales,13536777
+r1000,GPN,Global Payments Inc,Finanzas,13510431
+r1000,TEAM,Atlassian Corp Class A,Tecnología,13494559
+r1000,U,Unity Software,Tecnología,13484899
+r1000,SBAC,Sba Communications Reit Corp Class,Inmobiliario,13457772
+r1000,BBY,Best Buy,Consumo cíclico,13446474
+r1000,SWKS,Skyworks Solutions,Tecnología,13399250
+r1000,AFRM,Affirm Holdings Class A,Finanzas,13182586
+r1000,TSCO,Tractor Supply,Consumo cíclico,13169935
+r1000,BAM,Brookfield Asset Management Voting,Finanzas,13154313
+r1000,EVRG,Evergy,Servicios públicos,13065725
+r1000,PFG,Principal Financial Group Inc,Finanzas,13056425
+r1000,DOW,Dow,Materiales,13046425
+r1000,LNT,Alliant Energy Corp,Servicios públicos,12799816
+r1000,EXE,Expand Energy,Energía,12773271
+r1000,FTAI,Ftai Aviation,Industriales,12685522
+r1000,VIK,Viking Holdings Ltd,Consumo cíclico,12606886
+r1000,NVT,Nvent Electric Plc,Industriales,12592987
+r1000,LDOS,Leidos Holdings,Industriales,12529547
+r1000,L,Loews,Finanzas,12502144
+r1000,MTSI,Macom Technology Solutions,Tecnología,12485518
+r1000,SNA,Snap On Inc,Industriales,12418004
+r1000,CW,Curtiss Wright,Industriales,12399644
+r1000,J,Jacobs Solutions Inc,Industriales,12384774
+r1000,ESS,Essex Property Trust Reit,Inmobiliario,12253937
+r1000,SNX,Td Synnex,Tecnología,12250379
+r1000,RBA,Rb Global,Industriales,12223986
+r1000,NDSN,Nordson,Industriales,12211585
+r1000,TSN,Tyson Foods Inc Class A,Consumo básico,12201236
+r1000,PFGC,Performance Food Group,Consumo básico,12084406
+r1000,GIS,General Mills Inc,Consumo básico,12041089
+r1000,BALL,Ball Corp,Materiales,11984772
+r1000,HST,Host Hotels & Resorts Reit,Inmobiliario,11955174
+r1000,GEN,Gen Digital,Tecnología,11914191
+r1000,IEX,Idex,Industriales,11882019
+r1000,RBRK,Rubrik Class A,Tecnología,11787756
+r1000,GPC,Genuine Parts,Consumo cíclico,11788087
+r1000,NBIX,Neurocrine Biosciences,Salud,11731789
+r1000,CHRW,Ch Robinson Worldwide,Industriales,11717506
+r1000,RVTY,Revvity,Salud,11696546
+r1000,HAS,Hasbro,Consumo cíclico,11685213
+r1000,TYL,Tyler Technologies,Tecnología,11678843
+r1000,APG,Api Group,Industriales,11626304
+r1000,JBHT,Jb Hunt Transport Services,Industriales,11604768
+r1000,JLL,Jones Lang Lasalle,Inmobiliario,11503706
+r1000,KEY,Keycorp,Finanzas,11476997
+r1000,KIM,Kimco Realty Reit Corp,Inmobiliario,11465052
+r1000,CF,Cf Industries Holdings Inc,Materiales,11403618
+r1000,ALLE,Allegion Plc,Industriales,11314942
+r1000,EXEL,Exelixis,Salud,11297842
+r1000,MAS,Masco,Industriales,11292097
+r1000,CSL,Carlisle Companies,Industriales,11294107
+r1000,CACI,Caci International Inc Class A,Industriales,11278686
+r1000,RBC,Rbc Bearings,Industriales,11250407
+r1000,TOST,Toast Class A,Finanzas,11250514
+r1000,INVH,Invitation Homes,Inmobiliario,11208061
+r1000,SOFI,Sofi Technologies,Finanzas,11179146
+r1000,TLN,Talen Energy,Servicios públicos,11166709
+r1000,IP,International Paper,Materiales,11085307
+r1000,WRB,Wr Berkley,Finanzas,11086126
+r1000,RGA,Reinsurance Group Of America,Finanzas,11024856
+r1000,HEI,Heico,Industriales,11008821
+r1000,FSLR,First Solar,Tecnología,10986126
+r1000,CRL,Charles River Laboratories Interna,Salud,10952626
+r1000,AKAM,Akamai Technologies,Tecnología,10863903
+r1000,SSNC,Ss And C Technologies Holdings,Industriales,10858415
+r1000,OVV,Ovintiv,Energía,10824407
+r1000,BBIO,Bridgebio Pharma,Salud,10785536
+r1000,DOCU,Docusign,Tecnología,10773553
+r1000,WPC,W. P. Carey Reit,Inmobiliario,10773942
+r1000,SWK,Stanley Black & Decker,Industriales,10748103
+r1000,ARMK,Aramark,Consumo cíclico,10739753
+r1000,CRDO,Credo Technology Group Holding Ltd,Tecnología,10718613
+r1000,JAZZ,Jazz Pharmaceuticals Plc,Salud,10701853
+r1000,PR,Permian Resources Class A,Energía,10613944
+r1000,FCNCA,First Citizens Bancshares Class A,Finanzas,10570738
+r1000,EWBC,East West Bancorp,Finanzas,10487939
+r1000,RKT,Rocket Companies Inc Class A,Finanzas,10488055
+r1000,CRS,Carpenter Technology,Industriales,10467892
+r1000,TPL,Texas Pacific Land,Energía,10468869
+r1000,MKSI,Mks,Tecnología,10464713
+r1000,SUI,Sun Communities Reit,Inmobiliario,10465806
+r1000,OHI,Omega Healthcare Investors Reit,Inmobiliario,10360149
+r1000,WY,Weyerhaeuser Reit,Inmobiliario,10332033
+r1000,ZBRA,Zebra Technologies Corp Class A,Tecnología,10236363
+r1000,NLY,Annaly Capital Management Reit,Finanzas,10139418
+r1000,FDXF,Fedex Freight Holding Company Inc,Industriales,10122974
+r1000,EG,Everest Group,Finanzas,10115215
+r1000,WCC,Wesco International,Industriales,10108881
+r1000,GKOS,Glaukos,Salud,10112215
+r1000,SGI,Somnigroup International,Consumo cíclico,10103443
+r1000,RL,Ralph Lauren Class A,Consumo cíclico,10083981
+r1000,TW,Tradeweb Markets Inc Class A,Finanzas,10064303
+r1000,APA,Apa,Energía,10032061
+r1000,AIZ,Assurant,Finanzas,9979826
+r1000,IOT,Samsara Class A,Tecnología,9967318
+r1000,CHTR,Charter Communications Class A,Comunicación,9957507
+r1000,ASND,Ascendis Pharma,Salud,9944202
+r1000,CLH,Clean Harbors Inc,Industriales,9890201
+r1000,TRU,Transunion,Industriales,9840674
+r1000,ELAN,Elanco Animal Health,Salud,9808113
+r1000,AVY,Avery Dennison,Materiales,9799081
+r1000,MANH,Manhattan Associates,Tecnología,9770648
+r1000,CLX,Clorox,Consumo básico,9687248
+r1000,MAA,Mid America Apartment Communities,Inmobiliario,9681892
+r1000,TXT,Textron Inc,Industriales,9671106
+r1000,WTRG,Essential Utilities Inc,Servicios públicos,9665782
+r1000,DOC,Healthpeak Properties Inc,Inmobiliario,9668037
+r1000,SCCO,Southern Copper Corp,Materiales,9616300
+r1000,RPM,Rpm International Inc,Materiales,9572527
+r1000,SJM,Jm Smucker,Consumo básico,9550678
+r1000,BURL,Burlington Stores,Consumo cíclico,9543873
+r1000,GFL,Gfl Environmental Subordinate Voti,Industriales,9513246
+r1000,CCK,Crown Holdings Inc,Materiales,9491994
+r1000,NVR,Nvr,Consumo cíclico,9435516
+r1000,REG,Regency Centers Reit Corp,Inmobiliario,9426476
+r1000,MEDP,Medpace Holdings,Salud,9416557
+r1000,LECO,Lincoln Electric Holdings,Industriales,9408675
+r1000,DT,Dynatrace Inc,Tecnología,9368710
+r1000,CSGP,Costar Group,Inmobiliario,9347202
+r1000,AHR,American Healthcare Reit,Inmobiliario,9348484
+r1000,BAX,Baxter International,Salud,9331803
+r1000,MOD,Modine Manufacturing,Industriales,9334182
+r1000,LAMR,Lamar Advertising Company Clas,Inmobiliario,9295678
+r1000,LEN,Lennar A Class A,Consumo cíclico,9274152
+r1000,ECHO,Echostar Class A,Comunicación,9176108
+r1000,FICO,Fair Isaac,Tecnología,9138989
+r1000,BMRN,Biomarin Pharmaceutical,Salud,9134614
+r1000,TKO,Tko Group Holdings Inc Class A,Comunicación,9061305
+r1000,CRWV,Coreweave Class A,Tecnología,9046622
+r1000,BAH,Booz Allen Hamilton Holding Class,Industriales,9038208
+r1000,RDDT,Reddit Class A,Comunicación,9033577
+r1000,CDE,Coeur Mining,Materiales,9009675
+r1000,EHC,Encompass Health,Salud,9010629
+r1000,BJ,Bjs Wholesale Club Holdings,Consumo básico,8997546
+r1000,EQH,Equitable Holdings,Finanzas,8893004
+r1000,RNR,Renaissancere Holding,Finanzas,8829985
+r1000,TOL,Toll Brothers,Consumo cíclico,8790190
+r1000,MKC,Mccormick & Co Non-Voting,Consumo básico,8792534
+r1000,GDDY,Godaddy Class A,Tecnología,8735668
+r1000,DPZ,Dominos Pizza,Consumo cíclico,8701320
+r1000,ELS,Equity Lifestyle Properties Reit,Inmobiliario,8697874
+r1000,PNFP,Pinnacle Financial Partners,Finanzas,8690846
+r1000,PEN,Penumbra,Salud,8683241
+r1000,TRMB,Trimble Inc,Tecnología,8684540
+r1000,TXRH,Texas Roadhouse,Consumo cíclico,8674334
+r1000,LYB,Lyondellbasell Industries Class A,Materiales,8616957
+r1000,HII,Huntington Ingalls Industries,Industriales,8596151
+r1000,SOLV,Solventum,Salud,8575380
+r1000,SMCI,Super Micro Computer Inc,Tecnología,8535516
+r1000,IONQ,Ionq,Tecnología,8514864
+r1000,SITM,Sitime,Tecnología,8477815
+r1000,GNRC,Generac Holdings,Industriales,8472978
+r1000,FN,Fabrinet,Tecnología,8467644
+r1000,COKE,Coca Cola Consolidated,Consumo básico,8441042
+r1000,UDR,Udr Reit,Inmobiliario,8374320
+r1000,KYMR,Kymera Therapeutics,Salud,8276485
+r1000,DTM,Dt Midstream,Energía,8232697
+r1000,RIVN,Rivian Automotive Class A,Consumo cíclico,8233674
+r1000,DINO,Hf Sinclair,Energía,8218040
+r1000,NTNX,Nutanix Class A,Tecnología,8187127
+r1000,COO,Cooper,Salud,8132904
+r1000,FIS,Fidelity National Information Serv,Finanzas,8134882
+r1000,BWXT,Bwx Technologies,Industriales,8128148
+r1000,BG,Bunge Global Sa,Consumo básico,8096211
+r1000,RRX,Regal Rexnord,Industriales,8072642
+r1000,RRC,Range Resources,Energía,8066820
+r1000,UNM,Unum,Finanzas,8056634
+r1000,AMH,American Homes Rent Reit Class A,Inmobiliario,8033740
+r1000,QXO,Qxo,Industriales,8015736
+r1000,PNW,Pinnacle West,Servicios públicos,8003513
+r1000,GGG,Graco,Industriales,7978384
+r1000,SOLS,Solstice Advanced Materials Inc,Materiales,7938612
+r1000,WSO,Watsco,Industriales,7935133
+r1000,HALO,Halozyme Therapeutics,Salud,7910339
+r1000,ENSG,Ensign Group,Salud,7870947
+r1000,FROG,Jfrog,Tecnología,7862573
+r1000,LII,Lennox International,Industriales,7827443
+r1000,GL,Globe Life,Finanzas,7824285
+r1000,NXT,Nextpower Inc,Industriales,7824647
+r1000,PNR,Pentair,Industriales,7773408
+r1000,IT,Gartner,Tecnología,7705162
+r1000,ROL,Rollins Inc,Industriales,7706449
+r1000,FDS,Factset Research Systems,Finanzas,7691483
+r1000,MOH,Molina Healthcare,Salud,7638022
+r1000,MLI,Mueller Industries,Industriales,7618254
+r1000,GWRE,Guidewire Software,Tecnología,7591353
+r1000,CR,Crane,Industriales,7581171
+r1000,AIT,Applied Industrial Technologies,Industriales,7525647
+r1000,JKHY,Jack Henry And Associates,Finanzas,7520461
+r1000,SMTC,Semtech,Tecnología,7468431
+r1000,BTSG,Brightspring Health Services Inc,Salud,7457295
+r1000,MTZ,Mastec,Industriales,7456481
+r1000,R,Ryder System,Industriales,7414131
+r1000,GLPI,Gaming And Leisure Properties Reit,Inmobiliario,7404170
+r1000,ACM,Aecom,Industriales,7399844
+r1000,FNF,Fidelity National Financial Inc,Finanzas,7384620
+r1000,FLS,Flowserve,Industriales,7349702
+r1000,MTCH,Match Group Inc,Comunicación,7340989
+r1000,ALSN,Allison Transmission Holdings,Industriales,7323728
+r1000,S,Sentinelone Inc Class A,Tecnología,7319781
+r1000,NYT,New York Times Class A,Comunicación,7315494
+r1000,DCI,Donaldson,Industriales,7280753
+r1000,OGE,Oge Energy,Servicios públicos,7238977
+r1000,RGEN,Repligen,Salud,7241007
+r1000,FIVE,Five Below,Consumo cíclico,7225216
+r1000,AMG,Affiliated Managers Group,Finanzas,7199535
+r1000,EGP,Eastgroup Properties Reit,Inmobiliario,7169625
+r1000,OC,Owens Corning,Industriales,7145648
+r1000,PINS,Pinterest Class A,Comunicación,7126722
+r1000,QGEN,Qiagen,Salud,7118513
+r1000,SEIC,Sei Investments,Finanzas,7058286
+r1000,CNH,Cnh Industrial N.V.,Industriales,7051396
+r1000,HZN,Bright Horizon Energy Corp,Servicios públicos,7043458
+r1000,BXP,Bxp,Inmobiliario,7040279
+r1000,IVZ,Invesco Ltd,Finanzas,7041562
+r1000,DECK,Deckers Outdoor,Consumo cíclico,7015876
+r1000,W,Wayfair Class A,Consumo cíclico,7017282
+r1000,ALGN,Align Technology,Salud,7001205
+r1000,CUBE,Cubesmart Reit,Inmobiliario,6978873
+r1000,EVR,Evercore Class A,Finanzas,6980751
+r1000,NXPI,Nxp Semiconductors Nv,Tecnología,6980904
+r1000,AR,Antero Resources,Energía,6965462
+r1000,CG,Carlyle Group Inc,Finanzas,6965812
+r1000,ALLY,Ally Financial Inc,Finanzas,6906675
+r1000,AFG,American Financial Group,Finanzas,6888992
+r1000,BWA,Borgwarner,Consumo cíclico,6874507
+r1000,FLUT,Flutter Entertainment Plc,Consumo cíclico,6837604
+r1000,AGNC,Agnc Investment Reit,Finanzas,6820445
+r1000,FHN,First Horizon,Finanzas,6782019
+r1000,CPT,Camden Property Trust Reit,Inmobiliario,6759798
+r1000,GME,Gamestop Class A,Consumo cíclico,6714406
+r1000,PAYC,Paycom Software,Industriales,6709517
+r1000,AYI,Acuity,Industriales,6711081
+r1000,FRT,Federal Realty Investment Trust Re,Inmobiliario,6686251
+r1000,SCI,Service,Consumo cíclico,6681915
+r1000,AA,Alcoa Corp,Materiales,6637491
+r1000,NWSA,News Class A,Comunicación,6629230
+r1000,TTC,Toro,Industriales,6617027
+r1000,BRX,Brixmor Property Group Reit Inc,Inmobiliario,6602697
+r1000,WTS,Watts Water Technologies Class A,Industriales,6579846
+r1000,KNX,Knight-Swift Transportation Holdin,Industriales,6567434
+r1000,ONTO,Onto Innovation,Tecnología,6563705
+r1000,LFUS,Littelfuse,Tecnología,6536685
+r1000,PODD,Insulet,Salud,6497090
+r1000,PCOR,Procore Technologies,Tecnología,6486676
+r1000,TTEK,Tetra Tech,Industriales,6460038
+r1000,SF,Stifel Financial,Finanzas,6418777
+r1000,LULU,Lululemon Athletica,Consumo cíclico,6406924
+r1000,ADC,Agree Realty Reit,Inmobiliario,6401908
+r1000,CART,Maplebear,Consumo básico,6403045
+r1000,ALB,Albemarle Corp,Materiales,6344613
+r1000,RMBS,Rambus,Tecnología,6313254
+r1000,MOG-A,Moog Inc Class A,Industriales,6270846
+r1000,WTFC,Wintrust Financial,Finanzas,6246466
+r1000,CHYM,Chime Financial Class A,Finanzas,6241280
+r1000,ATR,Aptargroup,Materiales,6238418
+r1000,ARW,Arrow Electronics,Tecnología,6235159
+r1000,FOX,Fox Class B,Comunicación,6176507
+r1000,ORI,Old Republic International,Finanzas,6170082
+r1000,STRL,Sterling Infrastructure,Industriales,6112203
+r1000,LVS,Las Vegas Sands,Consumo cíclico,6113683
+r1000,UHS,Universal Health Services Class B,Salud,6099855
+r1000,HSIC,Henry Schein,Salud,6066386
+r1000,AVTR,Avantor,Salud,6067650
+r1000,NCLH,Norwegian Cruise Line Holdings,Consumo cíclico,6062889
+r1000,DKS,Dicks Sporting,Consumo cíclico,6045308
+r1000,SAIA,Saia,Industriales,6006874
+r1000,MDGL,Madrigal Pharmaceuticals,Salud,5994310
+r1000,GMED,Globus Medical Class A,Salud,5996073
+r1000,AXTA,Axalta Coating Systems,Materiales,5915025
+r1000,AEIS,Advanced Energy Industries,Tecnología,5872791
+r1000,RAL,Ralliant,Tecnología,5853404
+r1000,AAL,American Airlines Group,Industriales,5838057
+r1000,SSB,Southstate Bank Corp,Finanzas,5822298
+r1000,BEN,Franklin Templeton,Finanzas,5806505
+r1000,KNSL,Kinsale Capital Group Inc,Finanzas,5753913
+r1000,WMS,Advanced Drainage Systems,Industriales,5739065
+r1000,SANM,Sanmina,Tecnología,5728536
+r1000,MUSA,Murphy Usa,Consumo cíclico,5718030
+r1000,BPOP,Popular,Finanzas,5643409
+r1000,HUBS,Hubspot,Tecnología,5633990
+r1000,OSK,Oshkosh Corp,Industriales,5621260
+r1000,VSAT,Viasat Inc,Tecnología,5598209
+r1000,PRI,Primerica,Finanzas,5595335
+r1000,CRCL,Circle Internet Group Inc Class A,Finanzas,5597146
+r1000,CGNX,Cognex,Tecnología,5538114
+r1000,IDA,Idacorp,Servicios públicos,5530106
+r1000,SSD,Simpson Manufacturing,Industriales,5516661
+r1000,HL,Hecla Mining,Materiales,5449597
+r1000,VIAV,Viavi Solutions,Tecnología,5451051
+r1000,ZION,Zions Bancorporation,Finanzas,5448701
+r1000,VOYA,Voya Financial,Finanzas,5418507
+r1000,PCTY,Paylocity Holding Corp,Industriales,5411403
+r1000,GTLB,Gitlab Class A,Tecnología,5400904
+r1000,H,Hyatt Hotels Corp Class A,Consumo cíclico,5392764
+r1000,NNN,Nnn Reit,Inmobiliario,5360985
+r1000,EPAM,Epam Systems,Tecnología,5362977
+r1000,CRBG,Corebridge Financial Inc,Finanzas,5333796
+r1000,POOL,Pool,Consumo cíclico,5321936
+r1000,THG,Hanover Insurance Group,Finanzas,5273831
+r1000,PB,Prosperity Bancshares,Finanzas,5267237
+r1000,TIGO,Millicom International Cellular,Comunicación,5243996
+r1000,AWI,Armstrong World Industries,Industriales,5238182
+r1000,REXR,Rexford Industrial Realty Reit,Inmobiliario,5212200
+r1000,APTV,Aptiv Plc,Consumo cíclico,5213591
+r1000,DKNG,Draftkings Class A,Consumo cíclico,5214417
+r1000,TTMI,Ttm Technologies Inc,Tecnología,5203040
+r1000,VNOM,Viper Energy Inc Class A,Energía,5196454
+r1000,VMI,Valmont Inds,Industriales,5166069
+r1000,CNM,Core & Main Inc Class A,Industriales,5135568
+r1000,DOCN,Digitalocean Holdings,Tecnología,5124600
+r1000,MBGL,Mobility Global Inc,Industriales,5112427
+r1000,HLI,Houlihan Lokey Class A,Finanzas,5105862
+r1000,CFR,Cullen Frost Bankers,Finanzas,5098202
+r1000,FR,First Industrial Realty Trust,Inmobiliario,5090613
+r1000,UMBF,Umb Financial,Finanzas,5068167
+r1000,TFX,Teleflex,Salud,5069179
+r1000,DAR,Darling Ingredients,Consumo básico,5058950
+r1000,ESTC,Elastic,Tecnología,5035492
+r1000,SARO,Standardaero,Industriales,5021127
+r1000,JHX,James Hardie Industries Plc,Materiales,5021569
+r1000,TPG,Tpg Inc Class A,Finanzas,5012253
+r1000,KMX,Carmax Inc,Consumo cíclico,5010043
+r1000,AOS,A O Smith,Industriales,5010562
+r1000,CORT,Corcept Therapeutics,Salud,4995446
+r1000,TKR,Timken,Industriales,4970520
+r1000,AXS,Axis Capital Holdings,Finanzas,4962055
+r1000,ESI,Element Solutions Inc,Materiales,4947511
+r1000,COLB,Columbia Banking System Inc,Finanzas,4900423
+r1000,GFS,Globalfoundries,Tecnología,4897883
+r1000,CRUS,Cirrus Logic,Tecnología,4860563
+r1000,AM,Antero Midstream,Energía,4854170
+r1000,CROX,Crocs,Consumo cíclico,4831293
+r1000,LTH,Life Time Group Holdings,Consumo cíclico,4818040
+r1000,UGI,Ugi,Servicios públicos,4818044
+r1000,BMNR,Bitmine Immersion Technologies,Tecnología,4814000
+r1000,SAIC,Science Applications International,Industriales,4785085
+r1000,G,Genpact,Industriales,4780833
+r1000,STAG,Stag Industrial Reit,Inmobiliario,4782128
+r1000,HR,Healthcare Realty Trust Inc Class,Inmobiliario,4773274
+r1000,MHK,Mohawk Industries,Consumo cíclico,4772337
+r1000,MSA,Msa Safety Inc,Industriales,4748165
+r1000,NFG,National Fuel Gas,Servicios públicos,4749399
+r1000,MOS,Mosaic,Materiales,4725761
+r1000,FORM,Formfactor Inc,Tecnología,4726322
+r1000,KEX,Kirby Corp,Industriales,4706804
+r1000,LW,Lamb Weston Holdings,Consumo básico,4652829
+r1000,SPXC,Spx Technologies Inc,Industriales,4647447
+r1000,ONON,On Holding Ag Class A,Consumo cíclico,4627606
+r1000,WYNN,Wynn Resorts,Consumo cíclico,4623095
+r1000,NTSK,Netskope Class A,Tecnología,4606251
+r1000,VFC,Vf Corp,Consumo cíclico,4579210
+r1000,EXLS,Exlservice Holdings,Industriales,4568370
+r1000,CHE,Chemed,Salud,4557931
+r1000,CBSH,Commerce Bancshares,Finanzas,4536540
+r1000,EMN,Eastman Chemical,Materiales,4530863
+r1000,BSY,Bentley Systems Class B,Tecnología,4509200
+r1000,AXSM,Axsome Therapeutics,Salud,4505109
+r1000,ETSY,Etsy,Consumo cíclico,4501752
+r1000,ARWR,Arrowhead Pharmaceuticals,Salud,4493149
+r1000,ELF,Elf Beauty,Consumo básico,4485624
+r1000,DUOL,Duolingo Class A,Consumo cíclico,4486603
+r1000,BIO,Bio Rad Laboratories Class A,Salud,4484044
+r1000,GXO,Gxo Logistics,Industriales,4464728
+r1000,ULS,Ul Solutions Inc Class A,Industriales,4439106
+r1000,CAG,Conagra Brands,Consumo básico,4419310
+r1000,TTD,Trade Desk Class A,Comunicación,4416152
+r1000,OMF,Onemain Holdings,Finanzas,4413556
+r1000,VNO,Vornado Realty Trust Reit,Inmobiliario,4401931
+r1000,MGM,Mgm Resorts International,Consumo cíclico,4392316
+r1000,LAD,Lithia Motors Class A,Consumo cíclico,4389197
+r1000,WAL,Western Alliance,Finanzas,4379308
+r1000,PRMB,Primo Brands Class A Corp,Consumo básico,4377129
+r1000,TWST,Twist Bioscience,Salud,4368275
+r1000,ARE,Alexandria Real Estate Equities Re,Inmobiliario,4359360
+r1000,CAVA,Cava Group,Consumo cíclico,4354823
+r1000,ASTS,Ast Spacemobile Class A,Comunicación,4344901
+r1000,AVT,Avnet,Tecnología,4318462
+r1000,CHRD,Chord Energy,Energía,4320214
+r1000,CHDN,Churchill Downs,Consumo cíclico,4289595
+r1000,VNT,Vontier,Tecnología,4264484
+r1000,KTOS,Kratos Defense And Security Soluti,Industriales,4256178
+r1000,BRKR,Bruker,Salud,4241216
+r1000,NOV,Nov,Energía,4218971
+r1000,TEM,Tempus Ai Class A,Salud,4200480
+r1000,CLF,Cleveland Cliffs Inc,Materiales,4178222
+r1000,AAON,Aaon,Industriales,4181167
+r1000,OWL,Blue Owl Capital Class A,Finanzas,4176166
+r1000,XP,Xp Class A Inc,Finanzas,4138487
+r1000,CHWY,Chewy Class A,Consumo cíclico,4115601
+r1000,TAP,Molson Coors Brewing Class B,Consumo básico,4104588
+r1000,HRB,H&R Block Inc,Consumo cíclico,4088504
+r1000,NXST,Nexstar Media Group,Comunicación,4089076
+r1000,FCN,Fti Consulting,Industriales,4083427
+r1000,ST,Sensata Technologies Holding Plc,Industriales,4076181
+r1000,MKTX,Marketaxess Holdings,Finanzas,4076255
+r1000,LNC,Lincoln National Corp,Finanzas,4070093
+r1000,FAF,First American Financial Corp,Finanzas,4061454
+r1000,CZR,Caesars Entertainment Inc,Consumo cíclico,4056026
+r1000,WH,Wyndham Hotels Resorts,Consumo cíclico,4049933
+r1000,BLDR,Builders Firstsource,Industriales,4023376
+r1000,MIDD,Middleby,Industriales,4006465
+r1000,RYN,Rayonier Reit,Inmobiliario,3996142
+r1000,LYFT,Lyft Class A,Industriales,3986952
+r1000,HXL,Hexcel,Industriales,3980212
+r1000,ADT,Adt Inc,Consumo cíclico,3967253
+r1000,OLLI,Ollies Bargain Outlet Holdings,Consumo cíclico,3955456
+r1000,GTES,Gates Industrial Plc,Industriales,3941204
+r1000,FBIN,Fortune Brands Innovations,Industriales,3933547
+r1000,INGR,Ingredion Inc,Consumo básico,3900357
+r1000,AGCO,Agco,Industriales,3864756
+r1000,WFRD,Weatherford International Corp,Energía,3845318
+r1000,CELH,Celsius Holdings,Consumo básico,3841124
+r1000,EXP,Eagle Materials Inc,Materiales,3828703
+r1000,FNB,Fnb Corp,Finanzas,3782967
+r1000,MTG,Mgic Investment,Finanzas,3778323
+r1000,LLYVK,Liberty Live Holdings Inc Series C,Comunicación,3770832
+r1000,SIRI,Siriusxm Holdings,Comunicación,3760085
+r1000,WEX,Wex Inc,Finanzas,3699141
+r1000,CTVA,Corteva,Materiales,3696486
+r1000,DVA,Davita Inc,Salud,3670061
+r1000,AVAV,Aerovironment,Industriales,3673116
+r1000,DBX,Dropbox Inc Class A,Tecnología,3666310
+r1000,HRL,Hormel Foods Corp,Consumo básico,3646950
+r1000,TREX,Trex,Industriales,3649664
+r1000,LSTR,Landstar System,Industriales,3635259
+r1000,LEA,Lear,Consumo cíclico,3630994
+r1000,MSGK,Msg Knickerbockers Class A,Comunicación,3590327
+r1000,MP,Mp Materials Class A,Materiales,3592086
+r1000,VVV,Valvoline,Consumo cíclico,3578425
+r1000,MSM,Msc Industrial Class A,Industriales,3562730
+r1000,VSNT,Versant Media Group Inc Class A,Comunicación,3565507
+r1000,FND,Floor Decor Holdings Class A,Consumo cíclico,3560813
+r1000,VIRT,Virtu Financial Class A,Finanzas,3556599
+r1000,RLI,Rli Corp,Finanzas,3540596
+r1000,SITE,Siteone Landscape Supply Inc,Industriales,3533022
+r1000,AUR,Aurora Innovation Class A,Tecnología,3526078
+r1000,JEF,Jefferies Financial Group Inc,Finanzas,3512820
+r1000,LPX,Louisiana Pacific,Industriales,3513574
+r1000,AMKR,Amkor Technology,Tecnología,3482425
+r1000,UHAL-B,U Haul Non Voting Series N,Industriales,3461475
+r1000,ALGM,Allegro Microsystems Inc,Tecnología,3439787
+r1000,RNG,Ringcentral Class A,Tecnología,3425844
+r1000,TNL,Travel Leisure,Consumo cíclico,3415588
+r1000,RYAN,Ryan Specialty Holdings Class A,Finanzas,3405283
+r1000,DY,Dycom Industries Inc,Industriales,3400708
+r1000,MTN,Vail Resorts,Consumo cíclico,3378362
+r1000,EPR,Epr Properties Reit,Inmobiliario,3371916
+r1000,AS,Amer Sports Inc,Consumo cíclico,3358072
+r1000,MTDR,Matador Resources,Energía,3356347
+r1000,IONS,Ionis Pharmaceuticals,Salud,3344515
+r1000,SON,Sonoco Products,Materiales,3346626
+r1000,LKQ,Lkq Corp,Consumo cíclico,3334829
+r1000,M,Macys,Consumo cíclico,3320759
+r1000,BILL,Bill Holdings,Tecnología,3314184
+r1000,RITM,Rithm Capital,Finanzas,3290352
+r1000,VKTX,Viking Therapeutics,Salud,3283456
+r1000,OLED,Universal Display Corp,Tecnología,3280433
+r1000,WTM,White Mountains Insurance Group,Finanzas,3264140
+r1000,SFM,Sprouts Farmers Market Inc,Consumo básico,3259296
+r1000,IREN,Iren,Tecnología,3256236
+r1000,SHC,Sotera Health Company,Salud,3248727
+r1000,CUZ,Cousins Properties Reit Inc,Inmobiliario,3244676
+r1000,DOX,Amdocs,Tecnología,3236725
+r1000,CE,Celanese Corp,Materiales,3232653
+r1000,APPF,Appfolio Class A,Tecnología,3213933
+r1000,BC,Brunswick Corp,Consumo cíclico,3204515
+r1000,BEPC,Brookfield Renewable Subordinate V,Servicios públicos,3198563
+r1000,KBR,Kbr Inc,Industriales,3194691
+r1000,ALK,Alaska Air Group Inc,Industriales,3189744
+r1000,AN,Autonation,Consumo cíclico,3181156
+r1000,COLD,Americold Realty Inc Trust,Inmobiliario,3182402
+r1000,Z,Zillow Group Class C,Inmobiliario,3171827
+r1000,OZK,Bank Ozk,Finanzas,3168885
+r1000,GSAT,Globalstar Voting,Comunicación,3150634
+r1000,ESAB,Esab Corp,Industriales,3126904
+r1000,BROS,Dutch Bros Class A,Consumo cíclico,3077515
+r1000,GAP,Gap,Consumo cíclico,3081766
+r1000,POWL,Powell Industries Inc,Industriales,3053114
+r1000,GNTX,Gentex,Consumo cíclico,3031126
+r1000,STWD,Starwood Property Trust Reit Inc,Finanzas,3013424
+r1000,CCC,Ccc Intelligent Solutions Holdings,Tecnología,3003276
+r1000,PVH,Pvh,Consumo cíclico,2966078
+r1000,NEU,Newmarket,Materiales,2918119
+r1000,WING,Wingstop,Consumo cíclico,2894406
+r1000,JBS,Jbs N V Nv Class A,Consumo básico,2894450
+r1000,OCTV,Octave Intelligence Plc Class B,Tecnología,2866379
+r1000,FPS,Forgent Power Solutions Class A,Industriales,2853896
+r1000,IRDM,Iridium Communications,Comunicación,2843991
+r1000,BYD,Boyd Gaming,Consumo cíclico,2804849
+r1000,FIG,Figma Class A,Tecnología,2800536
+r1000,KRC,Kilroy Realty Reit,Inmobiliario,2791599
+r1000,CPB,Campbell Soup,Consumo básico,2787950
+r1000,ACI,Albertsons Company Class A,Consumo básico,2783501
+r1000,ECG,Everus Construction Group,Industriales,2775016
+r1000,AMTM,Amentum Holdings,Industriales,2768278
+r1000,BF-B,Brown Forman Class B,Consumo básico,2755172
+r1000,NVST,Envista Holdings,Salud,2750711
+r1000,MORN,Morningstar,Finanzas,2741968
+r1000,PAG,Penske Automotive Group Voting Inc,Consumo cíclico,2708370
+r1000,PLNT,Planet Fitness Class A,Consumo cíclico,2646009
+r1000,MRP,Millrose Properties Inc Class A,Inmobiliario,2648250
+r1000,MDU,Mdu Resources Group,Servicios públicos,2594966
+r1000,PATH,Uipath Inc Class A,Tecnología,2597094
+r1000,CWEN,Clearway Energy Inc Class C,Servicios públicos,2585005
+r1000,DOCS,Doximity Class A,Salud,2575012
+r1000,CHH,Choice Hotels International,Consumo cíclico,2577516
+r1000,FIGR,Figure Technology Solutions Class,Finanzas,2562020
+r1000,THO,Thor Industries,Consumo cíclico,2499355
+r1000,PRIM,Primoris Services,Industriales,2450752
+r1000,DLB,Dolby Laboratories Class A,Tecnología,2434841
+r1000,MAT,Mattel,Consumo cíclico,2435683
+r1000,NWS,News Class B,Comunicación,2433853
+r1000,KD,Kyndryl Holdings,Tecnología,2415180
+r1000,PSN,Parsons Corp,Industriales,2405503
+r1000,SMMT,Summit Therapeutics,Salud,2406375
+r1000,SLGN,Silgan Holdings,Materiales,2392794
+r1000,WULF,Terawulf,Tecnología,2371464
+r1000,PL,Planet Labs Class A,Industriales,2347058
+r1000,JAN,Janus Living Inc Class A,Inmobiliario,2331983
+r1000,FRHC,Freedom Holding Corp,Finanzas,2319649
+r1000,GPK,Graphic Packaging Holding,Materiales,2305180
+r1000,LOAR,Loar Holdings,Industriales,2306828
+r1000,HAYW,Hayward Holdings,Industriales,2302026
+r1000,RHI,Robert Half,Industriales,2284990
+r1000,BBWI,Bath And Body Works,Consumo cíclico,2264949
+r1000,LAZ,Lazard,Finanzas,2234364
+r1000,VICR,Vicor,Industriales,2226620
+r1000,ENPH,Enphase Energy,Tecnología,2197662
+r1000,UI,Ubiquiti,Tecnología,2189539
+r1000,IESC,Ies,Industriales,2164309
+r1000,WSC,Willscot Holdings Class A,Industriales,2147332
+r1000,AUGO,Aura Minerals Inc,Materiales,2029645
+r1000,FRPT,Freshpet,Consumo básico,2014529
+r1000,POST,Post Holdings,Consumo básico,2010239
+r1000,HLNE,Hamilton Lane Class A,Finanzas,1979846
+r1000,DRS,Leonardo Drs Inc,Industriales,1981609
+r1000,FWONA,Liberty Media Series A,Comunicación,1955790
+r1000,SLM,Slm Corp,Finanzas,1951017
+r1000,FHB,First Hawaiian,Finanzas,1954334
+r1000,LOPE,Grand Canyon Education,Consumo cíclico,1936796
+r1000,APLD,Applied Digital,Tecnología,1928595
+r1000,AAOI,Applied Optoelectronics,Tecnología,1916892
+r1000,AGO,Assured Guaranty Ltd,Finanzas,1897327
+r1000,PS,Pershing Square Inc,Finanzas,1833423
+r1000,OKLO,Oklo Class A,Servicios públicos,1808794
+r1000,SMG,Scotts Miracle Gro,Materiales,1760075
+r1000,CAR,Avis Budget Group,Industriales,1752952
+r1000,KVYO,Klaviyo Series A,Tecnología,1748361
+r1000,YETI,Yeti Holdings,Consumo cíclico,1682525
+r1000,PPLI,People,Comunicación,1667584
+r1000,PEGA,Pegasystems,Tecnología,1670269
+r1000,FOUR,Shift4 Payments Class A,Finanzas,1600486
+r1000,CBC,Central Bancompany Class A,Finanzas,1560043
+r1000,LLYVA,Liberty Live Holdings Inc Series A,Comunicación,1560605
+r1000,SYM,Symbotic Class A,Industriales,1524954
+r1000,CACC,Credit Acceptance Corp,Finanzas,1476765
+r1000,BOKF,Bok Financial Corp,Finanzas,1471037
+r1000,BFAM,Bright Horizons Family Solutions,Consumo cíclico,1465583
+r1000,HHH,Howard Hughes Holdings Inc,Inmobiliario,1452249
+r1000,SAIL,Sailpoint,Tecnología,1428537
+r1000,CAI,Caris Life Sciences,Salud,1422281
+r1000,LB,Landbridge Class A,Inmobiliario,1406800
+r1000,INGM,Ingram Micro Holding,Tecnología,1398870
+r1000,LBTYA,Liberty Global Ltd Class A,Comunicación,1367239
+r1000,WLK,Westlake Corp,Materiales,1344119
+r1000,KRMN,Karman Holdings Inc,Industriales,1300836
+r1000,LINE,Lineage,Inmobiliario,1277190
+r1000,GLXY,Galaxy Digital Inc Class A,Finanzas,1213857
+r1000,IPGP,Ipg Photonics Corp,Tecnología,1217150
+r1000,BIRK,Birkenstock Holding Plc,Consumo cíclico,1204405
+r1000,LBTYK,Liberty Global Ltd Class C,Comunicación,1146634
+r1000,BHF,Brighthouse Financial,Finanzas,1125487
+r1000,BF-A,Brown Forman Class A,Consumo básico,1046713
+r1000,DDS,Dillards Class A,Consumo cíclico,1018676
+r1000,COLM,Columbia Sportswear,Consumo cíclico,1022103
+r1000,QS,Quantumscape Class A,Consumo cíclico,970884
+r1000,INIO,Innio N V Nv,Industriales,966485
+r1000,QNT,Quantinuum Inc Class A,Tecnología,959958
+r1000,REYN,Reynolds Consumer Products Inc,Consumo básico,947078
+r1000,SNDR,Schneider National Class B,Industriales,925621
+r1000,PPC,Pilgrims Pride Corp,Consumo básico,774489
+r1000,ZG,Zillow Group Class A,Inmobiliario,775206
+r1000,MWH,Solv Energy Class A Inc,Industriales,732808
+r1000,SEB,Seaboard,Consumo básico,681972
+r1000,DPC,Dpc Holdings Plc,Industriales,624834
+r1000,TFSL,Tfs Financial Corp,Finanzas,617007
+r1000,SFD,Smithfield Foods,Consumo básico,584162
+r1000,CNA,Cna Financial Corp,Finanzas,562356
+r1000,JMKE,Jersey Mikes Subs Inc Class A,Consumo cíclico,564922
+r1000,NIQ,Niq Global Intelligence Plc,Comunicación,560303
+r1000,LEN-B,Lennar Class B,Consumo cíclico,460721
+r1000,UHAL,U Haul Holding,Industriales,344996
+r1000,BLSH,Bullish,Finanzas,311455
+r1000,XE,X-Energy Inc Class A,Industriales,232424
+r1000,UWMC,Uwm Holdings Class A,Finanzas,130292
+r1000,WU,Western Union,Finanzas,60097
+r1000,HOLX,Hologic Inc,Salud,1574
+r2000,PRAX,Praxis Precision Medicines,Salud,250796476
+r2000,RHP,Ryman Hospitality Properties Reit,Inmobiliario,245126956
+r2000,TGTX,Tg Therapeutics,Salud,243554804
+r2000,CTRE,Caretrust Reit,Inmobiliario,240057229
+r2000,KRYS,Krystal Biotech,Salud,237749819
+r2000,EAT,Brinker International Inc,Consumo cíclico,233281332
+r2000,ALKS,Alkermes,Salud,231553402
+r2000,PTGX,Protagonist Therapeutics,Salud,231371172
+r2000,RIG,Transocean,Energía,214871130
+r2000,QLYS,Qualys,Tecnología,212292566
+r2000,SYRE,Spyre Therapeutics Inc,Salud,207756509
+r2000,HQY,Healthequity,Salud,206951323
+r2000,COMP,Compass Inc Class A,Inmobiliario,206667052
+r2000,ZETA,Zeta Global Holdings Class A,Tecnología,201113237
+r2000,ANF,Abercrombie And Fitch Class A,Consumo cíclico,195992700
+r2000,SLAB,Silicon Laboratories,Tecnología,195137082
+r2000,FCFS,Firstcash Holdings Inc,Finanzas,188864560
+r2000,RYTM,Rhythm Pharmaceuticals,Salud,187936469
+r2000,TXG,10X Genomics Class A,Salud,186856046
+r2000,ONB,Old National Bancorp,Finanzas,186697215
+r2000,FSS,Federal Signal Corp,Industriales,185596562
+r2000,CVLT,Commvault Systems,Tecnología,182309012
+r2000,JXN,Jackson Financial Class A,Finanzas,180072530
+r2000,TRNO,Terreno Realty Reit,Inmobiliario,177925697
+r2000,CYTK,Cytokinetics,Salud,177090700
+r2000,ZWS,Zurn Elkay Water Solutions Corp,Industriales,176082881
+r2000,PCVX,Vaxcyte,Salud,176035979
+r2000,HNGE,Hinge Health Class A,Salud,175380780
+r2000,IDCC,Interdigital Inc,Tecnología,175016660
+r2000,MAC,Macerich Reit,Inmobiliario,172854456
+r2000,FLR,Fluor Corp,Industriales,172680149
+r2000,LNTH,Lantheus Holdings,Salud,171311752
+r2000,SM,Sm Energy,Energía,170554660
+r2000,JBTM,Jbt Marel,Industriales,168228281
+r2000,GATX,Gatx,Industriales,168119753
+r2000,FTDR,Frontdoor Inc,Consumo cíclico,167685319
+r2000,TXNM,Txnm Energy Inc,Servicios públicos,167499739
+r2000,HUT,Hut Corp,Tecnología,165654556
+r2000,TEX,Terex,Industriales,165226550
+r2000,BOX,Box Inc Class A,Tecnología,161896152
+r2000,EPRT,Essential Properties Realty Trust,Inmobiliario,160584564
+r2000,CMC,Commercial Metals,Materiales,160133596
+r2000,CWST,Casella Waste Systems Class A,Industriales,158655520
+r2000,SWX,Southwest Gas Holdings,Servicios públicos,155594816
+r2000,OSCR,Oscar Health Class A,Finanzas,153809518
+r2000,SIGI,Selective Insurance Group,Finanzas,153506909
+r2000,BIP,Brookfield Infrastructure Partners,Servicios públicos,153325320
+r2000,MATX,Matson Inc,Industriales,153119379
+r2000,RIOT,Riot Platforms,Tecnología,152813683
+r2000,VLY,Valley National,Finanzas,151967021
+r2000,CGON,Cg Oncology,Salud,150864459
+r2000,ESE,Esco Technologies,Industriales,150528502
+r2000,GVA,Granite Construction,Industriales,149463339
+r2000,HAE,Haemonetics Corp,Salud,149438147
+r2000,TENB,Tenable Holdings Inc,Tecnología,148227403
+r2000,SUPN,Supernus,Salud,147900952
+r2000,OUT,Outfront Media,Inmobiliario,147476868
+r2000,PBF,Pbf Energy Class A,Energía,147270272
+r2000,PI,Impinj,Tecnología,147108456
+r2000,NPO,Enpro,Industriales,147051634
+r2000,VRNS,Varonis Systems,Tecnología,146772705
+r2000,LGND,Ligand Pharmaceuticals,Salud,146639661
+r2000,VSXY,Victoria S Secret,Consumo cíclico,146420677
+r2000,ORA,Ormat Tech Inc,Servicios públicos,145559571
+r2000,MMED,Minimed Inc,Salud,145508434
+r2000,XMTR,Xometry Class A,Industriales,144993826
+r2000,SXT,Sensient Technologies,Materiales,144525876
+r2000,SBRA,Sabra Health Care Reit,Inmobiliario,143425252
+r2000,UBSI,United Bankshares,Finanzas,142918410
+r2000,LIVN,Livanova Plc,Salud,142576156
+r2000,SRRK,Scholar Rock Holding,Salud,140787501
+r2000,ESNT,Essent Group,Finanzas,140019602
+r2000,SKY,Champion Homes Inc,Consumo cíclico,139957259
+r2000,NJR,New Jersey Resources Corp,Servicios públicos,139806354
+r2000,IBP,Installed Building Products,Consumo cíclico,139759919
+r2000,LFST,Lifestance Health Group,Salud,138538501
+r2000,SSRM,Ssr Mining,Materiales,136685422
+r2000,CVCO,Cavco Industries,Consumo cíclico,136540541
+r2000,MMSI,Merit Medical Systems Inc,Salud,136465175
+r2000,POR,Portland General Electric,Servicios públicos,136273583
+r2000,GBCI,Glacier Bancorp Inc,Finanzas,135767145
+r2000,ORKA,Oruka Therapeutics,Salud,135488080
+r2000,BCPC,Balchem,Materiales,134813087
+r2000,OGS,One Gas,Servicios públicos,134589300
+r2000,MRCY,Mercury Systems Inc,Industriales,134547685
+r2000,YOU,Clear Secure Class A,Tecnología,133933117
+r2000,BCO,Brinks,Industriales,133810627
+r2000,VSEC,Vse Corp,Industriales,133316980
+r2000,PECO,Phillips Edison And Company,Inmobiliario,133197335
+r2000,PTCT,Ptc Therapeutics,Salud,131795178
+r2000,PLXS,Plexus Corp,Tecnología,131002711
+r2000,TVTX,Travere Therapeutics,Salud,130924066
+r2000,VCTR,Victory Capital Holdings Class A,Finanzas,130764956
+r2000,NE,Noble Corporation Plc,Energía,130553122
+r2000,CON,Concentra Group Holdings Parent In,Salud,129854045
+r2000,HOMB,Home Bancshares Inc,Finanzas,129244192
+r2000,KNSA,Kiniksa Pharmaceuticals Internatio,Salud,127968624
+r2000,RDNT,Radnet,Salud,127946206
+r2000,RXO,Rxo Inc,Industriales,127308031
+r2000,DNTH,Dianthus Therapeutics,Salud,127029954
+r2000,KRG,Kite Realty Group Trust Reit,Inmobiliario,126335021
+r2000,HRI,Herc Holdings,Industriales,126001800
+r2000,RDN,Radian Group,Finanzas,125992469
+r2000,ENS,Enersys,Industriales,125503697
+r2000,MGY,Magnolia Oil Gas Corp Class A,Energía,125382402
+r2000,ERAS,Erasca,Salud,124767399
+r2000,OPCH,Option Care Health,Salud,124487158
+r2000,ADPT,Adaptive Biotechnologies,Salud,124239889
+r2000,TTAN,Servicetitan Class A,Tecnología,123607897
+r2000,PSMT,Pricesmart,Consumo básico,122479609
+r2000,ACIW,Aci Worldwide,Tecnología,122397734
+r2000,MIRM,Mirum Pharmaceuticals,Salud,121538286
+r2000,CNO,Cno Financial Group,Finanzas,121377948
+r2000,AUB,Atlantic Union Bankshares,Finanzas,120863707
+r2000,SYNA,Synaptics,Tecnología,120710991
+r2000,NOVT,Novanta,Tecnología,120154088
+r2000,BRZE,Braze Class A,Tecnología,120092343
+r2000,TPC,Tutor Perini,Industriales,120067807
+r2000,AROC,Archrock,Energía,119916102
+r2000,SR,Spire Inc,Servicios públicos,119806670
+r2000,HASI,Ha Sustainable Infrastructure Capi,Finanzas,119726769
+r2000,CNX,Cnx Resources,Energía,119539745
+r2000,BMI,Badger Meter,Tecnología,119287714
+r2000,CAKE,Cheesecake Factory Inc,Consumo cíclico,119283081
+r2000,ABCB,Ameris Bancorp,Finanzas,118665747
+r2000,NSIT,Insight Enterprises Inc,Tecnología,118085518
+r2000,ATMU,Atmus Filtration Technologies,Industriales,117884070
+r2000,CSW,Csw Industrials,Industriales,117750475
+r2000,LQDA,Liquidia,Salud,117632310
+r2000,MGNI,Magnite,Comunicación,116759981
+r2000,EXPO,Exponent,Industriales,116327996
+r2000,MIR,Mirion Technologies Class A,Tecnología,115458080
+r2000,ITRI,Itron,Tecnología,115065499
+r2000,AIR,Aar,Industriales,114752952
+r2000,KGS,Kodiak Gas Services Inc,Energía,114672548
+r2000,APLE,Apple Hospitality Reit Inc,Inmobiliario,113396032
+r2000,SKT,Tanger,Inmobiliario,112748465
+r2000,KOD,Kodiak Sciences,Salud,112724856
+r2000,UFPI,Ufp Industries,Industriales,112624849
+r2000,PLMR,Palomar Holdings,Finanzas,112512120
+r2000,MRX,Marex Group Ltd,Finanzas,111996470
+r2000,GRAL,Grail Inc,Salud,111792139
+r2000,CHEF,Chefs Warehouse Inc,Consumo básico,111578060
+r2000,NAVN,Navan Class A,Consumo cíclico,111469888
+r2000,GEO,Geo Group,Industriales,111441561
+r2000,MYRG,Myr Group Inc,Industriales,111276620
+r2000,AX,Axos Financial,Finanzas,111204044
+r2000,CNK,Cinemark Holdings,Comunicación,111198321
+r2000,PRM,Perimeter Group,Materiales,111073802
+r2000,MTRN,Materion,Materiales,110643746
+r2000,HWC,Hancock Whitney,Finanzas,110456850
+r2000,CDNA,Caredx,Salud,109653527
+r2000,HCC,Warrior Met Coal Inc,Materiales,109588714
+r2000,COGT,Cogent Biosciences,Salud,109242998
+r2000,AGX,Argan,Industriales,109042877
+r2000,SPHR,Sphere Entertainment Class A,Comunicación,109025084
+r2000,GLNG,Golar Lng,Energía,108817180
+r2000,DFTX,Definium Therapeutics Inc,Salud,108089869
+r2000,INSW,International Seaways,Energía,108033769
+r2000,ICUI,Icu Medical,Salud,108031604
+r2000,KTB,Kontoor Brands,Consumo cíclico,107885207
+r2000,ASB,Associated Bancorp,Finanzas,107587489
+r2000,TNGX,Tango Therapeutics,Salud,107465354
+r2000,LUMN,Lumen Technologies,Comunicación,107291623
+r2000,RUSHA,Rush Enterprises Class A,Industriales,107273089
+r2000,MANE,Veradermics,Salud,106181948
+r2000,SNEX,Stonex Group Inc,Finanzas,105556613
+r2000,BOOT,Boot Barn Holdings,Consumo cíclico,105438481
+r2000,URBN,Urban Outfitters,Consumo cíclico,105344251
+r2000,XENE,Xenon Pharmaceuticals,Salud,105297739
+r2000,BGC,Bgc Group Inc Class A,Finanzas,104992362
+r2000,WHD,Cactus Class A,Energía,104461383
+r2000,EBC,Eastern Bankshares Inc,Finanzas,104335221
+r2000,AVNT,Avient Corp,Materiales,104278166
+r2000,OPLN,Openlane,Industriales,103899984
+r2000,BDC,Belden,Tecnología,103419766
+r2000,GTX,Garrett Motion,Consumo cíclico,103245687
+r2000,MTH,Meritage,Consumo cíclico,103172893
+r2000,ENVA,Enova International,Finanzas,103065065
+r2000,PIPR,Piper Sandler Companies,Finanzas,102687203
+r2000,RELY,Remitly Global,Finanzas,102529061
+r2000,VRDN,Viridian Therapeutics Ors,Salud,101600765
+r2000,SIG,Signet Jewelers,Consumo cíclico,101580102
+r2000,ABG,Asbury Automotive Group Inc,Consumo cíclico,101248686
+r2000,SEI,Solaris Energy Infrastructure Inc,Energía,100731118
+r2000,FELE,Franklin Electric,Industriales,100427971
+r2000,LAUR,Laureate Education,Consumo cíclico,100398604
+r2000,CRSP,Crispr Therapeutics Ag,Salud,100194761
+r2000,MXL,Maxlinear,Tecnología,99215855
+r2000,MUR,Murphy Oil,Energía,98324243
+r2000,CNR,Core Natural Resources,Energía,97545721
+r2000,FULT,Fulton Financial,Finanzas,97537488
+r2000,IRTC,Irhythm Holdings Inc,Salud,97405085
+r2000,NATL,Ncr Atleos,Finanzas,97207567
+r2000,CVSA,Covista,Consumo cíclico,96856148
+r2000,KFY,Korn Ferry,Industriales,96797200
+r2000,AZZ,Azz Inc,Industriales,96735202
+r2000,EXTR,Extreme Networks,Tecnología,96325197
+r2000,GFF,Griffon,Industriales,96296549
+r2000,ASO,Academy Sports And Outdoors,Consumo cíclico,96252588
+r2000,SFBS,Servisfirst Bancshares Inc,Finanzas,96202781
+r2000,ARQT,Arcutis Biotherapeutics,Salud,95792500
+r2000,TXCP,Texas Capital Bancshares,Finanzas,95609624
+r2000,HNI,Hni,Industriales,95351145
+r2000,ROAD,Construction Partners Class A,Industriales,95239643
+r2000,AXGN,Axogen,Salud,95214664
+r2000,QTWO,Q2 Holdings Inc,Tecnología,94716051
+r2000,GHC,Graham Holdings Company Class B,Consumo cíclico,94409473
+r2000,WSFS,Wsfs Financial,Finanzas,94366538
+r2000,UCB,United Community Banks Inc,Finanzas,93927774
+r2000,CATY,Cathay General Bancorp,Finanzas,93905770
+r2000,BNL,Broadstone Net Lease,Inmobiliario,93885204
+r2000,HZN,Bright Horizon Energy Corp,Servicios públicos,93328567
+r2000,DIOD,Diodes,Tecnología,93313334
+r2000,MWA,Mueller Water Products Series A,Industriales,93228556
+r2000,VAC,Marriott Vacations Worldwide,Consumo cíclico,93123467
+r2000,CDP,Copt Defense Properties,Inmobiliario,92741232
+r2000,AWR,American States Water,Servicios públicos,92744072
+r2000,RLAY,Relay Therapeutics,Salud,92691801
+r2000,KNTK,Kinetik Holdings Class A,Energía,92514553
+r2000,TARS,Tarsus Pharmaceuticals,Salud,92497058
+r2000,IRT,Independence Realty,Inmobiliario,92066994
+r2000,TDW,Tidewater,Energía,91646886
+r2000,FFIN,First Financial Bankshares Inc,Finanzas,91594786
+r2000,MSGE,Madison Square Garden Entertainmen,Comunicación,91409803
+r2000,DNLI,Denali Therapeutics,Salud,91312050
+r2000,MC,Moelis Class A,Finanzas,91299488
+r2000,DORM,Dorman Products,Consumo cíclico,91127612
+r2000,CBT,Cabot Corp,Materiales,91021107
+r2000,PTEN,Patterson Uti Energy,Energía,90870089
+r2000,INDB,Independent Bank Corp,Finanzas,90662470
+r2000,CORZ,Core Scientific Inc,Tecnología,90318321
+r2000,SLG,Sl Green Realty Reit Corp,Inmobiliario,89985056
+r2000,AMRX,Amneal Pharmaceuticals Inc Class A,Salud,89731783
+r2000,RGTI,Rigetti Computing,Tecnología,89442077
+r2000,CVBF,Cvb Financial Corp,Finanzas,89140988
+r2000,SLS,Sellas Life Sciences Group Inc,Salud,89108383
+r2000,TDS,Telephone And Data Systems,Comunicación,88102521
+r2000,STNG,Scorpio Tankers,Energía,87928601
+r2000,MMS,Maximus Inc,Industriales,87794796
+r2000,LRN,Stride Inc,Consumo cíclico,87708762
+r2000,STEP,Stepstone Group Inc Class A,Finanzas,87620058
+r2000,AMLX,Amylyx Pharmaceuticals,Salud,87364383
+r2000,UNFI,United Natural Foods,Consumo básico,87370134
+r2000,KAI,Kadant Inc,Industriales,87123603
+r2000,PK,Park Hotels Resorts Inc,Inmobiliario,86795981
+r2000,ALRM,Alarm.Com Holdings,Tecnología,86742201
+r2000,AMC,Amc Entertainment Holdings Class A,Comunicación,86735190
+r2000,PRVA,Privia Health Group Inc,Salud,86349996
+r2000,VGNT,Versigent Plc,Consumo cíclico,86238251
+r2000,CURB,Curbline Properties,Inmobiliario,86143676
+r2000,ASH,Ashland,Materiales,86121595
+r2000,VSH,Vishay Intertechnology,Tecnología,86003185
+r2000,XERS,Xeris Biopharma Holdings,Salud,85653641
+r2000,PII,Polaris Inc,Consumo cíclico,85272136
+r2000,IBOC,International Bancshares Corp,Finanzas,85091142
+r2000,EWTX,Edgewise Therapeutics,Salud,85044293
+r2000,QBTS,D Wave Quantum,Tecnología,84999413
+r2000,FBP,First Bancorp,Finanzas,84988747
+r2000,OII,Oceaneering International,Energía,84343721
+r2000,ABM,Abm Industries Inc,Industriales,84164060
+r2000,HIW,Highwoods Properties Reit,Inmobiliario,83808312
+r2000,DK,Delek Us Holdings Inc,Energía,83737218
+r2000,MHO,M I Homes Inc,Consumo cíclico,83250521
+r2000,CRGY,Crescent Energy Class A,Energía,82690653
+r2000,CWK,Cushman And Wakefield Ltd,Inmobiliario,82696368
+r2000,DHT,Dht Holdings,Energía,82619578
+r2000,VCEL,Vericel,Salud,82563293
+r2000,WK,Workiva Class A,Tecnología,82218834
+r2000,OSIS,Osi Systems,Tecnología,82124801
+r2000,ACLS,Axcelis Technologies,Tecnología,82094679
+r2000,KNF,Knife River Corp,Materiales,82036554
+r2000,AVA,Avista,Servicios públicos,81953825
+r2000,WSBC,Wesbanco,Finanzas,81931214
+r2000,AVPT,Avepoint Class A,Tecnología,81847194
+r2000,CPK,Chesapeake Utilities,Servicios públicos,81761520
+r2000,DRH,Diamondrock Hospitality,Inmobiliario,81520761
+r2000,SKYW,Skywest,Industriales,81462353
+r2000,HTFL,Heartflow Inc,Salud,81424401
+r2000,AEO,American Eagle Outfitters,Consumo cíclico,81362021
+r2000,HP,Helmerich & Payne,Energía,81303291
+r2000,ACHC,Acadia Healthcare Company,Salud,81256575
+r2000,OSW,Onespaworld Holdings Ltd,Consumo cíclico,81257520
+r2000,MGRC,Mcgrath Rent,Industriales,81048045
+r2000,PJT,Pjt Partners Class A,Finanzas,81023708
+r2000,BWIN,Baldwin Insurance Group Class A,Finanzas,81026478
+r2000,RNST,Renasant Corp,Finanzas,80485465
+r2000,HWKN,Hawkins Inc,Materiales,80307002
+r2000,TMDX,Transmedics Group,Salud,80278909
+r2000,CXW,Corecivic Reit,Industriales,80044841
+r2000,CRC,California Resources,Energía,79960553
+r2000,TDC,Teradata,Tecnología,79797740
+r2000,CWT,Watermark Utilities,Servicios públicos,79780463
+r2000,GPI,Group Automotive,Consumo cíclico,79662819
+r2000,WDFC,Wd-40,Consumo básico,79604532
+r2000,CBU,Community Financial System Inc,Finanzas,79234618
+r2000,MIAX,Miami International Holdings,Finanzas,78885409
+r2000,DYN,Dyne Therapeutics,Salud,78767339
+r2000,NHI,National Health Investors Reit,Inmobiliario,78765055
+r2000,PARR,Par Pacific Holdings,Energía,78625502
+r2000,KLIC,Kulicke And Soffa Industries Inc,Tecnología,77747466
+r2000,FIBK,First Interstate Bancsystem,Finanzas,77157640
+r2000,WAY,Waystar Holding,Salud,76949480
+r2000,ATRC,Atricure,Salud,76802246
+r2000,IMVT,Immunovant,Salud,76586682
+r2000,GPGI,Gpgi Inc Class A,Tecnología,76472059
+r2000,FFBC,First Financial Bancorp,Finanzas,76443589
+r2000,ELVN,Enliven Therapeutics,Salud,76268724
+r2000,AGYS,Agilysys Inc,Tecnología,76272713
+r2000,NIC,Nicolet Bankshares Inc,Finanzas,76081079
+r2000,BATRK,Atlanta Braves Holdings Series C,Comunicación,75850144
+r2000,IRON,Disc Medicine,Salud,75599864
+r2000,TOWN,Townebank,Finanzas,75394466
+r2000,HURN,Huron Consulting Group,Industriales,75197469
+r2000,CALY,Callaway Golf Company,Consumo cíclico,74702889
+r2000,MGEE,Mge Energy,Servicios públicos,74400938
+r2000,REZI,Resideo Technologies,Industriales,74115857
+r2000,AKR,Acadia Realty Trust Reit,Inmobiliario,73911446
+r2000,CXT,Crane Nxt,Tecnología,73833638
+r2000,UNF,Unifirst,Industriales,73717632
+r2000,CECO,Ceco Environmental,Industriales,73690785
+r2000,ARCB,Arcbest,Industriales,73646821
+r2000,NMIH,Nmi Holdings,Finanzas,73626182
+r2000,LION,Lionsgate Studios,Comunicación,73343935
+r2000,CALM,Cal Maine Foods,Consumo básico,73282913
+r2000,KN,Knowles,Tecnología,73210594
+r2000,SEZL,Sezzle Inc,Finanzas,72921950
+r2000,ADMA,Adma Biologics,Salud,72895371
+r2000,HIMS,Hims Hers Health Class A,Salud,72886361
+r2000,FLYW,Flywire,Finanzas,72819501
+r2000,ATEN,A10 Networks,Tecnología,72784568
+r2000,SPSC,Sps Commerce,Tecnología,72141497
+r2000,BEAM,Beam Therapeutics,Salud,72117052
+r2000,FSLY,Fastly Class A,Tecnología,71925376
+r2000,CLBK,Columbia Financial Inc,Finanzas,71380291
+r2000,OTTR,Otter Tail,Servicios públicos,71361270
+r2000,SBCF,Seacoast Banking Of Florida,Finanzas,71290122
+r2000,FLG,Flagstar Bank National Association,Finanzas,71004366
+r2000,COCO,The Vita Coco Company,Consumo básico,70847153
+r2000,SFNC,Simmons First National Class A,Finanzas,70650632
+r2000,KBH,Kb Home,Consumo cíclico,70416194
+r2000,DX,Dynex Capital Reit,Finanzas,70072612
+r2000,SHAK,Shake Shack Inc Class A,Consumo cíclico,69895559
+r2000,SDRL,Seadrill,Energía,69548502
+r2000,UE,Urban Edge Properties,Inmobiliario,69200433
+r2000,PATK,Patrick Industries,Consumo cíclico,68826267
+r2000,XNCR,Xencor,Salud,68684504
+r2000,FUL,Hb Fuller,Materiales,68595318
+r2000,PGNY,Progyny,Salud,68365855
+r2000,PRK,Park National Corp,Finanzas,68236106
+r2000,SXI,Standex International Corp,Industriales,68145609
+r2000,PLUS,Eplus,Tecnología,68146928
+r2000,CSTM,Constellium Se Class A,Materiales,68098184
+r2000,IOVA,Iovance Biotherapeutics Inc,Salud,68080233
+r2000,WT,Wisdomtree,Finanzas,67964042
+r2000,PHIN,Phinia,Consumo cíclico,67421327
+r2000,FCPT,Four Corners Property Inc Trust,Inmobiliario,67396116
+r2000,CRVL,Corvel,Salud,67249116
+r2000,AAMI,Acadian Asset Management,Finanzas,67210005
+r2000,BKU,Bankunited,Finanzas,66928383
+r2000,VVX,V2X,Industriales,66833621
+r2000,UEC,Uranium Energy,Energía,66714899
+r2000,NTCT,Netscout Systems,Tecnología,66445540
+r2000,SKWD,Skyward Specialty Insurance Group,Finanzas,66274601
+r2000,EEFT,Euronet Worldwide,Finanzas,65844449
+r2000,ATRO,Astronics,Industriales,65731438
+r2000,CARG,Cargurus Class A,Comunicación,65700077
+r2000,LCII,Lci Industries,Consumo cíclico,65547844
+r2000,HGV,Hilton Grand Vacations,Consumo cíclico,65466152
+r2000,IPAR,Interparfums Inc,Consumo básico,65240512
+r2000,JOBY,Joby Aviation Class A,Industriales,65158586
+r2000,CELC,Celcuity,Salud,65008393
+r2000,IDYA,Ideaya Biosciences,Salud,64956035
+r2000,MBX,Mbx Biosciences,Salud,64807284
+r2000,KSS,Kohls Corp,Consumo cíclico,64768305
+r2000,AAP,Advance Auto Parts Inc,Consumo cíclico,64515695
+r2000,DAVE,Dave Class A,Finanzas,64210703
+r2000,VCYT,Veracyte,Salud,63613017
+r2000,PENN,Penn Entertainment,Consumo cíclico,63460580
+r2000,SHO,Sunstone Hotel Investors Reit Inc,Inmobiliario,63422400
+r2000,BELFB,Bel Fuse Class B,Tecnología,63264403
+r2000,GNW,Genworth Financial Inc,Finanzas,63198928
+r2000,NBTB,Nbt Bancorp,Finanzas,63185908
+r2000,MSGR,Msg Rangers Class A,Comunicación,63157277
+r2000,PEB,Pebblebrook Hotel Trust Reit,Inmobiliario,63113705
+r2000,JOE,St Joe,Inmobiliario,63115741
+r2000,UFPT,Ufp Technologies Inc,Salud,63048038
+r2000,WRBY,Warby Parker Class A,Consumo cíclico,62996436
+r2000,ACMR,Acm Research Class A,Tecnología,62672333
+r2000,NWL,Newell Brands Inc,Consumo cíclico,62520276
+r2000,BANF,Bancfirst Corp,Finanzas,62439837
+r2000,BANR,Banner Corp,Finanzas,62418106
+r2000,NHC,National Healthcare Corp,Salud,62190251
+r2000,BKD,Brookdale Senior Living Inc,Salud,62123349
+r2000,PFS,Provident Financial Services Inc,Finanzas,62084884
+r2000,DXC,Dxc Technology,Tecnología,62014222
+r2000,ALGT,Allegiant Travel,Industriales,61913701
+r2000,FRSH,Freshworks Class A,Tecnología,61670447
+r2000,DNOW,Dnow,Industriales,61609044
+r2000,PRCH,Porch Group,Finanzas,61479235
+r2000,LMND,Lemonade Inc,Finanzas,61400394
+r2000,SHOO,Steven Madden,Consumo cíclico,61181503
+r2000,IMAX,Imax,Comunicación,61112987
+r2000,VECO,Veeco Instruments,Tecnología,61056178
+r2000,TRN,Trinity Industries,Industriales,61057244
+r2000,PTON,Peloton Interactive Class A,Consumo cíclico,60527482
+r2000,GOLF,Acushnet Holdings Corp,Consumo cíclico,60332949
+r2000,CIFR,Cipher Digital Inc,Tecnología,60338692
+r2000,ACAD,Acadia Pharmaceuticals,Salud,60331210
+r2000,PBH,Prestige Consumer Healthcare,Salud,60134415
+r2000,MD,Pediatrix Medical Group Inc,Salud,59982228
+r2000,LTC,Ltc Properties Reit,Inmobiliario,59967222
+r2000,GPOR,Gulfport Energy,Energía,59014144
+r2000,MZTI,Marzetti,Consumo básico,58977882
+r2000,POWI,Power Integrations,Tecnología,58893169
+r2000,INTA,Intapp,Tecnología,58703512
+r2000,LASR,Nlight,Tecnología,58569873
+r2000,NEOG,Neogen,Salud,58525634
+r2000,ADUS,Addus Homecare Corp,Salud,58485264
+r2000,HTO,H2O America,Servicios públicos,58408368
+r2000,IVT,Inventrust Properties,Inmobiliario,58364440
+r2000,FRME,First Merchants,Finanzas,58331306
+r2000,BLLN,Billiontoone Inc Class A,Salud,58306724
+r2000,RRR,Red Rock Resorts Ors Class A,Consumo cíclico,58134763
+r2000,NEO,Neogenomics,Salud,57943398
+r2000,FA,First Advantage,Industriales,57917513
+r2000,VC,Visteon,Consumo cíclico,57899707
+r2000,FBK,Fb Financial,Finanzas,57850167
+r2000,BBT,Beacon Financial,Finanzas,57809109
+r2000,FBNC,First Bancorp,Finanzas,57604748
+r2000,CUBI,Customers Bancorp,Finanzas,57450773
+r2000,BCC,Boise Cascade,Industriales,57116548
+r2000,PACS,Pacs Group,Salud,57054584
+r2000,ONDS,Ondas Inc,Tecnología,56999892
+r2000,SMA,Smartstop Self Storage Reit Inc,Inmobiliario,56981638
+r2000,TNK,Teekay Tankers Ltd Class A,Energía,56808836
+r2000,BOH,Bank Of Hawaii,Finanzas,56511017
+r2000,SONO,Sonos,Consumo cíclico,56420076
+r2000,ACHR,Archer Aviation Class A,Industriales,56300793
+r2000,DGII,Digi International,Tecnología,56283495
+r2000,EQPT,Equipmentshare Com Inc Class A,Industriales,56257585
+r2000,ROG,Rogers,Tecnología,56181475
+r2000,PRGO,Perrigo Plc,Salud,56184859
+r2000,PENG,Penguin Solutions Inc,Tecnología,56034621
+r2000,TRMK,Trustmark,Finanzas,55997894
+r2000,CLDX,Celldex Therapeutics,Salud,55916719
+r2000,AXTI,Axt,Tecnología,55722784
+r2000,NTB,Bank Of Nt Butterfield & Son Ltd,Finanzas,55614543
+r2000,NWN,Northwest Natural Holding Company,Servicios públicos,55442821
+r2000,NTST,Netstreit,Inmobiliario,55105868
+r2000,ECPG,Encore Capital Group,Finanzas,55072170
+r2000,DCO,Ducommun,Industriales,54426312
+r2000,NOG,Northern Oil And Gas,Energía,54390542
+r2000,BHE,Benchmark Electronics Inc,Tecnología,54363931
+r2000,FIGS,Figs Class A,Consumo cíclico,54306186
+r2000,DAN,Dana Incorporated Inc,Consumo cíclico,54201188
+r2000,MAN,Manpower,Industriales,53853348
+r2000,APAM,Artisan Partners Asset Management,Finanzas,53759854
+r2000,XHR,Xenia Hotels Resorts Reit,Inmobiliario,53668168
+r2000,BUSE,First Busey,Finanzas,53568137
+r2000,MCY,Mercury General,Finanzas,53559771
+r2000,PAY,Paymentus Holdings Inc Class A,Finanzas,53484854
+r2000,SGRY,Surgery Partners,Salud,53243653
+r2000,MFP,Midera Food Processing Inc,Industriales,52873259
+r2000,WWW,Wolverine World Wide,Consumo cíclico,52809237
+r2000,VIA,Via Transportation Class A,Tecnología,52732043
+r2000,DXPE,Dxp Enterprises,Industriales,52708936
+r2000,LIND,Lindblad Expeditions Holdings,Consumo cíclico,52644176
+r2000,NWBI,Northwest Bancshares Inc,Finanzas,52478657
+r2000,BANC,Banc Of California,Finanzas,52476335
+r2000,HCI,Hci Group Inc,Finanzas,52280854
+r2000,AGIO,Agios Pharmaceuticals,Salud,52246551
+r2000,ALH,Alliance Laundry Holdings,Industriales,52104434
+r2000,GCT,Gigacloud Technology Inc Class A,Consumo cíclico,51971657
+r2000,APPN,Appian Corp Class A,Tecnología,51776998
+r2000,STOK,Stoke Therapeutics,Salud,51483694
+r2000,TALO,Talos Energy,Energía,51486835
+r2000,BRBR,Bellring Brands,Consumo básico,51364259
+r2000,OUST,Ouster,Tecnología,51173261
+r2000,BETA,Beta Technologies Class A,Industriales,51095773
+r2000,LGN,Legence Class A,Industriales,50959637
+r2000,KWR,Quaker Houghton Corp,Materiales,50746061
+r2000,PVLA,Palvella Therapeutics Inc,Salud,50613834
+r2000,GLOB,Globant,Tecnología,50602510
+r2000,PAYO,Payoneer Global Inc,Finanzas,50591585
+r2000,CENX,Century Aluminum,Materiales,50594143
+r2000,PURR,Hyperliquid Strategies Inc,Finanzas,50383529
+r2000,EFSC,Enterprise Financial Services Corp,Finanzas,50358728
+r2000,TIC,Tic Solutions Inc,Industriales,50205708
+r2000,IOSP,Innospec Inc,Materiales,49803689
+r2000,SPNT,Siriuspoint,Finanzas,49770355
+r2000,KMT,Kennametal,Industriales,49685049
+r2000,CNS,Cohen & Steers Inc,Finanzas,49594756
+r2000,REPL,Replimune Group,Salud,49513529
+r2000,HMN,Horace Mann Educators,Finanzas,49344502
+r2000,BBUC,Brookfield Business Corp Class A,Industriales,49205980
+r2000,FTRE,Fortrea Holdings Inc,Salud,49199496
+r2000,TRAX,First Tracks Biotherapeutics Inc,Salud,49191398
+r2000,EVTC,Evertec Inc,Finanzas,49051961
+r2000,AIN,Albany International Corp Class A,Industriales,49036117
+r2000,NGVT,Ingevity,Materiales,48966637
+r2000,RCUS,Arcus Biosciences,Salud,48840329
+r2000,BTU,Peabody Energy Corp,Energía,48506256
+r2000,ESTA,Establishment Labs,Salud,48463463
+r2000,EPAC,Enerpac Tool Group Class A,Industriales,48430900
+r2000,LBRT,Liberty Energy Class A,Energía,48291368
+r2000,UPBD,Upbound Group,Consumo cíclico,48290314
+r2000,CLMT,Calumet Inc,Energía,48239247
+r2000,SYBT,Stock Yards Bancorp Inc,Finanzas,48182530
+r2000,HLF,Herbalife Ltd,Consumo básico,48170163
+r2000,CTRI,Centuri Holdings Inc,Industriales,48100592
+r2000,FIVN,Five9,Tecnología,48065897
+r2000,PFSI,Pennymac Financial Services,Finanzas,47993692
+r2000,AZTA,Azenta Inc,Salud,47954770
+r2000,COHU,Cohu,Tecnología,47931018
+r2000,TBBK,Bancorp Inc,Finanzas,47828311
+r2000,MARA,Mara Holdings,Tecnología,47809182
+r2000,RARE,Ultragenyx Pharmaceutical,Salud,47743953
+r2000,ARR,Armour Residential Reit,Finanzas,47734306
+r2000,WLY,John Wiley And Sons Class A,Comunicación,47695032
+r2000,HG,Hamilton Insurance Group Class B,Finanzas,47507589
+r2000,CHCO,City Holding,Finanzas,47377831
+r2000,LPG,Dorian Lpg,Energía,47354976
+r2000,WTTR,Select Water Solutions Class A,Energía,47156724
+r2000,CALX,Calix Networks,Tecnología,47117603
+r2000,OFG,Ofg Bancorp,Finanzas,46935652
+r2000,IMNM,Immunome,Salud,46909544
+r2000,VERA,Vera Therapeutics Class A,Salud,46820782
+r2000,PRG,Prog Holdings Inc,Finanzas,46642382
+r2000,RLJ,Rlj Lodging Trust Reit,Inmobiliario,46589479
+r2000,SGHC,Super Group,Consumo cíclico,46583860
+r2000,BHVN,Biohaven,Salud,46579004
+r2000,ADEA,Adeia,Tecnología,46385069
+r2000,HRMY,Harmony Biosciences Hldg,Salud,46307636
+r2000,AUPH,Aurinia Pharmaceuticals,Salud,46271407
+r2000,GTY,Getty Realty Reit,Inmobiliario,46220003
+r2000,WKC,World Kinect,Energía,46036746
+r2000,AMPL,Amplitude Class A,Tecnología,45885785
+r2000,PRLB,Proto Labs,Industriales,45863082
+r2000,INFQ,Infleqtion Inc,Tecnología,45851935
+r2000,BLKB,Blackbaud,Tecnología,45845802
+r2000,HCSG,Healthcare Services Group,Industriales,45823573
+r2000,DHC,Diversified Healthcare Trust,Inmobiliario,45758615
+r2000,WOR,Worthington Enterprises,Industriales,45761974
+r2000,HAPN,Happen,Finanzas,45714703
+r2000,FCF,First Commonwealth Financial Corp,Finanzas,45602764
+r2000,NCNO,Ncino,Tecnología,45562986
+r2000,MTX,Minerals Technologies,Materiales,45242545
+r2000,FLY,Firefly Aerospace,Industriales,45230465
+r2000,STNE,Stoneco Class A,Finanzas,45146108
+r2000,CTS,Cts Corp,Tecnología,45119271
+r2000,TILE,Interface,Industriales,44976969
+r2000,IBRX,Immunitybio,Salud,44969756
+r2000,ETON,Eton Pharmaceuticals Inc,Salud,44736167
+r2000,TNET,Trinet Groupinary,Industriales,44509405
+r2000,CPRI,Capri Holdings Ltd,Consumo cíclico,44441865
+r2000,NNI,Nelnet Class A,Finanzas,44328066
+r2000,WAFD,Wafd Inc,Finanzas,44308126
+r2000,SPB,Spectrum Brands Holdings,Consumo básico,44290935
+r2000,CC,Chemours,Materiales,44058442
+r2000,SBH,Sally Beauty Holdings,Consumo cíclico,43914036
+r2000,SAM,Boston Beer Class A,Consumo básico,43800172
+r2000,RUN,Sunrun Inc,Industriales,43709385
+r2000,KMPR,Kemper,Finanzas,43671348
+r2000,BFH,Bread Financial Holdings,Finanzas,43542286
+r2000,NVTS,Navitas Semiconductor,Tecnología,43497286
+r2000,CLOV,Clover Health Investments Class A,Salud,43404051
+r2000,GABC,German American Bancorp Inc,Finanzas,43367204
+r2000,UCTT,Ultra Clean Holdings Inc,Tecnología,43352483
+r2000,ENR,Energizer Holdings,Consumo básico,43193749
+r2000,SLDE,Slide Insurance Holdings,Finanzas,42809334
+r2000,NSP,Insperity,Industriales,42717188
+r2000,RDW,Redwire,Industriales,42710224
+r2000,NMRK,Newmark Group Inc Class A,Inmobiliario,42518211
+r2000,KALU,Kaiser Aluminium,Materiales,42416033
+r2000,OLN,Olin Corp,Materiales,42340147
+r2000,ENOV,Enovis Corp,Salud,42333933
+r2000,STBA,S And T Bancorp Inc,Finanzas,42245429
+r2000,GRBK,Green Brick Partners,Consumo cíclico,42192634
+r2000,BCRX,Biocryst Pharmaceuticals,Salud,42173450
+r2000,XRAY,Dentsply Sirona,Salud,42149843
+r2000,PRDO,Perdoceo Education,Consumo cíclico,42113451
+r2000,ALM,Almonty Industries,Materiales,41986354
+r2000,RXRX,Recursion Pharmaceuticals Class A,Salud,41969844
+r2000,LMAT,Lemaitre Vascular,Salud,41940040
+r2000,ABSI,Absci Corp,Salud,41893784
+r2000,BXMT,Blackstone Mortgage Trust Reit Cla,Finanzas,41664093
+r2000,ZD,Ziff Davis Inc,Comunicación,41639626
+r2000,USAR,Usa Rare Earth Class A,Materiales,41354516
+r2000,INSP,Inspire Medical Systems,Salud,41192749
+r2000,NRIX,Nurix Therapeutics,Salud,41163870
+r2000,KRSA,Korsana Biosciences,Salud,41079981
+r2000,WEN,Wendys,Consumo cíclico,41058357
+r2000,WD,Walker & Dunlop Inc,Finanzas,40861543
+r2000,PRCT,Procept Biorobotics,Salud,40827194
+r2000,TRVI,Trevi Therapeutics,Salud,40768705
+r2000,ALG,Alamo Group,Industriales,40542283
+r2000,NG,Novagold,Other,40492126
+r2000,HLIO,Helios Technologies Inc,Industriales,40432449
+r2000,AGM,Federal Agricultural Mortgage Non,Finanzas,40327733
+r2000,SAFT,Safety Insurance Group Inc,Finanzas,40311329
+r2000,EYE,National Vision Holdings,Consumo cíclico,40260989
+r2000,CNXC,Concentrix,Industriales,40204890
+r2000,VSTS,Vestis,Industriales,40099376
+r2000,CBRL,Cracker Barrel Old Country Store I,Consumo cíclico,40083234
+r2000,HLMN,Hillman Solutions,Industriales,39951600
+r2000,PRGS,Progress Software Corp,Tecnología,39909208
+r2000,CENTA,Central Garden And Pet Class A,Consumo básico,39822973
+r2000,PLGO,Pelagos Insurance Capital Ltd,Finanzas,39750700
+r2000,TRLV,Trulieve Cannabis Subordinate Voti,Salud,39735232
+r2000,GEF,Greif Class A,Materiales,39648586
+r2000,SRCE,1St Source,Finanzas,39511751
+r2000,OBK,Origin Bancorp Inc,Finanzas,39345224
+r2000,EFOR,Everforth,Tecnología,39261150
+r2000,WERN,Werner Enterprises,Industriales,39138929
+r2000,ARLO,Arlo Technologies,Tecnología,38958010
+r2000,BXDC,Blackstone Digital Infrastructure,Inmobiliario,38757012
+r2000,THRM,Gentherm,Consumo cíclico,38745018
+r2000,BLX,Bladex Inc Class E,Finanzas,38641304
+r2000,MQ,Marqeta Class A,Finanzas,38525896
+r2000,ICFI,Icf International,Industriales,38466174
+r2000,COTY,Coty Class A,Consumo básico,38412217
+r2000,TGLS,Tecnoglass Holdings,Industriales,38303729
+r2000,ANIP,Ani Pharmaceuticals,Salud,38257962
+r2000,OMCL,Omnicell Inc,Salud,38107052
+r2000,DFIN,Donnelley Financial Solutions,Finanzas,38088712
+r2000,CRAI,Cra International Inc,Industriales,38068932
+r2000,GRC,Gorman-Rupp,Industriales,38058288
+r2000,PLUG,Plug Power,Industriales,37951749
+r2000,QCRH,Qcr Holdings Inc,Finanzas,37899316
+r2000,SRPT,Sarepta Therapeutics,Salud,37822988
+r2000,OCFC,Oceanfirst Financial,Finanzas,37791050
+r2000,PPTA,Perpetua Resources,Materiales,37724471
+r2000,GRDN,Guardian Pharmacy Services Class A,Salud,37501777
+r2000,USPH,Us Physical Therapy Inc,Salud,37450985
+r2000,REAL,The Realreal,Consumo cíclico,37318027
+r2000,BULL,Webull Corp Class A,Finanzas,37271521
+r2000,UPST,Upstart Holdings,Finanzas,37167025
+r2000,LEU,Centrus Energy Class A,Energía,36996274
+r2000,LUNR,Intuitive Machines Inc Class A,Industriales,36986758
+r2000,STC,Stewart Info Services Corp,Finanzas,36974341
+r2000,AEHR,Aehr Test Systems,Tecnología,36968935
+r2000,INVA,Innoviva,Salud,36698112
+r2000,GENI,Genius Sports Ltd,Consumo cíclico,36551565
+r2000,LIFE,Ethos Technologies Inc Class A,Finanzas,36514400
+r2000,SG,Sweetgreen Class A,Consumo cíclico,36401159
+r2000,RSI,Rush Street Interactive Class A,Consumo cíclico,36393933
+r2000,SCL,Stepan,Materiales,36397440
+r2000,CNOB,Connectone Bancorp,Finanzas,36246875
+r2000,SFL,Sfl,Energía,36213852
+r2000,DCOM,Dime Commercial Bancshares,Finanzas,36192351
+r2000,EFC,Ellington Financial,Finanzas,36157162
+r2000,NUVB,Nuvation Bio Class A,Salud,36157919
+r2000,TDOC,Teladoc Health Inc,Salud,36056148
+r2000,TCBK,Trico Bancshares,Finanzas,35942607
+r2000,UUUU,Energy Fuels,Energía,35781589
+r2000,JJSF,J And J Snack Foods Corp,Consumo básico,35709244
+r2000,NAT,Nordic American Tankers,Energía,35346315
+r2000,VIR,Vir Biotechnology,Salud,35288370
+r2000,CASH,Pathward Financial Inc,Finanzas,35184592
+r2000,ALHC,Alignment Healthcare,Salud,35070258
+r2000,VERX,Vertex Class A,Tecnología,35040473
+r2000,HTH,Hilltop Holdings,Finanzas,34858683
+r2000,CNMD,Conmed,Salud,34845428
+r2000,NBHC,National Bank Holdings Corp Class,Finanzas,34749740
+r2000,ANDE,Andersons Inc,Consumo básico,34751133
+r2000,PBLS,Parabilis Medicines Inc,Salud,34702485
+r2000,WHR,Whirlpool,Consumo cíclico,34685539
+r2000,ARX,Accelerant Holdings Class A,Finanzas,34676955
+r2000,PEBO,Peoples Bancorp Inc,Finanzas,34502264
+r2000,NTLA,Intellia Therapeutics,Salud,34446691
+r2000,HOPE,Hope Bancorp Inc,Finanzas,34387556
+r2000,LKFN,Lakeland Financial Corp,Finanzas,34358572
+r2000,AGL,Agilon Health,Salud,34310651
+r2000,AMBA,Ambarella,Tecnología,34250094
+r2000,VYX,Ncr Voyix,Tecnología,34206952
+r2000,PDFS,Pdf Solutions,Tecnología,34197483
+r2000,HOG,Harley Davidson,Consumo cíclico,34129051
+r2000,BKE,Buckle,Consumo cíclico,34097666
+r2000,TRUP,Trupanion,Finanzas,34089394
+r2000,SDGR,Schrodinger Inc,Salud,34059054
+r2000,HUN,Huntsman Corp,Materiales,34029242
+r2000,MCRI,Monarch Casino And Resort,Consumo cíclico,33998100
+r2000,BFC,Bank First Corp,Finanzas,34001346
+r2000,AMR,Alpha Metallurgical Resource,Materiales,33856071
+r2000,NVCR,Novocure,Salud,33700919
+r2000,IDT,Idt Class B,Comunicación,33687726
+r2000,MNKD,Mannkind,Salud,33575285
+r2000,PBI,Pitney Bowes,Industriales,33525923
+r2000,SEPN,Septerna,Salud,33327385
+r2000,JBLU,Jetblue Airways,Industriales,33201103
+r2000,RYZ,Ryerson Holding,Materiales,33075528
+r2000,IIPR,Innovative Industrial Properties I,Inmobiliario,32996066
+r2000,MLKN,Millerknoll,Industriales,32849850
+r2000,GNL,Global Net Lease Inc,Inmobiliario,32740801
+r2000,CCS,Century Communities Inc,Consumo cíclico,32700882
+r2000,BHRB,Burke Herbert Financial Services C,Finanzas,32689360
+r2000,HUBG,Hub Group Class A,Industriales,32615185
+r2000,EPC,Edgewell Personal Care,Consumo básico,32612484
+r2000,WABC,Westamerica Bancorporation,Finanzas,32514234
+r2000,PTRN,Pattern Group Series A,Consumo cíclico,32496670
+r2000,BLBD,Blue Bird,Industriales,32415159
+r2000,PAGS,Pagseguro Digital Ltd Class A,Finanzas,32348784
+r2000,LILAK,Liberty Latin America Class C,Comunicación,32210493
+r2000,DMRA,Damora Therapeutics Inc,Salud,32191846
+r2000,AMN,Amn Healthcare,Salud,32167042
+r2000,ADNT,Adient Plc,Consumo cíclico,32142887
+r2000,DEI,Douglas Emmett Reit,Inmobiliario,32068379
+r2000,ATEX,Anterix,Comunicación,32050597
+r2000,SLVM,Sylvamo Corp,Materiales,32003929
+r2000,TNC,Tennant,Industriales,31966006
+r2000,ASTH,Astrana Health,Salud,31801507
+r2000,BL,Blackline,Tecnología,31795409
+r2000,BJRI,Bjs Restaurants Inc,Consumo cíclico,31796044
+r2000,USLM,United States Lime And Minerals In,Materiales,31759525
+r2000,TMP,Tompkins Financial Corp,Finanzas,31677767
+r2000,HE,Hawaiian Electric Industries,Servicios públicos,31626570
+r2000,PD,Pagerduty,Tecnología,31584538
+r2000,WMK,Weis Markets,Consumo básico,31566760
+r2000,BFLY,Butterfly Network Class A,Salud,31472797
+r2000,ESQ,Esquire Financial Holdings Inc,Finanzas,31462914
+r2000,QNST,Quinstreet Inc,Comunicación,31456618
+r2000,URGN,Urogen Pharma,Salud,31349993
+r2000,PNTG,Pennant Group,Salud,31236618
+r2000,SNDA,Sonida Senior Living,Salud,31179999
+r2000,BORR,Borr Drilling,Energía,31134746
+r2000,PDM,Piedmont Realty Trust Class A,Inmobiliario,31128010
+r2000,AVAH,Aveanna Healthcare Holdings Inc,Salud,31051922
+r2000,CRI,Carters,Consumo cíclico,30989534
+r2000,HOS,Hornbeck Offshore Services,Energía,30927614
+r2000,CERT,Certara,Salud,30918394
+r2000,MBC,Masterbrand,Industriales,30869327
+r2000,NESR,National Energy Services Reunited,Energía,30851111
+r2000,DLO,Dlocal Class A,Finanzas,30713514
+r2000,DBD,Diebold Nixdorf Inc,Tecnología,30580298
+r2000,HYMC,Hycroft Mining Holding Corp Class,Materiales,30533020
+r2000,NN,Nextnav,Tecnología,30473345
+r2000,ALNT,Allient Inc,Industriales,30470987
+r2000,ZYME,Zymeworks,Salud,30440913
+r2000,HROW,Harrow,Salud,30319701
+r2000,MAZE,Maze Therapeutics,Salud,30302648
+r2000,STUB,Stubhub Holdings Inc Class A,Comunicación,30286345
+r2000,BY,Byline Bancorp Inc,Finanzas,30261296
+r2000,UVE,Universal Insurance Holdings Inc,Finanzas,30263305
+r2000,VOYG,Voyager Technologies Class A,Industriales,30203204
+r2000,CLSK,Cleanspark,Tecnología,30195072
+r2000,RPD,Rapid7,Tecnología,30156640
+r2000,HLIT,Harmonic,Tecnología,30092459
+r2000,MBIN,Merchants Bancorp,Finanzas,30060043
+r2000,OCUL,Ocular Therapeutix,Salud,30040935
+r2000,NVAX,Novavax,Salud,29981348
+r2000,AMSC,American Superconductor Corp,Industriales,29931828
+r2000,SHLS,Shoals Technologies Group Class A,Industriales,29838220
+r2000,STGW,Stagwell Class A,Comunicación,29753188
+r2000,FMBH,First Mid Bancshares Inc,Finanzas,29735821
+r2000,UMH,Umh Properties Inc,Inmobiliario,29738268
+r2000,PLAB,Photronics,Tecnología,29640299
+r2000,WS,Worthington Steel Inc,Materiales,29551142
+r2000,BAND,Bandwidth Class A,Comunicación,29502442
+r2000,QUBT,Quantum Computing,Tecnología,29441166
+r2000,TFIN,Triumph Financial,Finanzas,29315846
+r2000,PRSU,Pursuit Attractions And Hospitalit,Consumo cíclico,29273380
+r2000,NSSC,Napco Security Technologies,Tecnología,29224569
+r2000,MSEX,Middlesex Water,Servicios públicos,29184907
+r2000,OSBC,Old Second Bancorp Inc,Finanzas,29175878
+r2000,SIBN,Si Bone,Salud,29037426
+r2000,NEXT,Nextdecade,Energía,29015758
+r2000,WLDN,Willdan Group,Industriales,28907203
+r2000,TNDM,Tandem Diabetes Care,Salud,28886082
+r2000,SOUN,Soundhound Ai Class A,Tecnología,28826177
+r2000,LOB,Live Oak Bancshares,Finanzas,28762136
+r2000,NHP,National Healthcare Properties,Inmobiliario,28743988
+r2000,CTBI,Community Trust Bancorp,Finanzas,28697433
+r2000,COAG,Hemab Therapeutics Holdings,Salud,28673473
+r2000,TYRA,Tyra Biosciences,Salud,28607234
+r2000,NP,Neptune Insurance Holdings Class A,Finanzas,28558200
+r2000,INVX,Innovex International Inc,Energía,28544167
+r2000,VTOL,Bristow Group,Energía,28464858
+r2000,WLTH,Wealthfront,Finanzas,28408703
+r2000,DOLE,Dole Plc,Consumo básico,28388931
+r2000,STRA,Strategic Education,Consumo cíclico,28224696
+r2000,SMR,Nuscale Power Corp Class A,Industriales,28206722
+r2000,LBRX,Lb Pharmaceuticals Inc,Salud,28183660
+r2000,ORC,Orchid Island Capital Inc,Finanzas,28064868
+r2000,CSTL,Castle Biosciences,Salud,27982224
+r2000,GBX,Greenbrier,Industriales,27742467
+r2000,UFCS,United Fire Group Inc,Finanzas,27719699
+r2000,TSHA,Taysha Gene Therapies,Salud,27659009
+r2000,GIII,G Iii Apparel Group,Consumo cíclico,27658104
+r2000,NBR,Nabors Industries,Energía,27623042
+r2000,WGS,Genedx Holdings Corp Class A,Salud,27545012
+r2000,OMER,Omeros,Salud,27523110
+r2000,UVSP,Univest Financial Corp,Finanzas,27477459
+r2000,UTI,Universal Technical Institute,Consumo cíclico,27429695
+r2000,PGY,Pagaya Technologies Class A,Tecnología,27388501
+r2000,CBL,Cbl Associates Properties,Inmobiliario,27382774
+r2000,IMKTA,Ingles Markets Class A,Consumo básico,27308484
+r2000,GO,Grocery Outlet Holding,Consumo básico,27286869
+r2000,FSUN,Firstsun Capital Bancorp,Finanzas,27285609
+r2000,CDRE,Cadre Holdings,Industriales,27236187
+r2000,SMPL,The Simply Good Foods Company,Consumo básico,27155459
+r2000,ACT,Enact Holdings Inc,Finanzas,26902793
+r2000,AMPX,Amprius Technologies Inc,Industriales,26856652
+r2000,BBNX,Beta Bionics,Salud,26834596
+r2000,LZB,La-Z-Boy Inc,Consumo cíclico,26773183
+r2000,HFWA,Heritage Financial Corp,Finanzas,26767870
+r2000,TRS,Trimas,Materiales,26731261
+r2000,XPEL,Xpel,Consumo cíclico,26705528
+r2000,ANAB,Anaptysbio,Salud,26522080
+r2000,ECVT,Ecovyst,Materiales,26492237
+r2000,ASST,Strive Inc Class A,Salud,26493152
+r2000,DCH,Dauch Corporation,Consumo cíclico,26328440
+r2000,GT,Goodyear Tire & Rubber,Consumo cíclico,26252990
+r2000,RH,Rh,Consumo cíclico,26192805
+r2000,AAT,American Assets Trust Reit,Inmobiliario,26196550
+r2000,TRNS,Transcat,Industriales,25978209
+r2000,GSHD,Goosehead Insurance Class A,Finanzas,25909401
+r2000,INOD,Innodata,Industriales,25886609
+r2000,FUN,Six Flags Entertainment Corp,Consumo cíclico,25728542
+r2000,PLSE,Pulse Biosciences,Salud,25720722
+r2000,YELP,Yelp,Comunicación,25648547
+r2000,SMP,Standard Motor Products Inc,Consumo cíclico,25549349
+r2000,PAR,Par Technology,Tecnología,25526653
+r2000,ICHR,Ichor Holdings,Tecnología,25324702
+r2000,MYE,Myers Industries Inc,Materiales,25236042
+r2000,DLX,Deluxe,Industriales,25212198
+r2000,APOG,Apogee Enterprises,Industriales,25167773
+r2000,MBWM,Mercantile Bank,Finanzas,25098704
+r2000,GDYN,Grid Dynamics Holdings Class A,Tecnología,25085688
+r2000,REX,Rex American Resources,Energía,25085961
+r2000,DEA,Easterly Government Properties Inc,Inmobiliario,25079404
+r2000,CAC,Camden National Corp,Finanzas,25040017
+r2000,BFST,Business First Bancshares Inc,Finanzas,25011819
+r2000,TPB,Turning Point Brands,Consumo básico,24989803
+r2000,IRWD,Ironwood Pharma Class A,Salud,24966098
+r2000,CSR,Centerspace,Inmobiliario,24899813
+r2000,OSPN,Onespan,Tecnología,24821973
+r2000,VOR,Vor Biopharma,Salud,24795797
+r2000,XPRO,Expro Ltd,Energía,24785714
+r2000,EVLV,Evolv Technologies Holdings Class,Tecnología,24779898
+r2000,LNN,Lindsay,Industriales,24752156
+r2000,HBNC,Horizon Bancorp Inc,Finanzas,24737489
+r2000,OPEN,Opendoor Technologies Class A,Inmobiliario,24711742
+r2000,LADR,Ladder Capital Corp Class A,Finanzas,24658213
+r2000,NKTR,Nektar Therapeutics,Salud,24600234
+r2000,CODI,Compass Diversified,Finanzas,24417218
+r2000,CNXN,Pc Connection,Tecnología,24403809
+r2000,TH,Target Hospitality,Consumo cíclico,24344888
+r2000,CYRX,Cryoport,Salud,24259649
+r2000,ANRO,Alto Neuroscience,Salud,24253725
+r2000,PLOW,Douglas Dynamics Inc,Industriales,24086827
+r2000,TRIP,Tripadvisor,Comunicación,24076605
+r2000,UPWK,Upwork,Industriales,24007586
+r2000,CCNE,Cnb Financial Corp,Finanzas,23971618
+r2000,VISN,Vistance Networks Inc,Tecnología,23860418
+r2000,FRVO,Fervo Energy Class A,Servicios públicos,23837610
+r2000,MCB,Metropolitan Bank Holding Corp,Finanzas,23789596
+r2000,RDVT,Red Violet Inc,Tecnología,23770476
+r2000,CSQR,Csquare Inc,Tecnología,23719764
+r2000,AMPH,Amphastar Pharmaceuticals,Salud,23652578
+r2000,VSTM,Verastem Inc,Salud,23641026
+r2000,PUBM,Pubmatic Class A,Comunicación,23324744
+r2000,MPT,Medical Properties Trust Reit,Inmobiliario,23308976
+r2000,IART,Integra Lifesciences Holdings,Salud,23299439
+r2000,TDAY,Usa Today Inc,Comunicación,23272441
+r2000,AORT,Artivion,Salud,23235752
+r2000,UTL,Unitil Corp,Servicios públicos,23104963
+r2000,DEC,Diversified Energy Company,Energía,23096040
+r2000,SBSI,Southside Bancshares Inc,Finanzas,23070998
+r2000,AMBQ,Ambiq Micro,Tecnología,23055748
+r2000,EE,Excelerate Energy Class A,Energía,23030467
+r2000,CFFN,Capitol Federal Financial Inc,Finanzas,22965689
+r2000,AMTB,Amerant Bancorp Class A,Finanzas,22912935
+r2000,RVLV,Revolve Group Class A,Consumo cíclico,22911488
+r2000,NPK,National Presto Industries Inc,Industriales,22889226
+r2000,COUR,Coursera,Consumo cíclico,22890612
+r2000,GNK,Genco Shipping And Trading,Industriales,22789908
+r2000,CMPR,Cimpress Plc,Industriales,22778250
+r2000,GLIBK,Liberty Capital Series C,Comunicación,22677870
+r2000,NBN,Northeast Bank,Finanzas,22680615
+r2000,UVV,Universal,Consumo básico,22662095
+r2000,BRSL,Brightstar Lottery Plc,Consumo cíclico,22606106
+r2000,BLMN,Bloomin Brands,Consumo cíclico,22575630
+r2000,ASTE,Astec Industries,Industriales,22567954
+r2000,SBET,Sharplink Inc,Finanzas,22557090
+r2000,KFRC,Kforce,Industriales,22506110
+r2000,UAA,Under Armour Class A,Consumo cíclico,22507996
+r2000,ALMR,Alamar Biosciences Inc,Salud,22436998
+r2000,APPS,Digital Turbine,Tecnología,22412136
+r2000,GHM,Graham Corp,Industriales,22368790
+r2000,BBAI,Bigbear.Ai Holdings,Tecnología,22336873
+r2000,PGEN,Precigen,Salud,22337540
+r2000,ATEC,Alphatec Holdngs,Salud,22314274
+r2000,DMC,Del Monte,Consumo básico,22291635
+r2000,TRST,Trustco Bank Corp,Finanzas,22141196
+r2000,FWRG,First Watch Restaurant Group,Consumo cíclico,22135183
+r2000,SCSC,Scansource,Tecnología,22107574
+r2000,CRK,Comstock Resources,Energía,22034985
+r2000,ZBIO,Zenas Biopharma,Salud,22024412
+r2000,FIZZ,National Beverage,Consumo básico,21978618
+r2000,FMNB,Farmers National Banc Corp,Finanzas,21954548
+r2000,KOS,Kosmos Energy,Energía,21746721
+r2000,ROCK,Gibraltar Industries,Industriales,21699807
+r2000,PWP,Perella Weinberg Partners Class A,Finanzas,21675924
+r2000,EGBN,Eagle Bancorp,Finanzas,21635202
+r2000,THFF,First Financial Corporation Corp,Finanzas,21625602
+r2000,SXC,Suncoke Energy,Materiales,21588185
+r2000,GPRE,Green Plains,Energía,21553293
+r2000,SHAZ,Sharonai Holdings Inc Class A,Tecnología,21549112
+r2000,NBBK,Nb Bancorp Inc,Finanzas,21502854
+r2000,EVER,Everquote Class A,Comunicación,21508492
+r2000,CBLL,Ceribell,Salud,21463776
+r2000,MTW,Manitowoc Inc,Industriales,21399327
+r2000,APEI,American Public Education,Consumo cíclico,21321311
+r2000,FLOC,Flowco Holdings Class A,Energía,21295759
+r2000,NWPX,Nwpx Infrastructure,Industriales,21296475
+r2000,COLL,Collegium Pharmaceutical,Salud,21234295
+r2000,MLAB,Mesa Laboratories,Salud,21234400
+r2000,GOLD,Gold Inc,Consumo cíclico,21216515
+r2000,CVI,Cvr Energy Inc,Energía,21168789
+r2000,MLYS,Mineralys Therapeutics,Salud,21142694
+r2000,AVLN,Avalyn Pharma Inc,Salud,21133605
+r2000,ALKT,Alkami Technology,Tecnología,21105990
+r2000,SNDX,Syndax Pharmaceuticals,Salud,21060878
+r2000,ONT,Onterris,Industriales,20970150
+r2000,AMAL,Amalgamated Financial Corp,Finanzas,20937048
+r2000,SENEA,Seneca Foods Class A,Consumo básico,20929758
+r2000,LYCA,Lycia Therapeutics,Salud,20910482
+r2000,KLRA,Kailera Therapeutics Inc,Salud,20896950
+r2000,FLO,Flowers Foods Inc,Consumo básico,20873764
+r2000,GLUE,Monte Rosa Therapeutics,Salud,20763485
+r2000,HAFC,Hanmi Financial Corp,Finanzas,20693133
+r2000,CLMB,Climb Global Solutions Inc,Tecnología,20595373
+r2000,ORRF,Orrstown Financial Services Inc,Finanzas,20507069
+r2000,LQDT,Liquidity Services Inc,Industriales,20426883
+r2000,WGO,Winnebago Industries,Consumo cíclico,20391922
+r2000,MRVI,Maravai Lifesciences Holdings Clas,Salud,20351801
+r2000,FSBC,Five Star Bancorp,Finanzas,20337374
+r2000,GCMG,Gcm Grosvenor Class A,Finanzas,20297235
+r2000,VREX,Varex Imaging,Salud,20291643
+r2000,OBX,Obsidian Therapeutics Inc,Salud,20254801
+r2000,NUTX,Nutex Health Inc,Salud,20188265
+r2000,INN,Summit Hotel Properties Reit,Inmobiliario,20132656
+r2000,CTKB,Cytek Biosciences,Salud,20127191
+r2000,MITK,Mitek Systems Inc,Tecnología,20117738
+r2000,KEEL,Keel Infrastructure Corp,Tecnología,20045629
+r2000,HELE,Helen Of Troy Ltd,Consumo cíclico,20028694
+r2000,FET,Forum Energy Technologies,Energía,20009695
+r2000,FISI,Financial Institutions Inc,Finanzas,20009794
+r2000,TK,Teekay Corporation Corp Ltd,Energía,19965020
+r2000,MCBS,Metrocity Bankshares Inc,Finanzas,19969036
+r2000,ARDX,Ardelyx,Salud,19923953
+r2000,HIPO,Hippo Holdings,Finanzas,19868539
+r2000,NX,Quanex Building Products Corp,Industriales,19777233
+r2000,RIGL,Rigel Pharmaceuticals,Salud,19770649
+r2000,AI,C3 Ai Class A,Tecnología,19718410
+r2000,AHCO,Adapthealth,Salud,19707944
+r2000,EIG,Employers Holdings,Finanzas,19670318
+r2000,STAA,Staar Surgical,Salud,19604823
+r2000,EQBK,Equity Bancshares Inc Class A,Finanzas,19579325
+r2000,CPF,Central Pacific Financial Corp,Finanzas,19517223
+r2000,UA,Under Armour Class C,Consumo cíclico,19428557
+r2000,SBGI,Sinclair Class A,Comunicación,19418746
+r2000,HRTG,Heritage Insurance Holdings Inc,Finanzas,19403867
+r2000,LINC,Lincoln Educational Services Corp,Consumo cíclico,19376854
+r2000,KMTS,Kestra Medical Technologies,Salud,19351848
+r2000,CCSI,Consensus Cloud Solutions Inc,Tecnología,19323816
+r2000,JBGS,Jbg Smith Properties,Inmobiliario,19209651
+r2000,ACEL,Accel Entertainment Class A,Consumo cíclico,19182810
+r2000,FOXF,Fox Factory Holding,Consumo cíclico,19160903
+r2000,CBIO,Crescent Biopharma,Salud,19130738
+r2000,LGIH,Lgi Homes,Consumo cíclico,19020140
+r2000,CEVA,Ceva,Tecnología,18968103
+r2000,ASAN,Asana Class A,Tecnología,18923670
+r2000,SWBI,Smith Wesson Brands Inc,Consumo cíclico,18875785
+r2000,CTO,Cto Realty Growth,Inmobiliario,18798754
+r2000,PUMP,Propetro Holding,Energía,18779988
+r2000,AIP,Arteris Inc,Tecnología,18767145
+r2000,INBX,Inhibrx Biosciences Inc,Salud,18753078
+r2000,PAHC,Phibro Animal Health Corp Class A,Salud,18716976
+r2000,TTI,Tetra Technologies,Energía,18639553
+r2000,MRTN,Marten Transport,Industriales,18640025
+r2000,BUR,Burford Capital Ltd,Finanzas,18626077
+r2000,CLDT,Chatham Lodging Trust Reit,Inmobiliario,18620750
+r2000,SAH,Sonic Automotive Inc Class A,Consumo cíclico,18592305
+r2000,LIF,Life360,Tecnología,18572920
+r2000,ESRT,Empire State Realty Reit Class A,Inmobiliario,18561730
+r2000,FEIM,Frequency Electronics Inc,Tecnología,18541872
+r2000,OPK,Opko Health,Salud,18493283
+r2000,CLVT,Clarivate Plc,Industriales,18483038
+r2000,RBCAA,Republic Bancorp Inc Class A,Finanzas,18465485
+r2000,WINA,Winmark,Consumo cíclico,18452931
+r2000,VRTS,Virtus Investment Partners,Finanzas,18432671
+r2000,RUSHB,Rush Enterprises Class B,Industriales,18351840
+r2000,ODC,Oil Dri Corporation Of America,Consumo básico,18325925
+r2000,CRVS,Corvus Pharmaceuticals,Salud,18238913
+r2000,IBCP,Independent Bank Corp,Finanzas,18217902
+r2000,RAPP,Rapport Therapeutics,Salud,18197496
+r2000,GIC,Global Industrial,Industriales,18131885
+r2000,LCLN,Lincoln International Inc Class A,Finanzas,18111010
+r2000,ASC,Ardmore Shipping Corp,Energía,18098336
+r2000,ALRS,Alerus Financial Corp,Finanzas,18053883
+r2000,FLNG,Flex Lng,Energía,17971112
+r2000,UNIT,Uniti Group Inc,Comunicación,17922294
+r2000,MPB,Mid Penn Bancorp Inc,Finanzas,17885846
+r2000,MFA,Mfa Financial,Finanzas,17744531
+r2000,NPKI,Npk International,Industriales,17709193
+r2000,ORIC,Oric Pharmaceuticals,Salud,17665825
+r2000,CASS,Cass Information Systems Inc,Finanzas,17668101
+r2000,SGMT,Sagimet Biosciences Series A,Salud,17627308
+r2000,PLPC,Preformed Line Products,Industriales,17617430
+r2000,CCBG,Capital City Bank Inc,Finanzas,17578991
+r2000,BBSI,Barrett Business Services Inc,Industriales,17558861
+r2000,CMP,Compass Minerals International,Materiales,17552473
+r2000,NVGS,Navigator Gas Plc,Energía,17539324
+r2000,ULCC,Frontier Group Holdings,Industriales,17522760
+r2000,ABUS,Arbutus Biopharma,Salud,17482202
+r2000,BV,Brightview Holdings,Industriales,17446266
+r2000,ZGN,Ermenegildo Zegna Nv,Consumo cíclico,17441397
+r2000,DJCO,Daily Journal Corp,Tecnología,17435094
+r2000,AROW,Arrow Financial Corp,Finanzas,17378935
+r2000,GTM,Zoominfo Technologies,Comunicación,17314985
+r2000,WASH,Washington Trust Bancorp Inc,Finanzas,17312645
+r2000,OLMA,Olema Oncology,Salud,17266989
+r2000,ADIG,Adi Global Distribution,Tecnología,17204354
+r2000,ELE,Elemental Royalty Corp,Materiales,17199244
+r2000,ACNB,Acnb Corp,Finanzas,17158483
+r2000,IE,Ivanhoe Electric,Materiales,17110188
+r2000,FCBC,First Community Bankshares Inc,Finanzas,17088345
+r2000,FG,F&G Annuities And Life Inc,Finanzas,17080966
+r2000,PSTL,Postal Realty Trust Class A,Inmobiliario,17073603
+r2000,IRMD,Iradimed,Salud,17049122
+r2000,SABR,Sabre,Consumo cíclico,17054989
+r2000,UROY,Uranium Royalty Corp,Materiales,17030072
+r2000,GTN,Gray Media Inc,Comunicación,16989243
+r2000,WOLF,Wolfspeed Inc,Tecnología,16928319
+r2000,IVR,Invesco Mortgage Capital Reit Inc,Finanzas,16883205
+r2000,DRVN,Driven Brands Holdings,Consumo cíclico,16877131
+r2000,YEXT,Yext,Tecnología,16853475
+r2000,AMBP,Ardagh Metal Packaging Sa,Materiales,16855412
+r2000,SHBI,Shore Bancshares Inc,Finanzas,16824426
+r2000,TCMD,Tactile Systems Technology,Salud,16791868
+r2000,IBEX,Ibex Ltd,Industriales,16763365
+r2000,MCS,The Marcus Corp,Comunicación,16765514
+r2000,NVRI,Enviri Corp,Industriales,16703482
+r2000,PAX,Patria Investments Ltd Class A,Finanzas,16680692
+r2000,CXM,Sprinklr Class A,Tecnología,16674919
+r2000,PAYS,Paysign Inc,Finanzas,16627864
+r2000,CGEM,Cullinan Therapeutics,Salud,16545189
+r2000,LMB,Limbach Holdings Inc,Industriales,16520497
+r2000,PGC,Peapack Gladstone Financial Corp,Finanzas,16488057
+r2000,SMBK,Smartfinancial Inc,Finanzas,16479389
+r2000,MATW,Matthews International Corp Class,Consumo cíclico,16469918
+r2000,BHB,Bar Harbor Bankshares,Finanzas,16457555
+r2000,PFIS,Peoples Financial Services Corp,Finanzas,16461515
+r2000,SVC,Service Properties Trust,Inmobiliario,16435437
+r2000,CARE,Carter Bankshares Inc,Finanzas,16382039
+r2000,EVC,Entravision Communications Corp Cl,Comunicación,16382362
+r2000,JBIO,Jade Biosciences,Salud,16347406
+r2000,FRMI,Fermi Inc,Tecnología,16289778
+r2000,AVO,Mission Produce Inc,Consumo básico,16259826
+r2000,KURA,Kura Oncology,Salud,16253238
+r2000,BKSY,Blacksky Technology Class A,Industriales,16254018
+r2000,PRKS,United Parks And Resorts,Consumo cíclico,16201198
+r2000,OI,O I Glass,Materiales,16155696
+r2000,AMRC,Ameresco Class A,Industriales,16157443
+r2000,SMBC,Southern Missouri Bancorp Inc,Finanzas,16147644
+r2000,HTB,Hometrust Bancshares Inc,Finanzas,16148617
+r2000,AOSL,Alpha And Omega Semiconductor,Tecnología,16031061
+r2000,BOBS,Bobs Discount Furniture Inc,Consumo cíclico,15995205
+r2000,LFTO,Liftoff Mobile Inc,Comunicación,15927771
+r2000,CMRE,Costamare,Industriales,15929141
+r2000,RHLD,Resolute Holdings Management Inc,Industriales,15866244
+r2000,PFBC,Preferred Bank,Finanzas,15815973
+r2000,FWRD,Forward Air,Industriales,15780323
+r2000,FBIZ,First Business Financial Services,Finanzas,15748159
+r2000,SVRA,Savara,Salud,15743885
+r2000,ARRY,Array Technologies Inc,Industriales,15724683
+r2000,MTUS,Metallus Inc,Materiales,15711592
+r2000,FCEL,Fuelcell Energy Inc,Industriales,15659985
+r2000,RGR,Sturm Ruger,Consumo cíclico,15639905
+r2000,DAKT,Daktronics Inc,Tecnología,15572704
+r2000,SPFI,South Plains Financial Inc,Finanzas,15553755
+r2000,CTOS,Custom Truck One Source,Industriales,15477974
+r2000,BRVE,Braveheart Bio,Salud,15458646
+r2000,DCTH,Delcath Sys Inc,Salud,15394549
+r2000,GDOT,Green Dot Class A,Finanzas,15342703
+r2000,CNNE,Cannae Holdings Inc,Finanzas,15288429
+r2000,KIDS,Orthopediatrics Corp,Salud,15267148
+r2000,CARS,Cars.Com Inc,Comunicación,15267183
+r2000,MLR,Miller Industries Inc,Industriales,15249210
+r2000,GERN,Geron,Salud,15239133
+r2000,CIVB,Civista Bancshares Inc,Finanzas,15242088
+r2000,GSBC,Great Southern Bancorp Inc,Finanzas,15225352
+r2000,VPG,Vishay Precision Group,Tecnología,15216828
+r2000,SVV,Savers Value Village,Consumo cíclico,15185142
+r2000,HSTM,Healthstream,Salud,15186830
+r2000,SPT,Sprout Social Class A,Tecnología,15170419
+r2000,WCCB,West Coast Cmnty Bancorp,Finanzas,15159006
+r2000,CIM,Chimera Investment,Finanzas,15090638
+r2000,HBT,Hbt Financial Inc,Finanzas,15065798
+r2000,PMT,Pennymac Mortgage Investment Trust,Finanzas,15009540
+r2000,TLS,Telos Corporation Corp,Tecnología,14998377
+r2000,PHR,Phreesia,Salud,14999669
+r2000,LXU,Lsb Industries,Materiales,14920649
+r2000,IBTA,Ibotta Class A,Comunicación,14921267
+r2000,CRSR,Corsair Gaming Inc,Tecnología,14878274
+r2000,FOSL,Fossil Group,Consumo cíclico,14852585
+r2000,REPX,Riley Exploration Permian Inc,Energía,14819276
+r2000,OMDA,Omada Health,Salud,14813833
+r2000,NXDR,Nextdoor Holdings Class A,Comunicación,14761175
+r2000,AVEX,Aevex Corp Class A,Industriales,14694375
+r2000,ARHS,Arhaus Class A,Consumo cíclico,14698829
+r2000,MGTX,Meiragtx Holdings Plc,Salud,14688089
+r2000,KODK,Eastman Kodak,Tecnología,14659177
+r2000,MCHB,Mechanics Bancorp Class A,Finanzas,14650461
+r2000,OOMA,Ooma,Tecnología,14624802
+r2000,BCAL,California Bancorp,Finanzas,14536810
+r2000,BW,Babcock And Wilcox Enterprises,Industriales,14502640
+r2000,CMCO,Columbus Mckinnon Corp,Industriales,14491727
+r2000,HSHP,Himalaya Shipping Ltd,Industriales,14463076
+r2000,CWBC,Community West Bancshares,Finanzas,14436431
+r2000,RES,Rpc Inc,Energía,14420312
+r2000,KOP,Koppers Holdings Inc,Materiales,14389576
+r2000,NTGR,Netgear,Tecnología,14293960
+r2000,SWIM,Latham Group Inc,Consumo cíclico,14255865
+r2000,RPC,Ridgepost Capital Inc Class A,Finanzas,14244156
+r2000,TCBX,Third Coast Bancshares Inc,Finanzas,14215711
+r2000,ANGX,Angel Studios Class A,Comunicación,14217556
+r2000,QDEL,Quidelortho Corp,Salud,14186312
+r2000,BLZE,Backblaze Inc Class A,Tecnología,14156065
+r2000,PZZA,Papa Johns International,Consumo cíclico,14147119
+r2000,ANNX,Annexon,Salud,14080301
+r2000,MATV,Mativ Holdings,Materiales,14046960
+r2000,PKE,Park Aerospace Corp,Industriales,14048342
+r2000,ZVRA,Zevra Therapeutics,Salud,13965160
+r2000,SB,Safe Bulkers,Industriales,13889685
+r2000,MSBI,Midland States Bancorp Inc,Finanzas,13754341
+r2000,SGHT,Sight Sciences,Salud,13724368
+r2000,SLDB,Solid Biosciences Inc,Salud,13706473
+r2000,UMAC,Unusual Machines Inc,Tecnología,13691840
+r2000,LZ,Legalzoom Com,Industriales,13660579
+r2000,DJT,Trump Media Technology Group,Comunicación,13641119
+r2000,KRNY,Kearny Financial Corp,Finanzas,13578753
+r2000,AURA,Aura Biosciences,Salud,13522454
+r2000,MUX,Mcewen Inc,Materiales,13509241
+r2000,SENS,Senseonics Holdings Inc,Salud,13479809
+r2000,YORW,York Water,Servicios públicos,13468931
+r2000,BTDR,Bitdeer Technologies Group Class A,Tecnología,13391056
+r2000,TATT,Tat Technologies Ltd,Industriales,13176546
+r2000,JANX,Janux Therapeutics,Salud,13151705
+r2000,CRCT,Cricut Class A,Consumo cíclico,13133610
+r2000,OABI,Omniab Inc,Salud,13131591
+r2000,MYGN,Myriad Genetics,Salud,13107051
+r2000,NRIM,Northrim Bancorp Inc,Finanzas,13110521
+r2000,SAFE,Safehold Inc,Inmobiliario,13097618
+r2000,ALX,Alexanders Reit Inc,Inmobiliario,13091653
+r2000,CVLG,Covenant Logistics Group Inc Class,Industriales,13057584
+r2000,EBF,Ennis Inc,Industriales,13049732
+r2000,MMI,Marcus & Millichap Inc,Inmobiliario,12933702
+r2000,RRBI,Red River Bancshares Inc,Finanzas,12938324
+r2000,BDN,Brandywine Realty Trust Reit,Inmobiliario,12896795
+r2000,IMMX,Immix Biopharma,Salud,12784972
+r2000,LCID,Lucid Group,Consumo cíclico,12789019
+r2000,FDMT,4D Molecular Therapeutics Inc,Salud,12753356
+r2000,AHRT,Ah Realty Inc,Inmobiliario,12721485
+r2000,ACCO,Acco Brands Corp,Industriales,12669109
+r2000,LYTS,Lsi Industries Inc,Industriales,12672264
+r2000,IIIN,Insteel Industries Inc,Industriales,12639700
+r2000,SFST,Southern First Bancshares Inc,Finanzas,12638219
+r2000,NUAI,New Era Energy And Digital Inc,Energía,12604774
+r2000,SHEN,Shenandoah Telecommunications,Comunicación,12607666
+r2000,COFS,Choiceone Financial Services Inc,Finanzas,12588105
+r2000,UHT,Universal Health Realty Income Tru,Inmobiliario,12579136
+r2000,KOPN,Kopin Corp,Tecnología,12553448
+r2000,JBSS,John B Sanfilippo And Son,Consumo básico,12546958
+r2000,CERS,Cerus Corp,Salud,12537742
+r2000,BSRR,Sierra Bancorp,Finanzas,12515584
+r2000,CCB,Coastal Financial Corp,Finanzas,12492670
+r2000,JBI,Janus International Group,Industriales,12465162
+r2000,EOSE,Eos Energy Enterprises Class A,Industriales,12396949
+r2000,DC,Dakota Gold Corp,Materiales,12350556
+r2000,PRME,Prime Medicine,Salud,12297855
+r2000,EMBC,Embecta,Salud,12299473
+r2000,FMC,Fmc Corp,Materiales,12264937
+r2000,SCHL,Scholastic,Comunicación,12216637
+r2000,CZNC,Citizens And Northern Corp,Finanzas,12203751
+r2000,BVS,Bioventus Class A,Salud,12183591
+r2000,RCEL,Avita Medical Inc,Salud,12174939
+r2000,BATRA,Atlanta Braves Holdings Series A,Comunicación,12162698
+r2000,TREE,Lendingtree,Finanzas,12126680
+r2000,CNL,Collective Mining,Materiales,12093622
+r2000,ARVN,Arvinas,Salud,12085653
+r2000,XRN,Chiron Real Estate Inc,Inmobiliario,12086259
+r2000,OBT,Orange County Bancorp Inc,Finanzas,12076185
+r2000,EGY,Vaalco Energy Inc,Energía,12069290
+r2000,DIN,Dine Brands Global,Consumo cíclico,12071837
+r2000,LWLG,Lightwave Logic,Tecnología,12050012
+r2000,FMAO,Farmers And Merchants Bancorp Inc,Finanzas,12028714
+r2000,ZIP,Ziprecruiter Inc Class A,Comunicación,12020678
+r2000,FENC,Fennec Pharmaceuticals,Salud,11978238
+r2000,SANA,Sana Biotechnology,Salud,11938835
+r2000,AKTS,Aktis Oncology Inc,Salud,11931988
+r2000,OPRT,Oportun Financial Corp,Finanzas,11930122
+r2000,GEF-B,Greif Class B,Materiales,11908910
+r2000,ROOT,Root Inc Class A,Finanzas,11892807
+r2000,AVR,Anteris Technologies Global Corp,Salud,11846653
+r2000,BWB,Bridgewater Bancshares Inc,Finanzas,11831122
+r2000,GRND,Grindr Inc,Comunicación,11804814
+r2000,TRTX,Tpg Re Finance Trust Inc,Finanzas,11770499
+r2000,FLNC,Fluence Energy Inc Class A,Industriales,11757135
+r2000,BMBL,Bumble Class A,Comunicación,11705472
+r2000,RGNX,Regenxbio,Salud,11698445
+r2000,FOR,Forestar Group Inc,Inmobiliario,11649355
+r2000,FBRT,Franklin Bsp Realty Trust,Finanzas,11637413
+r2000,EVH,Evolent Health Class A,Salud,11602048
+r2000,CLYM,Climb Bio Inc,Salud,11543375
+r2000,PKOH,Park Ohio Holdings Corp,Industriales,11519906
+r2000,AESI,Atlas Energy Solutions,Energía,11447294
+r2000,BCAX,Bicara Therapeutics Inc,Salud,11425595
+r2000,OVID,Ovid Therapeutics,Salud,11416631
+r2000,LOCO,El Pollo Loco Inc,Consumo cíclico,11411846
+r2000,WLFC,Willis Lease Finance,Industriales,11385563
+r2000,NVCT,Nuvectis Pharma Inc,Salud,11373220
+r2000,CHCT,Community Healthcare Trust Inc,Inmobiliario,11370079
+r2000,EOLS,Evolus Inc,Salud,11353602
+r2000,ADTN,Adtran Holdings Inc,Tecnología,11329678
+r2000,KE,Kimball Electronics Inc,Tecnología,11281297
+r2000,TITN,Titan Machinery Inc,Industriales,11283120
+r2000,HIFS,Hingham Institution For Savings,Finanzas,11265738
+r2000,MAGN,Magnera,Materiales,11259120
+r2000,WVE,Wave Life Sciences,Salud,11217317
+r2000,HBCP,Home Bancorp,Finanzas,11198717
+r2000,IRLA,Irulya Therapeutics Inc,Salud,11174715
+r2000,ANGO,Angiodynamics,Salud,11126276
+r2000,ACRS,Aclaris Therapeutics,Salud,11128565
+r2000,VTS,Vitesse Energy Inc,Energía,11119955
+r2000,CSV,Carriage Services Inc,Consumo cíclico,11106925
+r2000,GENB,Generate Biomedicines Inc,Salud,11093588
+r2000,LXRX,Lexicon Pharmaceuticals,Salud,11083154
+r2000,WNC,Wabash National,Industriales,11060153
+r2000,BKV,Bkv,Energía,11049542
+r2000,MOV,Movado Group Inc,Consumo cíclico,11037213
+r2000,BXC,Bluelinx Holdings,Industriales,11039398
+r2000,FRBA,First Bank,Finanzas,11028795
+r2000,CBNK,Capital Bancorp Inc,Finanzas,10976669
+r2000,XMAX,Xmax Inc,Consumo cíclico,10957712
+r2000,AQST,Aquestive Therapeutics,Salud,10937734
+r2000,FPI,Farmland Partners Inc,Inmobiliario,10916447
+r2000,HNST,The Honest Company,Consumo básico,10919247
+r2000,BWFG,Bankwell Financial Group Inc,Finanzas,10912274
+r2000,UNTY,Unity Bancorp Inc,Finanzas,10903159
+r2000,AVBP,Arrivent Biopharma,Salud,10890075
+r2000,GOOD,Gladstone Commercial Reit Corp,Inmobiliario,10879475
+r2000,NRGV,Energy Vault Holdings,Industriales,10841081
+r2000,OLP,One Liberty Properties Reit Inc,Inmobiliario,10815037
+r2000,WTBA,West Bancorporation Inc,Finanzas,10804098
+r2000,PRAA,Pra Group,Finanzas,10778614
+r2000,FLGT,Fulgent Genetics,Salud,10781816
+r2000,CTMX,Cytomx Therapeutics,Salud,10755472
+r2000,IIIV,I3 Verticals Class A,Tecnología,10692832
+r2000,PDLB,Ponce Financial Group Inc,Finanzas,10689756
+r2000,PLBC,Plumas Bancorp,Finanzas,10691635
+r2000,ADAM,Adamas,Finanzas,10649873
+r2000,ALEC,Alector,Salud,10646796
+r2000,ATLC,Atlanticus Holdings Corp,Finanzas,10625461
+r2000,GLRE,Greenlight Capital Class A,Finanzas,10539896
+r2000,FVR,Frontview Reit,Inmobiliario,10526310
+r2000,FNLC,First Bancorp Inc,Finanzas,10503396
+r2000,CRMD,Cormedix,Salud,10503939
+r2000,HTLD,Heartland Express,Industriales,10493225
+r2000,RUM,Rum Group Class A,Comunicación,10457935
+r2000,PACB,Pacific Biosciences Of California,Salud,10451027
+r2000,SFIX,Stitch Fix Class A,Consumo cíclico,10426935
+r2000,LPTH,Lightpath Technologies Inc Class A,Tecnología,10395509
+r2000,MCFT,Mastercraft Boat Holdings Inc,Consumo cíclico,10395542
+r2000,CCCC,C4 Therapeutics,Salud,10366115
+r2000,MAX,Mediaalpha Class A,Comunicación,10315001
+r2000,RBB,Rbb Bancorp,Finanzas,10319495
+r2000,MAMA,Mamas Creations Inc,Consumo básico,10308954
+r2000,QMCO,Quantum Corporation,Tecnología,10294549
+r2000,ASPI,Asp Isotopes,Materiales,10241644
+r2000,HPP,Hudson Pacific Properties Reit,Inmobiliario,10195421
+r2000,FSTR,Lb Foster,Industriales,10197231
+r2000,QUIT,Achieve Life Sciences,Salud,10174019
+r2000,JCAP,Jefferson Capital Inc,Finanzas,10136215
+r2000,AII,American Integrity Insurance Group,Finanzas,10137398
+r2000,NABL,N Able Inc,Tecnología,10104942
+r2000,NECB,Northeast Community Bancorp Inc,Finanzas,10105271
+r2000,CBAN,Colony Bankcorp,Finanzas,10071344
+r2000,CWCO,Consolidated Water,Servicios públicos,10000385
+r2000,PTLO,Portillo S Inc Class A,Consumo cíclico,9970236
+r2000,ALMS,Alumis,Salud,9968517
+r2000,AVTX,Avalo Therapeutics,Salud,9961025
+r2000,CRNC,Cerence,Tecnología,9908044
+r2000,BMRC,Bank Of Marin Bancorp,Finanzas,9863124
+r2000,ERII,Energy Recovery,Industriales,9855403
+r2000,MBUU,Malibu Boats Class A Inc,Consumo cíclico,9838366
+r2000,ARDT,Ardent Health Inc,Salud,9826251
+r2000,CZFS,Citizens Financial Services Inc,Finanzas,9813336
+r2000,TIPT,Tiptree,Finanzas,9797416
+r2000,NVEC,Nve Corp,Tecnología,9763338
+r2000,STTK,Shattuck Labs Inc,Salud,9744587
+r2000,INDI,Indie Semiconductor Inc Class A,Tecnología,9722447
+r2000,OIS,Oil States International,Energía,9695249
+r2000,SRZN,Surrozen,Salud,9629603
+r2000,MNPR,Monopar Therapeutics,Salud,9574330
+r2000,IRD,Opus Genetics Inc,Salud,9540665
+r2000,NGVC,Natural Grocers By Vitamin Cottage,Consumo básico,9486854
+r2000,DGICA,Donegal Group Inc Class A,Finanzas,9470578
+r2000,BFS,Saul Centers Reit Inc,Inmobiliario,9407408
+r2000,HIVE,Hive Digital Technologies Ltd,Tecnología,9398916
+r2000,MG,Mistras Group Inc,Industriales,9362911
+r2000,GEVO,Gevo,Energía,9343527
+r2000,NEXN,Nexxen International Ltd,Comunicación,9344966
+r2000,CD,Chaince Digital Holdings Inc,Finanzas,9334833
+r2000,NWFL,Norwood Financial Corp,Finanzas,9225079
+r2000,YSWY,Yesway Inc Class A,Consumo básico,9222550
+r2000,RCKY,Rocky Brands Inc,Consumo cíclico,9198523
+r2000,BRSP,Brightspire Capital Class A,Finanzas,9198866
+r2000,SD,Sandridge Energy Inc,Energía,9183517
+r2000,AEVA,Aeva Technologies,Tecnología,9154242
+r2000,NGS,Natural Gas Services Group,Energía,9155296
+r2000,OBIO,Orchestra Biomed Holdings Inc,Salud,9124223
+r2000,RCBC,River City Bank,Finanzas,9120286
+r2000,GMRS,Gmr Solutions Inc Class A,Salud,9122018
+r2000,ITIC,Investors Title,Finanzas,9097617
+r2000,PRTA,Prothena Plc,Salud,9098991
+r2000,RLGT,Radiant Logistic Inc,Industriales,9062766
+r2000,KELYA,Kelly Services Inc Class A,Industriales,9055200
+r2000,ASIX,Advansix,Materiales,9027014
+r2000,MDXG,Mimedx Group,Salud,9014697
+r2000,YSS,York Space Systems Inc,Industriales,9003777
+r2000,LILA,Liberty Latin America Class A,Comunicación,8971493
+r2000,TRC,Tejon Ranch,Inmobiliario,8964625
+r2000,OXM,Oxford Industries Inc,Consumo cíclico,8965005
+r2000,BGS,B And G Foods,Consumo básico,8951547
+r2000,DMAC,Diamedica Therapeutics Inc,Salud,8943730
+r2000,HAWK,Hawkeye Inc,Industriales,8934232
+r2000,AEBI,Aebi Schmidt Holding Ag,Industriales,8923766
+r2000,NGNE,Neurogene,Salud,8926600
+r2000,VGZ,Vista Gold Corp,Materiales,8922875
+r2000,RZLT,Rezolute,Salud,8912131
+r2000,IA,Innovative Solutions And Support I,Industriales,8863938
+r2000,NAVI,Navient Holdings,Finanzas,8856406
+r2000,CPS,Cooper Standard Holdings,Consumo cíclico,8807917
+r2000,ISTR,Investar Holding Corp,Finanzas,8795631
+r2000,KARD,Kardigan Inc,Salud,8794269
+r2000,AVBC,Avidia Bancorp Inc,Finanzas,8786859
+r2000,IPI,Intrepid Potash Inc,Materiales,8776735
+r2000,PBYI,Puma Biotechnology Inc,Salud,8746280
+r2000,CFFI,C And F Financial Corp,Finanzas,8740568
+r2000,ODD,Oddity Tech Class A,Consumo básico,8743272
+r2000,SLDP,Solid Power Class A,Consumo cíclico,8710617
+r2000,ASMB,Assembly Biosciences Inc,Salud,8689327
+r2000,FRST,Primis Financial Corp,Finanzas,8683529
+r2000,DNA,Ginkgo Bioworks Holdings Class A,Salud,8665214
+r2000,RWT,Redwood Trust Reit,Finanzas,8624597
+r2000,FTK,Flotek Industries Inc,Materiales,8622667
+r2000,MH,Mcgraw Hill,Consumo cíclico,8608686
+r2000,NB,Niocorp Developments,Materiales,8602617
+r2000,CVEO,Civeo Corp,Industriales,8595919
+r2000,FIP,Ftai Infrastructure,Industriales,8591579
+r2000,XTND,Xtend Ai Robotics Inc,Industriales,8583625
+r2000,SRTA,Strata Critical Medical Class A,Salud,8574614
+r2000,TSBK,Timberland Bancorp Inc,Finanzas,8550027
+r2000,CENT,Central Garden And Pet,Consumo básico,8542229
+r2000,KRT,Karat Packaging Inc,Industriales,8520983
+r2000,VNDA,Vanda Pharmaceuticals Inc,Salud,8491496
+r2000,CRML,Critical Metals Corp,Materiales,8484017
+r2000,JAKK,Jakks Pacific Inc,Consumo cíclico,8475123
+r2000,ETD,Ethan Allen Interiors,Consumo cíclico,8475651
+r2000,RXST,Rxsight,Salud,8433719
+r2000,NXRT,Nexpoint Residential Trust Inc,Inmobiliario,8409851
+r2000,ASPN,Aspen Aerogels,Materiales,8383368
+r2000,GRNT,Granite Ridge Resources,Energía,8366406
+r2000,PCT,Purecycle Technologies,Materiales,8367279
+r2000,CAL,Caleres Inc,Consumo cíclico,8359448
+r2000,PBAM,Private Bancorp Of America,Finanzas,8343443
+r2000,PCB,Pcb Bancorp,Finanzas,8313913
+r2000,CMCL,Caledonia Mining Plc,Materiales,8300007
+r2000,INNV,Innovage Holding Corp,Salud,8277205
+r2000,VITL,Vital Farms Inc,Consumo básico,8269351
+r2000,VMD,Viemed Healthcare Inc,Salud,8247775
+r2000,NMAX,Newsmax Class B,Comunicación,8237556
+r2000,STRZ,Starz Entertainment,Comunicación,8242397
+r2000,RJET,Republic Airways Holdings,Industriales,8231958
+r2000,STRT,Strattec Security Corp,Consumo cíclico,8208815
+r2000,PKBK,Parke Bancorp Inc,Finanzas,8210066
+r2000,SMRT,Smartrent Inc Class A,Tecnología,8200580
+r2000,AMSF,Amerisafe Inc,Finanzas,8155736
+r2000,HVT,Haverty Furniture Companies Inc,Consumo cíclico,8129058
+r2000,TBI,Trueblue Inc,Industriales,8125528
+r2000,RYAM,Rayonier Advanced Materials,Materiales,8119410
+r2000,VLGEA,Village Super Market Inc Class A,Consumo básico,8054951
+r2000,CHMG,Chemung Financial Corp,Finanzas,8046032
+r2000,BCML,Baycom Corp,Finanzas,8025298
+r2000,ADRX,Adarx Pharmaceuticals,Salud,8017658
+r2000,BOC,Boston Omaha Corp Class A,Comunicación,7947311
+r2000,FULC,Fulcrum Therapeutics,Salud,7948550
+r2000,ILPT,Industrial Logistics Properties Tr,Inmobiliario,7930529
+r2000,ASUR,Asure Software Inc,Industriales,7893620
+r2000,BNED,Barnes And Noble Education Inc,Consumo cíclico,7899038
+r2000,SATL,Satellogic Class A,Industriales,7872462
+r2000,MASS,908 Devices,Tecnología,7860470
+r2000,RLMD,Relmada Therapeutics Inc,Salud,7861545
+r2000,SMC,Summit Midstream Corp,Energía,7829582
+r2000,NNBR,Nn Inc,Industriales,7825024
+r2000,HCKT,Hackett Group,Tecnología,7827732
+r2000,NRC,Nrc Health,Salud,7816936
+r2000,PMTS,Cpi Card Group Inc,Tecnología,7751846
+r2000,FSBW,Fs Bancorp,Finanzas,7753266
+r2000,PANL,Pangaea Logistics Solutions,Industriales,7735548
+r2000,POWW,Outdoor Holding,Industriales,7741066
+r2000,JMSB,John Marshall Bancorp Inc,Finanzas,7722580
+r2000,RMR,Rmr Group Class A,Inmobiliario,7724047
+r2000,BH,Biglari Holdings Incinary Class B,Consumo cíclico,7718085
+r2000,GNE,Genie Energy Ltd Class B,Servicios públicos,7718668
+r2000,SKYH,Sky Harbour Group Class A,Industriales,7685362
+r2000,RCAT,Red Cat Holdings Inc,Industriales,7671163
+r2000,NPB,Northpointe Bancshares Inc,Finanzas,7656492
+r2000,AIOT,Powerfleet,Tecnología,7663197
+r2000,XPER,Xperi Inc,Tecnología,7645910
+r2000,AVBH,Avidbank Holdings Inc,Finanzas,7629743
+r2000,FDBC,Fidelity D And D Bancorp Inc,Finanzas,7593125
+r2000,CTNM,Contineum Therapeutics Class A,Salud,7573133
+r2000,TBLA,Taboola.Com Ltd,Comunicación,7573913
+r2000,CLB,Core Laboratories,Energía,7576383
+r2000,FRAF,Franklin Financial Services Corp,Finanzas,7558670
+r2000,AVIR,Atea Pharmaceuticals,Salud,7552182
+r2000,AMCX,Amc Global Media Class A,Comunicación,7553276
+r2000,LMRI,Lumexa Imaging Holdings,Salud,7522307
+r2000,BELFA,Bel Fuse Class A,Tecnología,7526362
+r2000,CTGO,Contango Silver And Gold Inc,Materiales,7516503
+r2000,ACIC,American Coastal Insurance Corp,Finanzas,7519418
+r2000,RMNI,Rimini Street Inc,Tecnología,7502215
+r2000,SGP,Spyglass Pharma Shs,Salud,7489204
+r2000,III,Information Services Group Inc,Tecnología,7478710
+r2000,PSIX,Power Solutions International,Industriales,7479588
+r2000,SI,Shoulder Innovations,Salud,7473278
+r2000,CTRN,Citi Trends Inc,Consumo cíclico,7476481
+r2000,ATNI,Atn International Inc,Comunicación,7465102
+r2000,CWH,Camping World Holdings Inc Class A,Consumo cíclico,7458849
+r2000,WRLD,World Acceptance Corp,Finanzas,7444618
+r2000,IMMR,Immersion Corp,Tecnología,7430772
+r2000,MPTI,M Tron Industries Inc,Tecnología,7414706
+r2000,CBK,Commercial Bancgroup Inc,Finanzas,7416995
+r2000,PLX,Protalix Biotherapeutics,Salud,7405080
+r2000,NEWT,Newtekone,Finanzas,7366460
+r2000,EGHT,8X8 Inc,Tecnología,7361448
+r2000,INFU,Infusystem Holdings Inc,Salud,7314136
+r2000,GSM,Ferroglobe Plc,Materiales,7267698
+r2000,CLFD,Clearfield Inc,Tecnología,7261624
+r2000,UAMY,United States Antimony Corp,Materiales,7249711
+r2000,DSGN,Design Therapeutics,Salud,7250322
+r2000,WU,Western Union,Finanzas,7242201
+r2000,SPTX,Seaport Therapeutics Inc,Salud,7243298
+r2000,LCNB,Lcnb Corp,Finanzas,7226537
+r2000,TTAM,Titan America Sa,Materiales,7201158
+r2000,PRTH,Priority Technology Holdings Inc,Finanzas,7194889
+r2000,HNRG,Hallador Energy,Servicios públicos,7169157
+r2000,WEST,Westrock Coffee,Consumo básico,7148307
+r2000,MRAM,Everspin Technologies Inc,Tecnología,7152028
+r2000,SSMR,Sunshine Silver Mining And Refinin,Materiales,7155210
+r2000,FNKO,Funko Class A,Consumo cíclico,7133680
+r2000,ATLO,Ames National Corp,Finanzas,7123072
+r2000,FUNC,First United Corp,Finanzas,7125827
+r2000,PINE,Alpine Income Property Trust Inc,Inmobiliario,7093672
+r2000,GRPN,Groupon,Consumo cíclico,7082935
+r2000,PHAT,Phathom Pharmaceuticals,Salud,7076104
+r2000,RM,Regional Management Corp,Finanzas,7062580
+r2000,REAX,Real Remax Group,Inmobiliario,7027159
+r2000,CMTV,Community Bancorp Vt,Finanzas,7008794
+r2000,AADX,Applied Aerospace And Defense Inc,Industriales,6944900
+r2000,CLW,Clearwater Paper Corp,Materiales,6946832
+r2000,NUS,Nu Skin Enterprises Class A,Consumo básico,6927064
+r2000,MYFW,First Western Financial Inc,Finanzas,6874018
+r2000,VOXR,Vox Royalty Corp,Materiales,6868334
+r2000,TWIN,Twin Disc Inc,Industriales,6859417
+r2000,AGEN,Agenus Inc,Salud,6854122
+r2000,FCCO,First Community Corp,Finanzas,6854430
+r2000,DRUG,Bright Minds Biosciences,Salud,6844629
+r2000,VABK,Virginia National Bankshares Corp,Finanzas,6833685
+r2000,ALT,Altimmune,Salud,6813321
+r2000,EBS,Emergent Biosolutions,Salud,6799200
+r2000,WTI,W And T Offshore,Energía,6790221
+r2000,NNE,Nano Nuclear Energy,Industriales,6764625
+r2000,ENTA,Enanta Pharmaceuticals Inc,Salud,6767455
+r2000,PPIH,Perma Pipe International Holdings,Industriales,6741815
+r2000,RPAY,Repay Holdings Corp Class A,Finanzas,6691812
+r2000,HOV,Hovnanian Enterprises Class A,Consumo cíclico,6694369
+r2000,WSBF,Waterstone Financial Inc,Finanzas,6680149
+r2000,KINS,Kingstone Companies Inc,Finanzas,6651960
+r2000,MNTN,Mntn Class A,Comunicación,6636544
+r2000,BSVN,Bank7 Corp,Finanzas,6637248
+r2000,ORN,Orion Group Inc,Industriales,6626687
+r2000,TBCH,Turtle Beach,Tecnología,6631569
+r2000,EDIT,Editas Medicine,Salud,6632549
+r2000,FVCB,Fvcbankcorp Inc,Finanzas,6605794
+r2000,GCO,Genesco Inc,Consumo cíclico,6599065
+r2000,ODTX,Odyssey Therapeutics Inc,Salud,6600286
+r2000,LEGH,Legacy Housing Corp,Consumo cíclico,6586594
+r2000,LAND,Gladstone Land Reit,Inmobiliario,6567456
+r2000,ASIC,Ategrity Specialty Insurance Compa,Finanzas,6558394
+r2000,NRDS,Nerdwallet Class A,Finanzas,6545670
+r2000,HYLN,Hyliion Holdings Corp,Industriales,6525397
+r2000,TWI,Titan International Inc,Industriales,6532346
+r2000,REF,Reformation,Consumo cíclico,6496020
+r2000,CRD-A,Crawford Class A,Finanzas,6478278
+r2000,CV,Capsovision Inc,Salud,6459617
+r2000,ISBA,Isabella Bank Corp,Finanzas,6459782
+r2000,WEYS,Weyco Group Inc,Consumo cíclico,6448202
+r2000,DNUT,Krispy Kreme,Consumo cíclico,6445931
+r2000,ARKO,Arko,Consumo cíclico,6446220
+r2000,MVBF,Mvb Financial Corp,Finanzas,6423458
+r2000,FRD,Friedman Industries,Materiales,6414848
+r2000,ARCT,Arcturus Therapeutics Holdings Inc,Salud,6402506
+r2000,BIOA,Bioage Labs,Salud,6375346
+r2000,HWBK,Hawthorn Bancshares,Finanzas,6356121
+r2000,STLN,Starling Oncology,Salud,6317258
+r2000,AGNT,Agnt,Inmobiliario,6317284
+r2000,SPIR,Spire Global Class A,Industriales,6294554
+r2000,LXEO,Lexeo Therapeutics,Salud,6287325
+r2000,CTEV,Claritev Corp Class A,Salud,6247706
+r2000,ACCV,Accelevation Holdings Corp Class A,Industriales,6249131
+r2000,BBW,Build A Bear Workshop,Consumo cíclico,6240350
+r2000,OVLY,Oak Valley Bancorp,Finanzas,6210644
+r2000,DFH,Dream Finders Homes Inc Class A,Consumo cíclico,6178267
+r2000,COSO,Coastalsouth Bancshares Inc,Finanzas,6172130
+r2000,CTY,City Therapeutics,Salud,6166132
+r2000,BCBP,Bcb Bancorp Inc,Finanzas,6152587
+r2000,OFIX,Orthofix Medical,Salud,6132092
+r2000,CMRC,Bigcommerce Holdings Series,Tecnología,6112492
+r2000,WNEB,Western New England Bancorp Inc,Finanzas,6096078
+r2000,GCBC,Greene Bancorp,Finanzas,6086362
+r2000,LTGO,Latigo Biotherapeutics,Salud,6078491
+r2000,USCB,Uscb Financial Holdings Inc Class,Finanzas,6069213
+r2000,QNBC,Qnb Corp,Finanzas,6064590
+r2000,CASK,Sempreon Inc,Consumo básico,6057391
+r2000,TE,T1 Energy,Tecnología,6058674
+r2000,FNRN,First Northern Community Bancorp,Finanzas,6026878
+r2000,FBLA,Fb Bancorp,Finanzas,6022583
+r2000,IPSC,Century Therapeutics,Salud,5997728
+r2000,TECX,Tectonic Therapeutic,Salud,5989573
+r2000,PESI,Perma Fix Environmental Services I,Industriales,5984020
+r2000,FXNC,First National Corp,Finanzas,5977020
+r2000,WHK,Whitehawk Minerals Corp Class A,Energía,5977857
+r2000,DSP,Viant Technology Inc Class A,Tecnología,5961916
+r2000,SSP,Ew Scripps Class A,Comunicación,5949880
+r2000,SPRY,Ars Pharmaceuticals,Salud,5952621
+r2000,OPFI,Oppfi Inc Class A,Finanzas,5939958
+r2000,FCAP,First Capital Inc,Finanzas,5945313
+r2000,SABS,Sab Biotherapeutics,Salud,5936572
+r2000,ATTO,Attovia Therapeutics Inc,Salud,5924789
+r2000,RSVR,Reservoir Media Inc,Comunicación,5919818
+r2000,NKSH,National Bankshares Inc,Finanzas,5923398
+r2000,BRBS,Blue Ridge Bankshares Inc,Finanzas,5903085
+r2000,JACK,Jack In The Box Inc,Consumo cíclico,5900022
+r2000,REFI,Chicago Atlantic Real Estate Finan,Finanzas,5888185
+r2000,MEC,Mayville Engineering Company Inc,Industriales,5867917
+r2000,METC,Ramaco Resources Inc Class A,Materiales,5806027
+r2000,BPRN,Princeton Bancorp Inc,Finanzas,5809318
+r2000,ACU,Acme United Corp,Salud,5799120
+r2000,XFOR,X4 Pharmaceuticals,Salud,5776436
+r2000,AVNW,Aviat Networks Inc,Tecnología,5778108
+r2000,NPCE,Neuropace,Salud,5771148
+r2000,KROS,Keros Therapeutics,Salud,5735534
+r2000,HLLY,Holley,Consumo cíclico,5691847
+r2000,APMD,Apnimed Inc,Salud,5674493
+r2000,CARL,Carlsmed,Salud,5670324
+r2000,TOP,Top Financial Group Class A,Finanzas,5656620
+r2000,UIS,Unisys,Tecnología,5616557
+r2000,VRRM,Verra Mobility Class A,Industriales,5620156
+r2000,BRCB,Black Rock Coffee Bar Class A,Consumo cíclico,5589656
+r2000,APC,Arko Petroleum Corp Class A,Consumo cíclico,5572227
+r2000,HY,Hyster Yale Inc Class A,Industriales,5550488
+r2000,TROX,Tronox Holdings Plc,Materiales,5538868
+r2000,REI,Ring Energy Inc,Energía,5541154
+r2000,CHPT,Chargepoint Holdings Inc Class A,Industriales,5505250
+r2000,IDR,Idaho Strategic Resources Inc,Materiales,5506156
+r2000,EFSI,Eagle Financial Services Inc,Finanzas,5480444
+r2000,QUAD,Quad Graphics Inc Class A,Industriales,5483051
+r2000,CLNE,Clean Energy Fuels,Energía,5483231
+r2000,PEPG,Pepgen,Salud,5484160
+r2000,ENVX,Enovix,Industriales,5437975
+r2000,BTGO,Bitgo Holdings Inc Class A,Finanzas,5434436
+r2000,CLPT,Clearpoint Neuro Inc,Salud,5412061
+r2000,IMSR,Terrestrial Energy Inc,Industriales,5397365
+r2000,HBB,Hamilton Beach Brands Holding Comp,Consumo cíclico,5375536
+r2000,ALTO,Alto Ingredients Inc,Materiales,5364940
+r2000,ALOY,Realloys Inc,Materiales,5350393
+r2000,FLXS,Flexsteel Industries Inc,Consumo cíclico,5334965
+r2000,RCKT,Rocket Pharmaceuticals,Salud,5296058
+r2000,USNA,Usana Health Sciences Inc,Consumo básico,5289048
+r2000,DDD,3D Systems Corp,Industriales,5290580
+r2000,RELL,Richardson Electronics Ltd,Tecnología,5266267
+r2000,RGCO,Rgc Resources Inc,Servicios públicos,5245285
+r2000,KREF,Kkr Real Estate Finance Inc Trust,Finanzas,5241753
+r2000,GENC,Gencor Industries Inc,Industriales,5189190
+r2000,OSUR,Orasure Technologies,Salud,5179650
+r2000,FAC,Factorial Energy Inc Class A,Industriales,5185759
+r2000,LYNX,Lyntris,Industriales,5174731
+r2000,PPHC,Public Policy Holding Inc,Industriales,5137679
+r2000,ASLE,Aersale Corp,Industriales,5139023
+r2000,SPOK,Spok Holdings Inc,Comunicación,5132642
+r2000,IKT,Inhibikase Therapeutics,Salud,5134722
+r2000,FRPH,Frp Holdings Inc,Inmobiliario,5120290
+r2000,LRMR,Larimar Therapeutics,Salud,5085642
+r2000,BBCP,Concrete Pumping Holdings Inc,Industriales,5065448
+r2000,OPBK,Op Bancorp,Finanzas,5065618
+r2000,QVCG,Qvc Group,Consumo cíclico,5058521
+r2000,UTMD,Utah Medical Products Inc,Salud,5063024
+r2000,OPI,Office Properties Income Trust Com,Inmobiliario,5055178
+r2000,BTBT,Bit Digital,Tecnología,5047627
+r2000,CAMP,Camp4 Therapeutics Corp,Salud,5048803
+r2000,MTRX,Matrix Service,Industriales,5038029
+r2000,OFRM,Once Upon A Farm Pbc,Consumo básico,5038767
+r2000,ABX,Abacus Global Management Class A,Finanzas,5034191
+r2000,RMBI,Richmond Mutual Bancorporation,Finanzas,5014336
+r2000,RXT,Rackspace Technology Inc,Tecnología,4994332
+r2000,ACRE,Ares Commercial Real Estate Reit C,Finanzas,4968960
+r2000,KYTX,Kyverna Therapeutics,Salud,4969813
+r2000,RNGR,Ranger Energy Services Inc Class A,Energía,4962822
+r2000,LFCR,Lifecore Biomedical,Salud,4954975
+r2000,IMRX,Immuneering Class A,Salud,4955733
+r2000,GOGO,Gogo,Comunicación,4945482
+r2000,CZWI,Citizens Community Bancorp Inc,Finanzas,4928873
+r2000,SHOE,Shoe Station Group Inc,Consumo cíclico,4920254
+r2000,DTIL,Precision Biosciences,Salud,4894542
+r2000,PEBK,Peoples Bancorp Of North Carolina,Finanzas,4882741
+r2000,SEVN,Seven Hills Realty Trust,Finanzas,4872522
+r2000,PBFS,Pioneer Bancorp Inc,Finanzas,4859174
+r2000,CDZI,Cadiz Inc,Servicios públicos,4843267
+r2000,MEI,Methode Electronics,Tecnología,4815654
+r2000,ONIT,Onity Group Inc,Finanzas,4819516
+r2000,JOUT,Johnson Outdoors Inc Class A,Consumo cíclico,4800890
+r2000,ALLO,Allogene Therapeutics,Salud,4758928
+r2000,WBTN,Webtoon Entertainment,Comunicación,4751603
+r2000,MNRO,Monro,Consumo cíclico,4737445
+r2000,TAYD,Taylor Devices Inc,Industriales,4729626
+r2000,ASBH,American Savings Bank N A,Finanzas,4733027
+r2000,VEL,Velocity Financial Inc,Finanzas,4700555
+r2000,XPOF,Xponential Fitness Class A,Consumo cíclico,4666552
+r2000,ANTX,An2 Therapeutics Inc,Salud,4658126
+r2000,LAW,Cs Disco,Tecnología,4654059
+r2000,EROC,Erock Inc Class A,Industriales,4630837
+r2000,ASYS,Amtech Systems Inc,Tecnología,4622736
+r2000,LWAY,Lifeway Foods Inc,Consumo básico,4604896
+r2000,BNTC,Benitec Biopharma Inc,Salud,4561498
+r2000,ALCO,Alico Inc,Consumo básico,4562938
+r2000,QUIK,Quicklogic Corp,Tecnología,4546343
+r2000,SERV,Serve Robotics,Consumo cíclico,4540366
+r2000,ESCA,Escalade Inc,Consumo cíclico,4523190
+r2000,RICK,Rci Hospitality Holdings Inc,Consumo cíclico,4524837
+r2000,CSIQ,Canadian Solar,Tecnología,4514763
+r2000,INR,Infinity Natural Resources Class A,Energía,4488657
+r2000,FISN,Deep Fission Inc,Servicios públicos,4480447
+r2000,SPCE,Virgin Galactic Holdings Inc Shs C,Industriales,4484414
+r2000,ELMT,Elmet Group,Industriales,4477840
+r2000,MFIN,Medallion Financial Corp,Finanzas,4466748
+r2000,CFBK,Cf Bankshares Inc,Finanzas,4443883
+r2000,QSI,Quantum Si Inc Class A,Salud,4424128
+r2000,SMHI,Seacor Marine Holdings Inc,Energía,4408509
+r2000,ADCT,Adc Therapeutics Ltd,Salud,4388019
+r2000,SNFCA,Security National Financial Corp C,Finanzas,4363407
+r2000,LYEL,Lyell Immunopharma,Salud,4369902
+r2000,AOUT,American Outdoor Brands Inc,Consumo cíclico,4349479
+r2000,TMCI,Treace Medical Concepts,Salud,4353726
+r2000,KWY,Kingsway Corp,Finanzas,4344928
+r2000,OSG,Octave Specialty Group Inc,Finanzas,4340083
+r2000,SMTI,Sanara Medtech,Salud,4334154
+r2000,MOBI,Mobia Medical Inc,Salud,4320484
+r2000,ACTG,Acacia Research,Finanzas,4312113
+r2000,XZO,Exzeo Group Inc,Finanzas,4281406
+r2000,SGC,Superior Group Of Companies Inc,Consumo cíclico,4272695
+r2000,CBFV,Cb Financial Services Inc,Finanzas,4273398
+r2000,HTZ,Hertz Global Hldgs Inc,Industriales,4274190
+r2000,MBI,Mbia Inc,Finanzas,4274404
+r2000,ULH,Universal Logistics Holdings,Industriales,4264640
+r2000,CIA,Citizens Inc Class A,Finanzas,4220871
+r2000,IAM,Iambic Therapeutics,Salud,4224131
+r2000,ANIK,Anika Therapeutics Inc,Salud,4224683
+r2000,CSHR,Coinshares Plc,Finanzas,4207819
+r2000,FWDI,Forward Industries Inc,Tecnología,4212790
+r2000,WYFI,Whitefiber Inc,Tecnología,4201013
+r2000,PALI,Palisade Bio Inc,Salud,4182248
+r2000,OVBC,Ohio Valley Banc Corp,Finanzas,4152297
+r2000,TG,Tredegar Corp,Materiales,4140275
+r2000,LARK,Landmark Bancorp Inc,Finanzas,4121681
+r2000,ANGI,Angi Inc Class A,Comunicación,4111920
+r2000,BKTI,Bk Technologies Corp,Tecnología,4102621
+r2000,CABA,Cabaletta Bio,Salud,4090067
+r2000,ZSQR,Z Squared Inc,Tecnología,4077510
+r2000,KDK,Kodiak Ai Inc,Consumo cíclico,4081126
+r2000,IMXI,International Money Express Inc,Finanzas,4082386
+r2000,ALIT,Alight Inc Class A,Industriales,4072273
+r2000,PCYO,Pure Cycle Corp,Servicios públicos,4055728
+r2000,PNRG,Primeenergy Resources Corp,Energía,4057124
+r2000,BLND,Blend Labs Class A,Tecnología,4053732
+r2000,HDSN,Hudson Technologies Inc,Industriales,4046709
+r2000,GLSI,Greenwich Lifesciences Inc,Salud,4038725
+r2000,FUBO,Fubotv Class A,Comunicación,4039090
+r2000,INBK,First Internet Bancorp,Finanzas,4032841
+r2000,CYH,Community Health Systems Inc,Salud,4015808
+r2000,SWRD,Stewards Inc,Finanzas,4019494
+r2000,TARA,Protara Therapeutics Inc,Salud,3994497
+r2000,ITG,Itg Class A Inc,Industriales,3987238
+r2000,MRBK,Meridian Corp,Finanzas,3957372
+r2000,QTTB,Q32 Bio,Salud,3950120
+r2000,CADL,Candel Therapeutics Inc,Salud,3945394
+r2000,HPK,Highpeak Energy Inc,Energía,3931231
+r2000,TDUP,Thredup Class A,Consumo cíclico,3921566
+r2000,CMT,Core Molding Technologies Inc,Materiales,3924252
+r2000,EIKN,Eikon Therapeutics,Salud,3907488
+r2000,LTRX,Lantronix Inc,Tecnología,3891793
+r2000,WOOF,Petco Health And Wellness Company,Consumo cíclico,3888233
+r2000,HMH,Hmh Holding Inc Class A,Energía,3879674
+r2000,OBMT,Opportunity Bancorp,Finanzas,3871778
+r2000,GBC,Georgia Banking Company,Finanzas,3829195
+r2000,KRO,Kronos Worldwide,Materiales,3830844
+r2000,TRDA,Entrada Therapeutics,Salud,3822057
+r2000,CMDB,Costamare Bulkers Holdings Ltd,Industriales,3816918
+r2000,PLAY,Dave And Busters Entertainment,Consumo cíclico,3810610
+r2000,ETRA,Electra Therapeutics,Salud,3800496
+r2000,NATR,Natures Sunshine Products Inc,Consumo básico,3764115
+r2000,TKNO,Alpha Teknova,Salud,3746196
+r2000,RCMT,Rcm Technologies Inc,Industriales,3729110
+r2000,ALTG,Alta Equipment Group Inc Class A,Industriales,3712658
+r2000,GBFH,Gbank Finl Hldgs Inc,Finanzas,3717395
+r2000,CNDT,Conduent,Industriales,3711753
+r2000,HUCK,Huckleberry Ai Class B,Tecnología,3690892
+r2000,FINW,Finwise Bancorp,Finanzas,3696918
+r2000,PACK,Ranpak Holdings Class A,Materiales,3689664
+r2000,LCTX,Lineage Cell Therapeutics Inc,Salud,3690092
+r2000,INGN,Inogen,Salud,3690233
+r2000,CBNA,Chain Bridge Bancorp Inc Class A,Finanzas,3662658
+r2000,SEG,Seaport Entertainment Group Inc,Inmobiliario,3662821
+r2000,MDWD,Mediwound Ltd,Salud,3660104
+r2000,LMNR,Limoneira,Consumo básico,3651147
+r2000,ORMP,Oramed Pharmaceuticals Inc,Salud,3638872
+r2000,PUSA,Powerus,Consumo cíclico,3631269
+r2000,NAUT,Nautilus Biotechnolgy,Salud,3614864
+r2000,WHWK,Whitehawk Therapeutics,Salud,3615366
+r2000,ZUMZ,Zumiez,Consumo cíclico,3617631
+r2000,PYXS,Pyxis Oncology Inc,Salud,3590788
+r2000,ELMD,Electromed Inc,Salud,3591959
+r2000,GSIT,Gsi Technology Inc,Tecnología,3596310
+r2000,CCOI,Cogent Communications Holdings,Comunicación,3583282
+r2000,BBTX,Bambusa Therapeutics,Salud,3571345
+r2000,BVFL,Bv Financial Inc,Finanzas,3549536
+r2000,DBI,Designer Brands Class A,Consumo cíclico,3550052
+r2000,EPM,Evolution Petroleum Corp,Energía,3529558
+r2000,PDEX,Pro Dex Inc,Salud,3525717
+r2000,EVGO,Evgo Inc Class A,Consumo cíclico,3517749
+r2000,ABR,Arbor Realty Trust Reit,Finanzas,3440388
+r2000,NXDT,Nexpoint Diversified Real Estate T,Inmobiliario,3442257
+r2000,EVMN,Evommune,Salud,3443964
+r2000,OEC,Orion Sa,Materiales,3445153
+r2000,TRXB,Trex Bio,Salud,3433564
+r2000,SND,Smart Sand Inc,Energía,3435817
+r2000,BOOM,Dmc Global Inc,Energía,3436179
+r2000,LIME,Neutron Holdings Inc,Industriales,3439829
+r2000,PROK,Prokidney Corp Class A,Salud,3404172
+r2000,NXH,Neighborhood Intelligence,Consumo cíclico,3395272
+r2000,RNA,Atrium Therapeutics Inc,Salud,3384126
+r2000,MGNX,Macrogenics Inc,Salud,3360402
+r2000,ESOA,Energy Services Of America Corp,Energía,3360827
+r2000,SBC,Sbc Medical Group Holdings Inc,Salud,3349917
+r2000,KRUS,Kura Sushi Usa,Consumo cíclico,3322182
+r2000,ABEO,Abeona Therapeutics Inc,Salud,3314396
+r2000,PXED,Phoenix Education Partners,Consumo cíclico,3283436
+r2000,ELDN,Eledon Pharmaceuticals Inc,Salud,3267467
+r2000,GALT,Galectin Therapeutics Inc,Salud,3254769
+r2000,FBYD,Falcon S Beyond Global Inc Class A,Industriales,3260638
+r2000,CURI,Curiositystream Class A,Comunicación,3241170
+r2000,TSSI,Tss Inc,Tecnología,3200630
+r2000,KRRO,Korro Bio,Salud,3190815
+r2000,STRO,Sutro Biopharma Inc,Salud,3195063
+r2000,AEYE,Audioeye Inc,Tecnología,3186225
+r2000,GYRE,Gyre Therapeutics,Salud,3182061
+r2000,PDYN,Palladyne Ai Corp,Industriales,3168925
+r2000,ECBK,Ecb Bancorp Inc,Finanzas,3160740
+r2000,MPAA,Motorcar Parts Of America Inc,Consumo cíclico,3162315
+r2000,INTT,Intest Corp,Tecnología,3154959
+r2000,BRT,Brt Apartments Corp,Inmobiliario,3159847
+r2000,SBMT,Silver Bow Mining Corp,Materiales,3146924
+r2000,EVEX,Eve Holding,Industriales,3140028
+r2000,FTH,Faeth Therapeutics Inc,Salud,3132424
+r2000,AMPY,Amplify Energy,Energía,3132966
+r2000,SIGA,Siga Technologies Inc,Salud,3119679
+r2000,LZM,Lifezone Metals Ltd,Materiales,3115600
+r2000,RBKB,Rhinebeck Bancorp Inc,Finanzas,3117417
+r2000,PLTK,Playtika Holding Corp,Comunicación,3084118
+r2000,MITT,Tpg Mortgage Investment Trust Inc,Finanzas,3078108
+r2000,KGEI,Kolibri Global Energy Inc,Energía,3078364
+r2000,WHG,Westwood Holdings Group Inc,Finanzas,3072269
+r2000,EAF,Graftech International Ltd,Industriales,3058651
+r2000,MPLT,Maplight Therapeutics,Salud,2994835
+r2000,CXDO,Crexendo Inc,Tecnología,2974827
+r2000,EML,Eastern,Industriales,2968255
+r2000,ALXO,Alx Oncology Holdings Inc,Salud,2964934
+r2000,YARW,Yarrow Bioscience,Salud,2953428
+r2000,SVIA,Silvia,Finanzas,2935625
+r2000,CMTG,Claros Mortgage Trust Inc,Finanzas,2928065
+r2000,JRVR,James River Group Holdings Inc,Finanzas,2919862
+r2000,PRLD,Prelude Therapeutics,Salud,2899595
+r2000,SRBK,Sr Bancorp Inc,Finanzas,2883860
+r2000,TRON,Tron Inc,Consumo cíclico,2872581
+r2000,ABAT,American Battery Technology Compan,Materiales,2861078
+r2000,LTBR,Lightbridge,Energía,2863794
+r2000,RBBN,Ribbon Communications,Tecnología,2858662
+r2000,AOMR,Angel Oak Mortgage Reit,Finanzas,2850775
+r2000,NC,Nacco Industries Inc Class A,Energía,2821739
+r2000,NCMI,National Cinemedia Inc,Comunicación,2781915
+r2000,NAGE,Niagen Bioscience Inc,Consumo básico,2784338
+r2000,SCTX,Scribe Therapeutics Inc,Salud,2768626
+r2000,FIRY,Firy Inc Class A,Comunicación,2752948
+r2000,ADV,Advantage Solutions Class A,Comunicación,2754872
+r2000,FC,Franklin Covey,Industriales,2742138
+r2000,CLAR,Clarus Corp,Consumo cíclico,2719002
+r2000,ASPE,Aspen Neuroscience Inc,Salud,2720613
+r2000,SRI,Stoneridge Inc,Consumo cíclico,2674052
+r2000,SVCO,Silvaco Group Inc,Tecnología,2679365
+r2000,RR,Richtech Robotics Class B,Industriales,2668600
+r2000,CYPH,Cypherpunk Technologies Inc,Salud,2660427
+r2000,KLTR,Kaltura Inc,Tecnología,2664390
+r2000,MLP,Maui Land And Pineapple Inc,Inmobiliario,2648260
+r2000,MNSB,Mainstreet Bancshares,Finanzas,2634912
+r2000,AMWL,American Well Class A,Salud,2614099
+r2000,VRA,Vera Bradley Inc,Consumo cíclico,2616009
+r2000,NODK,Ni Holdings Inc,Finanzas,2605868
+r2000,GLIBA,Liberty Capital Series A,Comunicación,2597166
+r2000,HNVR,Hanover Bancorp Inc,Finanzas,2582746
+r2000,FCBM,First Carolina Financial Services,Finanzas,2578914
+r2000,USAU,Us Gold Corp,Materiales,2578938
+r2000,AP,Ampco Pittsburgh Corp,Materiales,2540736
+r2000,BLSM,Blossomhill Therapeutics Inc,Salud,2542690
+r2000,DIBS,1Stdibs Com Inc,Consumo cíclico,2535741
+r2000,CDNL,Cardinal Infrastructure Group Clas,Industriales,2526936
+r2000,FATE,Fate Therapeutics Inc,Salud,2520772
+r2000,OPRX,Optimizerx,Salud,2509478
+r2000,EVI,Evi Industries Inc,Industriales,2486540
+r2000,STRW,Strawberry Fields Reit Inc,Inmobiliario,2477209
+r2000,ARTV,Artiva Biotherapeutics Inc,Salud,2466553
+r2000,ZNTL,Zentalis Pharmaceuticals,Salud,2452849
+r2000,TLSI,Trisalus Lf Sc Cm A,Salud,2444329
+r2000,MXCT,Maxcyte Inc,Salud,2380828
+r2000,DMRC,Digimarc,Tecnología,2375740
+r2000,DHX,Dhi Group Inc,Comunicación,2376180
+r2000,BH-A,Biglari Holdings Inc Class A,Consumo cíclico,2379540
+r2000,HQI,Hirequest Inc,Industriales,2359807
+r2000,CIX,Compx International Inc Class A,Industriales,2355630
+r2000,FORR,Forrester Research Inc,Industriales,2350386
+r2000,DUOT,Duos Technologies Group Inc,Tecnología,2312162
+r2000,ONEW,Onewater Marine Class A Inc,Consumo cíclico,2267308
+r2000,BETR,Better Home Finance Holding Class,Finanzas,2248078
+r2000,ACDC,Profrac Holding Class A,Energía,2230529
+r2000,NREF,Nexpoint Real Estate Finance,Finanzas,2235078
+r2000,LCUT,Lifetime Brands Inc,Consumo cíclico,2181403
+r2000,ESP,Espey Manufacturing And Electronic,Industriales,2184499
+r2000,EPSN,Epsilon Energy Ltd,Energía,2175091
+r2000,SBFG,Sb Financial Group Inc,Finanzas,2176868
+r2000,BSET,Bassett Furniture Industries Inc,Consumo cíclico,2178361
+r2000,GEMI,Gemini Space Station Inc Class A,Finanzas,2153411
+r2000,JILL,J Jill Inc,Consumo cíclico,2148864
+r2000,BNC,Bnb Standard Corp,Industriales,2110963
+r2000,LOVE,Lovesac Company,Consumo cíclico,2113502
+r2000,NVA,Nova Minerals Corp,Materiales,2094082
+r2000,EVCM,Evercommerce Inc,Tecnología,2098731
+r2000,FNWD,Finward Bancorp,Finanzas,2090091
+r2000,HOFT,Hooker Furnishings Corp,Consumo cíclico,2080556
+r2000,CNTN,Canton Strategic Holdings Inc,Salud,2061772
+r2000,PSFE,Paysafe Ltd,Finanzas,2062097
+r2000,CAPR,Capricor Therapeutics,Salud,2062311
+r2000,BALY,Bally S,Consumo cíclico,2030076
+r2000,RNAC,Cartesian Therapeutics,Salud,2025123
+r2000,XRX,Xerox Holdings Corp,Tecnología,2002502
+r2000,OPTX,Syntec Optics Holdings Inc Class A,Tecnología,1970130
+r2000,BKKT,Bakkt Inc Class A,Finanzas,1963885
+r2000,CPSS,Consumer Portfolio Services Inc,Finanzas,1952259
+r2000,EXFY,Expensify Class A,Tecnología,1924994
+r2000,TTRX,Turn Therapeutics Inc,Salud,1929007
+r2000,OFLX,Omega Flex Inc,Industriales,1921405
+r2000,FF,Futurefuel Corp,Energía,1908156
+r2000,RILY,Brc Group Holdings Inc,Finanzas,1913175
+r2000,ALMU,Aeluma Inc,Tecnología,1914704
+r2000,KPLT,Katapult Holdings,Finanzas,1907482
+r2000,EGAN,Egain Corp,Tecnología,1887870
+r2000,INDP,Indaptus Therapeutics Inc,Salud,1890502
+r2000,ELA,Envela Corp,Consumo cíclico,1881561
+r2000,RDNW,Ridenow Group Inc Class B,Consumo cíclico,1862391
+r2000,RRGB,Red Robin Gourmet Burgers Inc,Consumo cíclico,1848620
+r2000,SOC,Sable Offshore Class A,Energía,1843186
+r2000,GPRO,Gopro Inc Class A,Consumo cíclico,1808044
+r2000,TUSK,Mammoth Energy Services Inc,Energía,1808755
+r2000,AIRO,Airo Group Holdings Inc,Industriales,1792797
+r2000,AUC,Atif Holdings Ltd,Industriales,1724457
+r2000,SION,Sionna Therapeutics,Salud,1699502
+r2000,TONX,Ton Strategy,Tecnología,1605599
+r2000,ALTI,Alti Global Class A,Finanzas,1582957
+r2000,RC,Ready Capital,Finanzas,1574262
+r2000,VUZI,Vuzix Corp,Tecnología,1575423
+r2000,VHI,Valhi Inc,Materiales,1561751
+r2000,BRCC,Brc Inc Class A,Consumo básico,1537046
+r2000,INH,Inhibrx Inc Cvr,Salud,1541206
+r2000,VOGX,Vogenx,Salud,1526228
+r2000,BRUN,Boost Run Inc Class A,Tecnología,1520567
+r2000,TCI,Transcontinental Realty Investors,Inmobiliario,1510329
+r2000,UPB,Upstream Bio,Salud,1476562
+r2000,WW,Ww International Inc,Consumo cíclico,1464785
+r2000,VELO,Velo3D Inc,Industriales,1445812
+r2000,OPHC,Optimumbank Holdings Inc,Finanzas,1448627
+r2000,SSTK,Shutterstock,Comunicación,1419454
+r2000,NL,Nli Holdings Inc,Industriales,1405278
+r2000,MKTW,Marketwise Inc Class A,Finanzas,1378769
+r2000,LSBK,Lake Shore Bancorp Inc,Finanzas,1350066
+r2000,HYNE,Hoyne Bancorp,Finanzas,1355729
+r2000,AIRJ,Airjoule Technologies Class A,Industriales,1356180
+r2000,SWMR,Swarmer Inc,Industriales,1345012
+r2000,LE,Land End,Consumo cíclico,1348427
+r2000,DH,Definitive Healthcare Corp Class A,Salud,1336743
+r2000,GLOO,Gloo Holdings Ors Class A,Tecnología,1340462
+r2000,MGYR,Magyar Bancorp Inc,Finanzas,1326404
+r2000,ZURA,Zura Bio Ltd Class A,Salud,1317940
+r2000,FOA,Finance Of America Companies Inc C,Finanzas,1302615
+r2000,CURV,Torrid Holdings Inc,Consumo cíclico,1298585
+r2000,TTGT,Techtarget Inc,Comunicación,1261869
+r2000,XGN,Exagen,Salud,1262651
+r2000,FGBI,First Guaranty Bancshares Inc,Finanzas,1222913
+r2000,SUJA,Suja Life Inc Class A,Consumo básico,1204051
+r2000,CHCI,Comstock Holding Companies Inc Cla,Inmobiliario,1160345
+r2000,ACR,Acres Commercial Realty,Finanzas,1107694
+r2000,AKE,Akero Therapeutics Cvr,Salud,1107955
+r2000,IHRT,Iheartmedia Class A,Comunicación,1110504
+r2000,ZENA,Zenatech,Tecnología,1086231
+r2000,VALU,Value Line Inc,Finanzas,1066720
+r2000,STIM,Neuronetics Inc,Salud,1043432
+r2000,CUE,Cue Biopharma,Salud,1003470
+r2000,DERM,Journey Medical Corp,Salud,985152
+r2000,TII,Titan Mining Corp,Materiales,961070
+r2000,BAFN,Bayfirst Finl Corp,Finanzas,933484
+r2000,BBOT,Bridgebio Oncology Therapeutics In,Salud,922029
+r2000,PAMT,Pamt Corp,Industriales,902834
+r2000,KLC,Kindercare Learning Companies,Consumo cíclico,894002
+r2000,AFRI,Forafric Global Plc,Consumo básico,884720
+r2000,MOVE,Corvex Inc,Tecnología,857187
+r2000,TOYO,Toyo Ltd,Tecnología,848093
+r2000,PDSB,Pds Biotechnology Corp,Salud,796265
+r2000,GLAS,Glass House Brands Subordinate Vot,Consumo básico,777431
+r2000,MNTK,Montauk Renewables Inc,Servicios públicos,783401
+r2000,NPWR,Net Power Class A,Industriales,750059
+r2000,FLWS,1-800 Flowers.Com Class A,Consumo cíclico,741261
+r2000,PED,Pedevco Corp,Energía,734893
+r2000,BDSX,Biodesix Inc,Salud,736676
+r2000,COOK,Traeger,Consumo cíclico,698886
+r2000,ARL,American Realty Investors Inc,Inmobiliario,695021
+r2000,OCGN,Ocugen,Salud,675619
+r2000,ANNA,Aleanna Inc Class A,Energía,607997
+r2000,AMRO,Amaero,Industriales,588366
+r2000,DLTH,Duluth Holdings Inc Class B,Consumo cíclico,563654
+r2000,KRMD,Koru Medical Systems Inc,Salud,568439
+r2000,NEGG,Newegg Commerce Inc,Consumo cíclico,533014
+r2000,METCB,Ramaco Resources Class B,Materiales,512547
+r2000,GWRS,Global Water Resources Inc,Servicios públicos,424397
+r2000,MVST,Microvast Holdings,Industriales,257988
+r2000,REA,Rare Earths Americas,Materiales,240749
+r2000,ADRO,Chinook Therapeutics Inc,Salud,223818
+r2000,WATT,Energous Corp,Industriales,212507
+r2000,LEE,Lee Enterprises Inc,Comunicación,162133
+r2000,TEM,Tempus Ai Class A,Salud,154911
+r2000,EU,Encore Energy,Energía,148132
+r2000,VERI,Veritone Inc,Tecnología,152695
+r2000,VUECF,Verdera Energy Corp,Energía,141602
+r2000,ADRO,Chinook Therapeutics Inc Cvr,Salud,136170
+r2000,NMRA,Neumora Therapeutics Inc,Salud,136814
+r2000,SAMG,Silvercrest Asset Management Group,Finanzas,122141
+r2000,OPAL,Opal Fuels Class A,Energía,117958
+r2000,LUCD,Lucid Diagnostics Inc,Salud,110386
+r2000,HRTX,Heron Therapeutics Inc,Salud,85058
+r2000,CNTX,Context Therapeutics Inc,Salud,72541
+r2000,BZAI,Blaize Holdings Inc,Tecnología,65623
+r2000,TYGO,Tigo Energy,Industriales,55225
+r2000,HYPR,Hyperfine Class A,Salud,60603
+r2000,ENVXW,Enovix Corporation Equity Warrants,Industriales,56430
+r2000,ORGO,Organogenesis Holdings Class A,Salud,48264
+r2000,CHRS,Coherus Oncology Inc,Salud,49600
+r2000,USGO,Us Goldmining Inc,Materiales,51369
+r2000,SLNH,Soluna Holdings Inc,Tecnología,52179
+r2000,CVGI,Commercial Vehicle Group Inc,Industriales,39574
+r2000,THRY,Thryv Holdings Inc,Tecnología,41543
+r2000,EYPT,Eyepoint Inc,Salud,46230
+r2000,RENT,Rent The Runway Class A,Consumo cíclico,34054
+r2000,AVXL,Anavex Life Sciences Corp,Salud,35443
+r2000,CVRX,Cvrx Inc,Salud,36785
+r2000,CRBU,Caribou Biosciences,Salud,38232
+r2000,RDZN,Roadzen Inc,Tecnología,25577
+r2000,FLYX,Flyexclusive Inc Class A,Industriales,18847
+r2000,VATE,Innovate Corp,Industriales,19013
+r2000,ABOS,Acumen Pharmaceuticals Inc,Salud,19325
+r2000,NKTX,Nkarta,Salud,20618
+r2000,CABO,Cable One Inc,Comunicación,24304
+r2000,UP,Wheels Up Experience Class A,Industriales,11855
+r2000,CNTB,Connect Biopharma Holdings Ltd,Salud,13694
+r2000,AIRS,Airsculpt Technologies Inc,Salud,3742
+r2000,ELTX,Elicio Therapeutics Inc,Salud,7117
+r2000,PDLI,Pdl Biopharma Inc,Salud,0
+r2000,GTXI,Gtxi Inc - Cvr,Salud,0
+r2000,SBT,Sterling Bancorp Inc,Finanzas,6
+r2000,THRD,Third Harmonic Bio Inc,Salud,6
+r2000,TSE,Trinseo Plc Prvt,Materiales,8
