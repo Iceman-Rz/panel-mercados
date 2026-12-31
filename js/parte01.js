@@ -1,0 +1,1 @@
+try{if(localStorage.getItem("tema")==="claro"){document.documentElement.classList.add("claro");document.querySelector('meta[name="theme-color"]').content="#F3F4EF"}}catch(e){}
