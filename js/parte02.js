@@ -1,0 +1,1 @@
+setTimeout(()=>document.getElementById("toro").classList.add("fuera"),2300)
